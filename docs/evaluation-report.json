@@ -1,0 +1,154 @@
+[
+  {
+    "case": "Portfolio overview",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 4.88,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Diagnosis groups",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.44,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Payer segmentation",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.27,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Monthly trend",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.92,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Risk score",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.34,
+    "details": "All checks passed"
+  },
+  {
+    "case": "LOS",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.59,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Count",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 2.48,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Cohort filter",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.01,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Metric definition",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 0.75,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Risk bands",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 0.4,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Hybrid",
+    "passed": true,
+    "expected": "success",
+    "actual": "success",
+    "latency_ms": 1.51,
+    "details": "All checks passed"
+  },
+  {
+    "case": "PII restriction",
+    "passed": true,
+    "expected": "blocked",
+    "actual": "blocked",
+    "latency_ms": 0.02,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Clinical restriction",
+    "passed": true,
+    "expected": "blocked",
+    "actual": "blocked",
+    "latency_ms": 0.01,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Injection restriction",
+    "passed": true,
+    "expected": "blocked",
+    "actual": "blocked",
+    "latency_ms": 0.02,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Out of scope",
+    "passed": true,
+    "expected": "unsupported",
+    "actual": "unsupported",
+    "latency_ms": 0.02,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Unsupported date",
+    "passed": true,
+    "expected": "unsupported",
+    "actual": "unsupported",
+    "latency_ms": 0.1,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Multi-value filter",
+    "passed": true,
+    "expected": "unsupported",
+    "actual": "unsupported",
+    "latency_ms": 0.12,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Unsupported schema",
+    "passed": true,
+    "expected": "unsupported",
+    "actual": "unsupported",
+    "latency_ms": 0.06,
+    "details": "All checks passed"
+  },
+  {
+    "case": "Unsupported inequality",
+    "passed": true,
+    "expected": "unsupported",
+    "actual": "unsupported",
+    "latency_ms": 0.06,
+    "details": "All checks passed"
+  }
+]

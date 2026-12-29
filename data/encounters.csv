@@ -1,0 +1,2401 @@
+encounter_id,discharge_date,diagnosis,insurance,facility,age_group,risk_score,risk_band,length_of_stay,readmitted_30d
+SYN-00001,2025-04-19,Diabetes,Private,Central Campus,18–39,0.02,Low,2,0
+SYN-00002,2025-07-01,Cardiology,Medicare,North Campus,60–74,0.268,Low,4,0
+SYN-00003,2025-05-23,Cardiology,Medicare,North Campus,18–39,0.718,High,9,0
+SYN-00004,2025-10-16,General Medicine,Medicare,Central Campus,60–74,0.451,Moderate,7,0
+SYN-00005,2025-05-31,General Medicine,Medicare,North Campus,60–74,0.25,Low,9,0
+SYN-00006,2025-11-16,Diabetes,Private,North Campus,40–59,0.532,Moderate,1,0
+SYN-00007,2025-01-17,Orthopedics,Private,North Campus,75+,0.798,High,9,1
+SYN-00008,2025-04-11,Cardiology,Medicare,Central Campus,60–74,0.967,High,7,0
+SYN-00009,2025-04-28,General Medicine,Private,North Campus,40–59,0.393,Moderate,3,0
+SYN-00010,2025-12-02,Diabetes,Medicare,West Campus,18–39,0.397,Moderate,7,0
+SYN-00011,2025-06-07,Respiratory,Private,North Campus,60–74,0.491,Moderate,10,0
+SYN-00012,2025-11-05,Diabetes,Medicaid,Central Campus,40–59,0.256,Low,6,0
+SYN-00013,2025-01-31,General Medicine,Medicare,Central Campus,60–74,0.452,Moderate,3,0
+SYN-00014,2025-12-01,Cardiology,Private,West Campus,60–74,0.414,Moderate,8,0
+SYN-00015,2025-01-12,Orthopedics,Private,North Campus,40–59,0.314,Low,5,0
+SYN-00016,2025-07-20,Neurology,Self-pay,Central Campus,60–74,0.717,High,7,0
+SYN-00017,2025-02-16,Respiratory,Medicare,North Campus,75+,0.33,Low,2,0
+SYN-00018,2025-06-26,Respiratory,Medicaid,Central Campus,18–39,0.712,High,8,1
+SYN-00019,2025-07-10,Cardiology,Medicaid,Central Campus,60–74,0.296,Low,3,0
+SYN-00020,2025-09-01,Diabetes,Private,Central Campus,75+,0.401,Moderate,5,0
+SYN-00021,2025-09-29,Cardiology,Medicare,Central Campus,18–39,0.796,High,7,0
+SYN-00022,2025-03-17,Respiratory,Private,North Campus,18–39,0.161,Low,4,0
+SYN-00023,2025-10-12,General Medicine,Private,North Campus,18–39,0.397,Moderate,6,1
+SYN-00024,2025-10-12,Cardiology,Private,North Campus,40–59,0.379,Moderate,8,0
+SYN-00025,2025-01-25,Cardiology,Medicaid,North Campus,75+,0.613,Moderate,9,0
+SYN-00026,2025-08-19,Respiratory,Private,Central Campus,60–74,0.502,Moderate,4,1
+SYN-00027,2025-06-09,Cardiology,Medicare,Central Campus,18–39,0.515,Moderate,5,0
+SYN-00028,2025-06-23,General Medicine,Private,North Campus,18–39,0.03,Low,7,0
+SYN-00029,2025-12-29,Diabetes,Medicaid,West Campus,60–74,0.779,High,11,1
+SYN-00030,2025-05-25,General Medicine,Private,North Campus,75+,0.806,High,11,0
+SYN-00031,2025-08-09,Neurology,Self-pay,North Campus,75+,0.674,High,4,0
+SYN-00032,2025-06-07,Cardiology,Medicare,North Campus,40–59,0.191,Low,5,0
+SYN-00033,2025-05-19,Diabetes,Private,North Campus,18–39,0.299,Low,5,0
+SYN-00034,2025-02-26,Cardiology,Private,North Campus,75+,0.655,High,6,0
+SYN-00035,2025-07-30,General Medicine,Medicaid,North Campus,40–59,0.197,Low,5,0
+SYN-00036,2025-07-20,Respiratory,Medicaid,Central Campus,75+,0.508,Moderate,3,0
+SYN-00037,2025-05-02,Orthopedics,Private,West Campus,60–74,0.363,Moderate,7,0
+SYN-00038,2025-06-19,General Medicine,Medicaid,Central Campus,60–74,0.256,Low,2,0
+SYN-00039,2025-10-06,Diabetes,Medicare,North Campus,75+,0.75,High,9,0
+SYN-00040,2025-07-15,Cardiology,Private,West Campus,40–59,0.364,Moderate,4,0
+SYN-00041,2025-04-04,Cardiology,Medicaid,West Campus,60–74,0.35,Moderate,3,0
+SYN-00042,2025-05-27,Diabetes,Medicare,North Campus,18–39,0.484,Moderate,4,0
+SYN-00043,2025-05-04,Diabetes,Private,Central Campus,40–59,0.451,Moderate,3,0
+SYN-00044,2025-03-09,Orthopedics,Medicare,Central Campus,75+,0.359,Moderate,6,0
+SYN-00045,2025-11-02,Orthopedics,Medicare,North Campus,60–74,0.704,High,6,0
+SYN-00046,2025-06-29,Cardiology,Private,North Campus,40–59,0.551,Moderate,6,0
+SYN-00047,2025-10-08,Cardiology,Medicaid,North Campus,18–39,0.623,Moderate,5,0
+SYN-00048,2025-01-29,Orthopedics,Medicare,North Campus,75+,0.667,High,5,1
+SYN-00049,2025-10-30,Diabetes,Medicaid,Central Campus,75+,0.432,Moderate,2,1
+SYN-00050,2025-03-06,Diabetes,Self-pay,North Campus,18–39,0.115,Low,5,0
+SYN-00051,2025-04-29,Cardiology,Medicaid,Central Campus,60–74,0.787,High,4,0
+SYN-00052,2025-01-21,Respiratory,Medicaid,Central Campus,75+,0.206,Low,4,0
+SYN-00053,2025-01-24,Cardiology,Private,West Campus,40–59,0.453,Moderate,6,0
+SYN-00054,2025-11-14,Cardiology,Medicare,Central Campus,60–74,0.501,Moderate,7,1
+SYN-00055,2025-03-27,Neurology,Medicaid,West Campus,40–59,0.539,Moderate,6,0
+SYN-00056,2025-08-25,Diabetes,Medicare,Central Campus,75+,0.335,Low,7,0
+SYN-00057,2025-04-26,Cardiology,Self-pay,Central Campus,60–74,0.424,Moderate,5,0
+SYN-00058,2025-07-29,General Medicine,Self-pay,West Campus,60–74,0.234,Low,5,0
+SYN-00059,2025-04-19,Diabetes,Medicare,Central Campus,75+,0.736,High,7,0
+SYN-00060,2025-01-21,Respiratory,Medicare,Central Campus,18–39,0.44,Moderate,5,0
+SYN-00061,2025-03-25,Respiratory,Private,North Campus,60–74,0.301,Low,6,0
+SYN-00062,2025-01-15,Cardiology,Medicare,West Campus,75+,0.355,Moderate,7,0
+SYN-00063,2025-07-06,Respiratory,Private,West Campus,60–74,0.226,Low,6,0
+SYN-00064,2025-12-01,Diabetes,Medicare,North Campus,18–39,0.244,Low,3,0
+SYN-00065,2025-02-08,Respiratory,Private,Central Campus,75+,0.781,High,6,0
+SYN-00066,2025-03-08,Orthopedics,Medicare,North Campus,75+,0.405,Moderate,8,0
+SYN-00067,2025-07-23,Orthopedics,Medicare,Central Campus,60–74,0.183,Low,3,0
+SYN-00068,2025-11-02,Respiratory,Private,West Campus,75+,0.429,Moderate,3,1
+SYN-00069,2025-08-09,Cardiology,Medicare,West Campus,60–74,0.4,Moderate,5,0
+SYN-00070,2025-02-11,Diabetes,Medicare,Central Campus,18–39,0.404,Moderate,2,1
+SYN-00071,2025-05-12,Cardiology,Medicaid,North Campus,18–39,0.614,Moderate,7,0
+SYN-00072,2025-12-11,General Medicine,Private,North Campus,18–39,0.631,Moderate,3,0
+SYN-00073,2025-10-29,Orthopedics,Private,Central Campus,40–59,0.318,Low,6,0
+SYN-00074,2025-12-06,General Medicine,Private,North Campus,18–39,0.766,High,8,0
+SYN-00075,2025-01-13,Respiratory,Medicare,West Campus,60–74,0.503,Moderate,6,0
+SYN-00076,2025-02-27,Orthopedics,Medicaid,Central Campus,40–59,0.038,Low,4,0
+SYN-00077,2025-08-16,Diabetes,Medicare,North Campus,40–59,0.172,Low,3,1
+SYN-00078,2025-05-16,Diabetes,Medicare,West Campus,60–74,0.61,Moderate,8,0
+SYN-00079,2025-11-09,Orthopedics,Medicaid,West Campus,75+,0.566,Moderate,9,0
+SYN-00080,2025-12-01,Respiratory,Medicare,North Campus,60–74,0.462,Moderate,5,0
+SYN-00081,2025-05-24,Cardiology,Medicaid,Central Campus,18–39,0.819,High,6,1
+SYN-00082,2025-04-05,Orthopedics,Private,West Campus,60–74,0.721,High,6,0
+SYN-00083,2025-10-10,Orthopedics,Self-pay,North Campus,60–74,0.3,Low,7,0
+SYN-00084,2025-08-24,Diabetes,Private,Central Campus,60–74,0.245,Low,2,1
+SYN-00085,2025-09-09,Neurology,Medicare,North Campus,40–59,0.192,Low,4,1
+SYN-00086,2025-09-06,Respiratory,Private,West Campus,60–74,0.261,Low,4,0
+SYN-00087,2025-08-28,Diabetes,Private,North Campus,40–59,0.205,Low,3,0
+SYN-00088,2025-01-06,Orthopedics,Medicare,Central Campus,40–59,0.269,Low,5,0
+SYN-00089,2025-12-28,Orthopedics,Private,Central Campus,75+,0.682,High,3,0
+SYN-00090,2025-05-29,Cardiology,Private,North Campus,75+,0.659,High,5,1
+SYN-00091,2025-10-22,Orthopedics,Medicaid,Central Campus,60–74,0.162,Low,1,0
+SYN-00092,2025-02-21,Orthopedics,Private,Central Campus,18–39,0.698,High,2,0
+SYN-00093,2025-05-26,Diabetes,Self-pay,North Campus,18–39,0.41,Moderate,3,0
+SYN-00094,2025-01-10,Cardiology,Private,Central Campus,60–74,0.695,High,9,0
+SYN-00095,2025-06-25,Diabetes,Medicare,North Campus,75+,0.645,Moderate,1,1
+SYN-00096,2025-08-12,Diabetes,Medicare,North Campus,18–39,0.285,Low,6,0
+SYN-00097,2025-07-03,Cardiology,Private,North Campus,75+,0.741,High,8,1
+SYN-00098,2025-09-13,Respiratory,Medicaid,West Campus,60–74,0.435,Moderate,8,0
+SYN-00099,2025-07-30,Diabetes,Medicare,West Campus,75+,0.426,Moderate,6,0
+SYN-00100,2025-06-05,General Medicine,Medicare,West Campus,60–74,0.322,Low,5,0
+SYN-00101,2025-12-27,General Medicine,Private,North Campus,18–39,0.475,Moderate,10,0
+SYN-00102,2025-08-30,Cardiology,Private,North Campus,40–59,0.567,Moderate,1,0
+SYN-00103,2025-09-12,Orthopedics,Private,Central Campus,18–39,0.395,Moderate,3,0
+SYN-00104,2025-01-04,Cardiology,Medicaid,North Campus,40–59,0.467,Moderate,6,0
+SYN-00105,2025-10-25,Orthopedics,Medicaid,Central Campus,60–74,0.506,Moderate,7,0
+SYN-00106,2025-04-19,General Medicine,Medicare,North Campus,60–74,0.359,Moderate,5,1
+SYN-00107,2025-06-29,General Medicine,Medicaid,North Campus,75+,0.72,High,14,1
+SYN-00108,2025-01-15,Cardiology,Medicare,North Campus,40–59,0.587,Moderate,6,0
+SYN-00109,2025-02-26,Cardiology,Private,Central Campus,60–74,0.226,Low,4,0
+SYN-00110,2025-09-29,Cardiology,Medicare,West Campus,60–74,0.682,High,8,1
+SYN-00111,2025-03-26,Orthopedics,Medicaid,North Campus,60–74,0.305,Low,5,0
+SYN-00112,2025-04-10,Diabetes,Private,West Campus,40–59,0.42,Moderate,5,0
+SYN-00113,2025-12-29,Cardiology,Medicare,Central Campus,18–39,0.508,Moderate,3,0
+SYN-00114,2025-06-12,Cardiology,Private,Central Campus,40–59,0.7,High,1,0
+SYN-00115,2025-04-07,Diabetes,Medicare,Central Campus,60–74,0.706,High,6,0
+SYN-00116,2025-02-11,Respiratory,Self-pay,West Campus,40–59,0.272,Low,6,0
+SYN-00117,2025-08-23,General Medicine,Medicaid,Central Campus,75+,0.591,Moderate,6,1
+SYN-00118,2025-02-12,Orthopedics,Medicaid,North Campus,18–39,0.422,Moderate,4,0
+SYN-00119,2025-01-23,Diabetes,Private,Central Campus,60–74,0.22,Low,5,0
+SYN-00120,2025-10-19,General Medicine,Private,Central Campus,75+,0.811,High,10,1
+SYN-00121,2025-08-13,Diabetes,Medicare,Central Campus,40–59,0.423,Moderate,6,0
+SYN-00122,2025-07-15,Cardiology,Medicare,West Campus,40–59,0.193,Low,6,1
+SYN-00123,2025-07-10,Diabetes,Self-pay,North Campus,75+,0.422,Moderate,3,0
+SYN-00124,2025-12-06,Respiratory,Medicaid,North Campus,40–59,0.465,Moderate,4,0
+SYN-00125,2025-11-07,Cardiology,Self-pay,North Campus,40–59,0.294,Low,2,1
+SYN-00126,2025-07-04,Cardiology,Medicaid,North Campus,40–59,0.865,High,10,0
+SYN-00127,2025-01-14,General Medicine,Medicare,Central Campus,40–59,0.169,Low,5,0
+SYN-00128,2025-07-19,Cardiology,Medicaid,Central Campus,60–74,0.608,Moderate,11,0
+SYN-00129,2025-10-17,Respiratory,Medicaid,Central Campus,60–74,0.457,Moderate,1,1
+SYN-00130,2025-04-29,Respiratory,Medicaid,Central Campus,60–74,0.611,Moderate,6,1
+SYN-00131,2025-02-09,General Medicine,Private,Central Campus,75+,0.298,Low,8,0
+SYN-00132,2025-04-09,Neurology,Medicare,Central Campus,40–59,0.099,Low,2,0
+SYN-00133,2025-04-20,Cardiology,Medicare,Central Campus,75+,0.462,Moderate,5,0
+SYN-00134,2025-04-21,Diabetes,Medicare,West Campus,18–39,0.325,Low,8,0
+SYN-00135,2025-03-10,General Medicine,Medicaid,Central Campus,18–39,0.356,Moderate,5,0
+SYN-00136,2025-07-10,General Medicine,Medicare,West Campus,75+,0.335,Low,2,0
+SYN-00137,2025-06-25,Neurology,Medicare,Central Campus,18–39,0.642,Moderate,7,1
+SYN-00138,2025-07-28,Respiratory,Medicare,Central Campus,75+,0.427,Moderate,9,0
+SYN-00139,2025-06-06,Cardiology,Medicaid,Central Campus,40–59,0.508,Moderate,5,0
+SYN-00140,2025-09-03,Diabetes,Medicare,Central Campus,40–59,0.83,High,5,0
+SYN-00141,2025-08-18,Respiratory,Private,West Campus,75+,0.386,Moderate,6,1
+SYN-00142,2025-01-27,Orthopedics,Private,North Campus,75+,0.414,Moderate,5,0
+SYN-00143,2025-06-13,Respiratory,Medicaid,North Campus,60–74,0.499,Moderate,3,1
+SYN-00144,2025-07-15,Orthopedics,Medicaid,West Campus,18–39,0.144,Low,3,0
+SYN-00145,2025-03-03,Orthopedics,Medicaid,Central Campus,60–74,0.135,Low,3,0
+SYN-00146,2025-03-02,Respiratory,Private,West Campus,18–39,0.704,High,9,0
+SYN-00147,2025-09-15,General Medicine,Medicare,North Campus,60–74,0.281,Low,5,0
+SYN-00148,2025-08-31,General Medicine,Medicaid,Central Campus,75+,0.882,High,6,0
+SYN-00149,2025-06-15,Neurology,Private,Central Campus,40–59,0.357,Moderate,7,0
+SYN-00150,2025-12-17,Cardiology,Private,North Campus,60–74,0.605,Moderate,6,0
+SYN-00151,2025-01-08,General Medicine,Private,Central Campus,75+,0.411,Moderate,7,0
+SYN-00152,2025-05-29,Cardiology,Medicare,North Campus,40–59,0.438,Moderate,6,0
+SYN-00153,2025-04-07,Cardiology,Medicare,Central Campus,40–59,0.437,Moderate,6,0
+SYN-00154,2025-05-13,General Medicine,Medicare,West Campus,40–59,0.501,Moderate,2,0
+SYN-00155,2025-11-18,Cardiology,Private,North Campus,75+,0.916,High,7,1
+SYN-00156,2025-10-13,Orthopedics,Medicaid,North Campus,40–59,0.503,Moderate,8,0
+SYN-00157,2025-08-05,Respiratory,Medicaid,North Campus,60–74,0.279,Low,3,0
+SYN-00158,2025-03-20,General Medicine,Private,Central Campus,18–39,0.357,Moderate,2,0
+SYN-00159,2025-09-27,General Medicine,Private,Central Campus,60–74,0.584,Moderate,5,1
+SYN-00160,2025-08-30,General Medicine,Medicaid,North Campus,40–59,0.784,High,4,1
+SYN-00161,2025-09-05,Respiratory,Medicare,West Campus,18–39,0.639,Moderate,8,0
+SYN-00162,2025-03-24,Diabetes,Private,North Campus,40–59,0.188,Low,7,0
+SYN-00163,2025-04-20,Cardiology,Medicare,Central Campus,75+,0.582,Moderate,3,0
+SYN-00164,2025-03-02,Cardiology,Medicaid,Central Campus,75+,0.38,Moderate,4,0
+SYN-00165,2025-01-15,Respiratory,Medicare,Central Campus,18–39,0.755,High,5,0
+SYN-00166,2025-04-02,Respiratory,Medicaid,Central Campus,60–74,0.419,Moderate,4,0
+SYN-00167,2025-11-24,Diabetes,Private,Central Campus,40–59,0.395,Moderate,4,0
+SYN-00168,2025-01-01,Neurology,Medicaid,Central Campus,40–59,0.472,Moderate,8,0
+SYN-00169,2025-01-28,Diabetes,Private,North Campus,75+,0.407,Moderate,7,0
+SYN-00170,2025-04-05,Orthopedics,Private,Central Campus,40–59,0.282,Low,1,0
+SYN-00171,2025-04-06,General Medicine,Self-pay,Central Campus,18–39,0.672,High,5,1
+SYN-00172,2025-12-13,General Medicine,Private,Central Campus,75+,0.686,High,11,0
+SYN-00173,2025-12-02,Cardiology,Medicare,North Campus,60–74,0.515,Moderate,5,0
+SYN-00174,2025-01-28,Cardiology,Private,North Campus,18–39,0.657,High,9,0
+SYN-00175,2025-05-27,Respiratory,Private,Central Campus,40–59,0.466,Moderate,5,1
+SYN-00176,2025-06-19,General Medicine,Private,Central Campus,18–39,0.514,Moderate,5,0
+SYN-00177,2025-12-27,Cardiology,Medicare,North Campus,40–59,0.387,Moderate,5,0
+SYN-00178,2025-03-25,Orthopedics,Medicare,Central Campus,40–59,0.312,Low,1,0
+SYN-00179,2025-04-11,Cardiology,Medicaid,North Campus,40–59,0.446,Moderate,5,0
+SYN-00180,2025-05-19,Neurology,Medicaid,West Campus,18–39,0.498,Moderate,8,1
+SYN-00181,2025-06-26,Respiratory,Private,West Campus,75+,0.558,Moderate,6,0
+SYN-00182,2025-02-17,Neurology,Medicare,Central Campus,60–74,0.426,Moderate,5,0
+SYN-00183,2025-10-31,Cardiology,Medicare,Central Campus,60–74,0.467,Moderate,9,0
+SYN-00184,2025-05-19,Respiratory,Medicaid,North Campus,75+,0.407,Moderate,5,0
+SYN-00185,2025-06-04,Cardiology,Self-pay,Central Campus,18–39,0.275,Low,7,0
+SYN-00186,2025-01-19,Cardiology,Medicare,North Campus,60–74,0.321,Low,5,0
+SYN-00187,2025-04-05,General Medicine,Medicare,West Campus,40–59,0.249,Low,4,0
+SYN-00188,2025-07-06,Neurology,Private,North Campus,75+,0.606,Moderate,7,0
+SYN-00189,2025-11-18,Cardiology,Private,Central Campus,75+,0.551,Moderate,4,0
+SYN-00190,2025-12-27,Diabetes,Medicare,West Campus,60–74,0.341,Low,1,0
+SYN-00191,2025-03-06,Orthopedics,Medicare,Central Campus,75+,0.416,Moderate,2,1
+SYN-00192,2025-05-04,Cardiology,Medicare,West Campus,60–74,0.453,Moderate,3,1
+SYN-00193,2025-09-13,Respiratory,Medicaid,Central Campus,18–39,0.663,High,4,0
+SYN-00194,2025-01-28,General Medicine,Self-pay,North Campus,40–59,0.238,Low,1,0
+SYN-00195,2025-05-31,Respiratory,Medicare,Central Campus,60–74,0.192,Low,6,0
+SYN-00196,2025-12-17,Cardiology,Private,Central Campus,60–74,0.237,Low,3,0
+SYN-00197,2025-02-25,Cardiology,Medicare,West Campus,60–74,0.839,High,4,1
+SYN-00198,2025-04-29,Cardiology,Self-pay,North Campus,18–39,0.781,High,4,1
+SYN-00199,2025-11-09,Orthopedics,Medicare,North Campus,75+,0.471,Moderate,11,0
+SYN-00200,2025-12-05,Respiratory,Private,Central Campus,18–39,0.379,Moderate,7,1
+SYN-00201,2025-12-15,Neurology,Self-pay,North Campus,40–59,0.538,Moderate,8,1
+SYN-00202,2025-02-08,Orthopedics,Medicare,North Campus,60–74,0.163,Low,2,0
+SYN-00203,2025-06-07,Neurology,Private,Central Campus,60–74,0.49,Moderate,4,0
+SYN-00204,2025-06-11,Diabetes,Private,Central Campus,40–59,0.069,Low,4,0
+SYN-00205,2025-04-25,Diabetes,Medicare,Central Campus,75+,0.225,Low,5,1
+SYN-00206,2025-11-02,Diabetes,Medicaid,Central Campus,40–59,0.447,Moderate,2,0
+SYN-00207,2025-05-15,Cardiology,Private,Central Campus,75+,0.473,Moderate,3,0
+SYN-00208,2025-03-02,General Medicine,Self-pay,North Campus,40–59,0.872,High,10,1
+SYN-00209,2025-11-10,Diabetes,Self-pay,North Campus,40–59,0.158,Low,1,0
+SYN-00210,2025-01-22,Cardiology,Medicare,North Campus,40–59,0.182,Low,4,0
+SYN-00211,2025-11-06,Orthopedics,Medicaid,Central Campus,40–59,0.711,High,2,0
+SYN-00212,2025-02-27,Orthopedics,Medicare,Central Campus,60–74,0.658,High,4,1
+SYN-00213,2025-11-18,Orthopedics,Medicaid,West Campus,75+,0.542,Moderate,9,1
+SYN-00214,2025-04-13,Diabetes,Private,North Campus,75+,0.49,Moderate,6,0
+SYN-00215,2025-02-17,Respiratory,Medicare,Central Campus,75+,0.598,Moderate,8,0
+SYN-00216,2025-05-24,Diabetes,Medicaid,North Campus,75+,0.822,High,12,0
+SYN-00217,2025-05-26,Cardiology,Private,Central Campus,40–59,0.168,Low,4,0
+SYN-00218,2025-04-16,General Medicine,Private,Central Campus,40–59,0.637,Moderate,5,1
+SYN-00219,2025-06-28,General Medicine,Private,West Campus,60–74,0.52,Moderate,7,0
+SYN-00220,2025-03-18,Neurology,Medicaid,Central Campus,18–39,0.169,Low,5,0
+SYN-00221,2025-09-28,Respiratory,Medicare,West Campus,40–59,0.344,Low,1,0
+SYN-00222,2025-05-15,Respiratory,Medicaid,West Campus,18–39,0.432,Moderate,5,0
+SYN-00223,2025-09-22,Cardiology,Private,Central Campus,40–59,0.416,Moderate,5,0
+SYN-00224,2025-07-15,Neurology,Medicare,West Campus,75+,0.61,Moderate,7,0
+SYN-00225,2025-05-14,General Medicine,Medicare,West Campus,40–59,0.265,Low,3,0
+SYN-00226,2025-03-06,Cardiology,Private,North Campus,60–74,0.527,Moderate,5,1
+SYN-00227,2025-07-26,General Medicine,Private,North Campus,75+,0.348,Low,4,0
+SYN-00228,2025-11-11,Orthopedics,Medicaid,North Campus,18–39,0.191,Low,5,0
+SYN-00229,2025-04-22,Diabetes,Medicare,North Campus,18–39,0.507,Moderate,3,0
+SYN-00230,2025-07-30,Neurology,Medicaid,West Campus,18–39,0.311,Low,1,1
+SYN-00231,2025-01-15,Diabetes,Private,West Campus,60–74,0.77,High,5,0
+SYN-00232,2025-07-17,Respiratory,Medicare,North Campus,75+,0.401,Moderate,4,1
+SYN-00233,2025-01-08,Diabetes,Medicaid,West Campus,75+,0.645,Moderate,7,0
+SYN-00234,2025-12-18,General Medicine,Medicare,Central Campus,60–74,0.422,Moderate,7,0
+SYN-00235,2025-10-30,Orthopedics,Medicare,West Campus,75+,0.63,Moderate,4,0
+SYN-00236,2025-03-06,Respiratory,Medicaid,North Campus,40–59,0.637,Moderate,6,0
+SYN-00237,2025-05-10,Cardiology,Private,Central Campus,40–59,0.546,Moderate,5,0
+SYN-00238,2025-02-17,Respiratory,Private,Central Campus,40–59,0.441,Moderate,10,0
+SYN-00239,2025-09-07,General Medicine,Medicaid,Central Campus,40–59,0.649,Moderate,7,1
+SYN-00240,2025-03-25,General Medicine,Private,West Campus,60–74,0.654,High,11,0
+SYN-00241,2025-05-11,Neurology,Medicaid,Central Campus,60–74,0.23,Low,8,0
+SYN-00242,2025-12-26,Orthopedics,Medicare,Central Campus,75+,0.468,Moderate,3,0
+SYN-00243,2025-04-20,Respiratory,Private,West Campus,60–74,0.832,High,9,0
+SYN-00244,2025-05-31,Respiratory,Medicare,Central Campus,75+,0.411,Moderate,3,0
+SYN-00245,2025-05-30,General Medicine,Medicare,Central Campus,75+,0.393,Moderate,3,0
+SYN-00246,2025-05-05,General Medicine,Medicare,West Campus,18–39,0.24,Low,3,0
+SYN-00247,2025-10-03,Respiratory,Medicare,North Campus,75+,0.89,High,10,1
+SYN-00248,2025-02-10,Orthopedics,Medicaid,West Campus,60–74,0.266,Low,4,0
+SYN-00249,2025-07-01,Diabetes,Private,West Campus,18–39,0.235,Low,3,0
+SYN-00250,2025-08-07,Orthopedics,Medicare,Central Campus,75+,0.449,Moderate,8,1
+SYN-00251,2025-09-15,General Medicine,Private,West Campus,40–59,0.302,Low,4,1
+SYN-00252,2025-05-23,Respiratory,Private,Central Campus,60–74,0.432,Moderate,2,0
+SYN-00253,2025-04-29,Respiratory,Medicare,West Campus,18–39,0.416,Moderate,5,0
+SYN-00254,2025-09-01,Orthopedics,Self-pay,West Campus,75+,0.668,High,10,1
+SYN-00255,2025-10-15,Orthopedics,Medicaid,West Campus,60–74,0.133,Low,5,1
+SYN-00256,2025-01-29,General Medicine,Medicare,Central Campus,40–59,0.179,Low,3,0
+SYN-00257,2025-05-03,Orthopedics,Private,North Campus,18–39,0.475,Moderate,8,0
+SYN-00258,2025-11-26,Orthopedics,Medicaid,North Campus,60–74,0.516,Moderate,5,0
+SYN-00259,2025-11-03,Diabetes,Private,West Campus,40–59,0.088,Low,2,0
+SYN-00260,2025-11-24,General Medicine,Private,North Campus,40–59,0.58,Moderate,5,0
+SYN-00261,2025-08-11,Orthopedics,Medicare,North Campus,40–59,0.81,High,6,0
+SYN-00262,2025-07-29,General Medicine,Medicaid,Central Campus,40–59,0.165,Low,2,0
+SYN-00263,2025-12-16,General Medicine,Medicaid,North Campus,18–39,0.595,Moderate,5,1
+SYN-00264,2025-08-29,Cardiology,Medicaid,West Campus,75+,0.869,High,8,0
+SYN-00265,2025-01-04,Respiratory,Medicare,West Campus,75+,0.702,High,6,0
+SYN-00266,2025-11-07,General Medicine,Self-pay,North Campus,40–59,0.57,Moderate,5,0
+SYN-00267,2025-08-03,Orthopedics,Self-pay,North Campus,40–59,0.172,Low,1,0
+SYN-00268,2025-12-12,Orthopedics,Private,North Campus,75+,0.598,Moderate,7,0
+SYN-00269,2025-11-06,Cardiology,Private,North Campus,75+,0.744,High,5,0
+SYN-00270,2025-03-20,General Medicine,Medicaid,North Campus,40–59,0.762,High,8,0
+SYN-00271,2025-05-25,Cardiology,Self-pay,Central Campus,40–59,0.66,High,4,1
+SYN-00272,2025-03-16,Diabetes,Private,Central Campus,40–59,0.398,Moderate,7,0
+SYN-00273,2025-08-06,Diabetes,Medicare,Central Campus,75+,0.715,High,4,0
+SYN-00274,2025-08-22,Orthopedics,Medicare,North Campus,75+,0.326,Low,4,1
+SYN-00275,2025-03-29,General Medicine,Medicare,Central Campus,60–74,0.218,Low,5,0
+SYN-00276,2025-12-07,Neurology,Self-pay,Central Campus,40–59,0.17,Low,1,0
+SYN-00277,2025-11-24,General Medicine,Self-pay,North Campus,60–74,0.823,High,6,1
+SYN-00278,2025-09-08,Diabetes,Medicaid,Central Campus,60–74,0.449,Moderate,5,0
+SYN-00279,2025-04-30,General Medicine,Private,West Campus,18–39,0.679,High,8,1
+SYN-00280,2025-04-20,Neurology,Medicare,North Campus,75+,0.431,Moderate,2,1
+SYN-00281,2025-11-14,Respiratory,Private,North Campus,18–39,0.269,Low,5,0
+SYN-00282,2025-11-08,Orthopedics,Private,North Campus,75+,0.477,Moderate,6,1
+SYN-00283,2025-10-22,Cardiology,Private,North Campus,75+,0.467,Moderate,7,0
+SYN-00284,2025-05-06,Orthopedics,Medicaid,Central Campus,60–74,0.712,High,6,0
+SYN-00285,2025-05-22,Cardiology,Medicare,Central Campus,18–39,0.406,Moderate,6,0
+SYN-00286,2025-06-18,Cardiology,Private,West Campus,60–74,0.26,Low,7,0
+SYN-00287,2025-09-10,Neurology,Private,Central Campus,60–74,0.505,Moderate,4,1
+SYN-00288,2025-04-06,Diabetes,Medicare,Central Campus,40–59,0.175,Low,5,0
+SYN-00289,2025-09-01,Orthopedics,Private,North Campus,18–39,0.115,Low,8,0
+SYN-00290,2025-12-29,Neurology,Private,North Campus,60–74,0.721,High,5,1
+SYN-00291,2025-01-17,Diabetes,Medicare,North Campus,18–39,0.333,Low,3,0
+SYN-00292,2025-06-05,Orthopedics,Self-pay,North Campus,60–74,0.214,Low,1,1
+SYN-00293,2025-08-15,Orthopedics,Private,West Campus,75+,0.329,Low,5,0
+SYN-00294,2025-11-05,Respiratory,Self-pay,Central Campus,40–59,0.354,Moderate,3,1
+SYN-00295,2025-09-01,General Medicine,Medicare,North Campus,18–39,0.132,Low,1,0
+SYN-00296,2025-07-30,General Medicine,Medicaid,West Campus,75+,0.749,High,7,1
+SYN-00297,2025-11-04,Respiratory,Medicaid,Central Campus,40–59,0.318,Low,5,0
+SYN-00298,2025-10-02,Orthopedics,Medicare,North Campus,18–39,0.131,Low,1,0
+SYN-00299,2025-09-06,General Medicine,Medicaid,West Campus,18–39,0.367,Moderate,4,0
+SYN-00300,2025-12-27,Diabetes,Medicare,North Campus,75+,0.561,Moderate,7,0
+SYN-00301,2025-09-17,Diabetes,Medicare,Central Campus,75+,0.36,Moderate,3,0
+SYN-00302,2025-05-09,Cardiology,Medicare,Central Campus,40–59,0.826,High,6,0
+SYN-00303,2025-12-28,Orthopedics,Medicare,Central Campus,75+,0.269,Low,5,1
+SYN-00304,2025-12-03,Cardiology,Medicare,North Campus,75+,0.862,High,7,0
+SYN-00305,2025-03-23,Respiratory,Private,Central Campus,18–39,0.725,High,8,1
+SYN-00306,2025-03-28,Respiratory,Private,Central Campus,60–74,0.402,Moderate,4,0
+SYN-00307,2025-07-24,Respiratory,Medicaid,Central Campus,60–74,0.382,Moderate,5,0
+SYN-00308,2025-08-27,Diabetes,Medicare,Central Campus,18–39,0.565,Moderate,4,0
+SYN-00309,2025-04-25,Orthopedics,Medicare,Central Campus,40–59,0.528,Moderate,5,0
+SYN-00310,2025-05-24,Orthopedics,Private,North Campus,18–39,0.557,Moderate,6,0
+SYN-00311,2025-02-20,General Medicine,Self-pay,North Campus,40–59,0.428,Moderate,5,1
+SYN-00312,2025-03-10,Respiratory,Private,Central Campus,75+,0.61,Moderate,9,1
+SYN-00313,2025-08-03,General Medicine,Medicaid,North Campus,60–74,0.374,Moderate,3,0
+SYN-00314,2025-09-09,Cardiology,Medicare,West Campus,60–74,0.476,Moderate,1,0
+SYN-00315,2025-11-27,Orthopedics,Private,North Campus,75+,0.526,Moderate,10,0
+SYN-00316,2025-11-09,Orthopedics,Medicaid,Central Campus,75+,0.593,Moderate,8,0
+SYN-00317,2025-01-11,General Medicine,Private,North Campus,75+,0.584,Moderate,5,0
+SYN-00318,2025-07-14,Respiratory,Medicare,West Campus,40–59,0.565,Moderate,5,0
+SYN-00319,2025-01-01,Diabetes,Medicare,North Campus,60–74,0.338,Low,2,0
+SYN-00320,2025-10-30,Orthopedics,Medicare,West Campus,40–59,0.722,High,6,1
+SYN-00321,2025-05-08,Diabetes,Private,North Campus,40–59,0.536,Moderate,5,0
+SYN-00322,2025-03-22,Cardiology,Medicaid,North Campus,75+,0.558,Moderate,7,0
+SYN-00323,2025-08-01,Respiratory,Medicaid,Central Campus,75+,0.645,Moderate,1,0
+SYN-00324,2025-05-16,General Medicine,Self-pay,Central Campus,60–74,0.459,Moderate,5,1
+SYN-00325,2025-11-22,Cardiology,Self-pay,Central Campus,75+,0.814,High,7,0
+SYN-00326,2025-01-19,Respiratory,Medicare,North Campus,75+,0.865,High,5,0
+SYN-00327,2025-05-15,Respiratory,Medicaid,Central Campus,40–59,0.147,Low,3,1
+SYN-00328,2025-07-19,Neurology,Private,North Campus,18–39,0.562,Moderate,5,0
+SYN-00329,2025-06-29,Respiratory,Medicare,Central Campus,40–59,0.549,Moderate,5,0
+SYN-00330,2025-08-16,General Medicine,Medicare,North Campus,60–74,0.734,High,7,0
+SYN-00331,2025-09-07,Orthopedics,Private,North Campus,18–39,0.248,Low,3,0
+SYN-00332,2025-01-24,Diabetes,Medicare,West Campus,18–39,0.679,High,6,0
+SYN-00333,2025-01-12,Cardiology,Medicaid,North Campus,40–59,0.964,High,10,0
+SYN-00334,2025-07-24,Diabetes,Private,North Campus,60–74,0.302,Low,8,0
+SYN-00335,2025-01-11,Orthopedics,Medicare,North Campus,60–74,0.644,Moderate,6,0
+SYN-00336,2025-06-15,General Medicine,Private,Central Campus,60–74,0.137,Low,1,0
+SYN-00337,2025-04-04,Respiratory,Private,Central Campus,18–39,0.293,Low,6,0
+SYN-00338,2025-07-04,Neurology,Private,Central Campus,75+,0.441,Moderate,1,0
+SYN-00339,2025-12-05,General Medicine,Medicare,Central Campus,75+,0.304,Low,3,0
+SYN-00340,2025-03-07,General Medicine,Private,West Campus,75+,0.428,Moderate,4,0
+SYN-00341,2025-12-17,Diabetes,Medicare,Central Campus,40–59,0.629,Moderate,7,0
+SYN-00342,2025-01-27,Cardiology,Private,North Campus,60–74,0.596,Moderate,7,0
+SYN-00343,2025-09-02,Cardiology,Medicare,West Campus,75+,0.696,High,9,1
+SYN-00344,2025-05-27,Neurology,Private,North Campus,18–39,0.15,Low,7,0
+SYN-00345,2025-12-05,General Medicine,Medicaid,North Campus,60–74,0.338,Low,3,0
+SYN-00346,2025-01-19,Diabetes,Private,North Campus,75+,0.414,Moderate,3,0
+SYN-00347,2025-01-21,Cardiology,Medicaid,North Campus,18–39,0.343,Low,4,0
+SYN-00348,2025-09-16,General Medicine,Self-pay,West Campus,60–74,0.576,Moderate,6,0
+SYN-00349,2025-08-14,Diabetes,Self-pay,West Campus,40–59,0.679,High,1,0
+SYN-00350,2025-06-26,Orthopedics,Self-pay,Central Campus,75+,0.668,High,6,0
+SYN-00351,2025-02-10,Diabetes,Private,North Campus,18–39,0.235,Low,6,0
+SYN-00352,2025-03-04,General Medicine,Medicaid,Central Campus,75+,0.459,Moderate,6,0
+SYN-00353,2025-01-06,Respiratory,Medicaid,Central Campus,40–59,0.156,Low,2,0
+SYN-00354,2025-12-26,Diabetes,Private,Central Campus,75+,0.796,High,7,0
+SYN-00355,2025-01-18,Diabetes,Medicare,North Campus,75+,0.56,Moderate,8,0
+SYN-00356,2025-03-08,Cardiology,Private,Central Campus,75+,0.833,High,6,0
+SYN-00357,2025-03-10,General Medicine,Self-pay,West Campus,60–74,0.466,Moderate,8,0
+SYN-00358,2025-12-23,Orthopedics,Self-pay,North Campus,75+,0.566,Moderate,8,0
+SYN-00359,2025-06-08,General Medicine,Private,North Campus,60–74,0.229,Low,7,0
+SYN-00360,2025-12-26,General Medicine,Medicare,Central Campus,40–59,0.229,Low,6,1
+SYN-00361,2025-02-27,Neurology,Medicaid,Central Campus,75+,0.506,Moderate,4,0
+SYN-00362,2025-11-11,Orthopedics,Medicare,Central Campus,60–74,0.364,Moderate,4,0
+SYN-00363,2025-01-13,Orthopedics,Medicare,Central Campus,40–59,0.311,Low,4,0
+SYN-00364,2025-04-02,Cardiology,Private,Central Campus,60–74,0.132,Low,1,1
+SYN-00365,2025-09-12,Neurology,Medicaid,North Campus,75+,0.816,High,2,0
+SYN-00366,2025-04-18,Diabetes,Medicare,West Campus,75+,0.493,Moderate,9,0
+SYN-00367,2025-08-06,Diabetes,Medicare,North Campus,40–59,0.334,Low,4,1
+SYN-00368,2025-01-14,General Medicine,Medicaid,Central Campus,40–59,0.278,Low,4,0
+SYN-00369,2025-03-01,Orthopedics,Medicaid,Central Campus,40–59,0.498,Moderate,3,0
+SYN-00370,2025-01-16,Orthopedics,Private,North Campus,40–59,0.629,Moderate,3,0
+SYN-00371,2025-01-19,Cardiology,Medicare,Central Campus,40–59,0.139,Low,1,0
+SYN-00372,2025-02-28,General Medicine,Private,Central Campus,40–59,0.736,High,8,1
+SYN-00373,2025-04-17,Cardiology,Private,Central Campus,40–59,0.501,Moderate,4,0
+SYN-00374,2025-11-04,Orthopedics,Private,North Campus,40–59,0.487,Moderate,10,1
+SYN-00375,2025-05-10,Orthopedics,Private,Central Campus,18–39,0.163,Low,4,0
+SYN-00376,2025-11-28,Neurology,Medicare,North Campus,75+,0.299,Low,1,1
+SYN-00377,2025-07-16,Orthopedics,Medicare,Central Campus,18–39,0.454,Moderate,2,0
+SYN-00378,2025-03-02,General Medicine,Medicaid,Central Campus,40–59,0.528,Moderate,3,1
+SYN-00379,2025-06-28,General Medicine,Self-pay,North Campus,18–39,0.13,Low,2,0
+SYN-00380,2025-04-18,Diabetes,Private,Central Campus,18–39,0.418,Moderate,6,0
+SYN-00381,2025-07-15,Orthopedics,Medicare,North Campus,60–74,0.256,Low,3,0
+SYN-00382,2025-11-11,Cardiology,Medicaid,Central Campus,75+,0.651,High,6,0
+SYN-00383,2025-07-13,Orthopedics,Private,North Campus,60–74,0.455,Moderate,5,0
+SYN-00384,2025-09-28,Respiratory,Medicaid,West Campus,40–59,0.274,Low,7,0
+SYN-00385,2025-05-13,General Medicine,Private,Central Campus,75+,0.464,Moderate,4,0
+SYN-00386,2025-07-27,Diabetes,Medicaid,North Campus,18–39,0.594,Moderate,1,0
+SYN-00387,2025-09-25,Respiratory,Private,Central Campus,18–39,0.617,Moderate,4,1
+SYN-00388,2025-05-04,Neurology,Private,North Campus,60–74,0.639,Moderate,7,0
+SYN-00389,2025-12-20,General Medicine,Private,Central Campus,75+,0.581,Moderate,6,0
+SYN-00390,2025-11-26,General Medicine,Medicare,Central Campus,60–74,0.11,Low,1,0
+SYN-00391,2025-05-14,General Medicine,Private,North Campus,75+,0.342,Low,4,0
+SYN-00392,2025-07-25,Cardiology,Medicare,Central Campus,40–59,0.192,Low,5,0
+SYN-00393,2025-06-09,General Medicine,Private,Central Campus,60–74,0.34,Low,5,0
+SYN-00394,2025-08-23,Diabetes,Medicaid,Central Campus,75+,0.734,High,7,0
+SYN-00395,2025-08-24,Orthopedics,Medicare,West Campus,60–74,0.133,Low,1,0
+SYN-00396,2025-10-08,Respiratory,Medicare,West Campus,40–59,0.153,Low,3,0
+SYN-00397,2025-05-21,Neurology,Medicare,Central Campus,60–74,0.536,Moderate,7,1
+SYN-00398,2025-03-20,General Medicine,Private,West Campus,18–39,0.45,Moderate,4,0
+SYN-00399,2025-05-09,Orthopedics,Medicare,North Campus,75+,0.443,Moderate,4,1
+SYN-00400,2025-12-22,General Medicine,Self-pay,Central Campus,18–39,0.363,Moderate,4,0
+SYN-00401,2025-08-06,Orthopedics,Medicaid,Central Campus,75+,0.387,Moderate,5,1
+SYN-00402,2025-07-10,Cardiology,Private,North Campus,75+,0.781,High,5,1
+SYN-00403,2025-06-02,Orthopedics,Private,Central Campus,75+,0.343,Low,7,0
+SYN-00404,2025-10-10,Cardiology,Medicare,North Campus,75+,0.522,Moderate,3,0
+SYN-00405,2025-09-20,Cardiology,Medicare,Central Campus,40–59,0.606,Moderate,9,0
+SYN-00406,2025-06-07,Cardiology,Medicare,North Campus,60–74,0.277,Low,6,0
+SYN-00407,2025-07-25,Orthopedics,Private,Central Campus,18–39,0.719,High,9,1
+SYN-00408,2025-09-08,Orthopedics,Medicare,Central Campus,40–59,0.287,Low,1,0
+SYN-00409,2025-01-25,Cardiology,Medicaid,North Campus,75+,0.349,Low,7,1
+SYN-00410,2025-04-28,Cardiology,Medicaid,North Campus,60–74,0.162,Low,4,0
+SYN-00411,2025-09-22,Diabetes,Medicare,North Campus,40–59,0.862,High,7,0
+SYN-00412,2025-01-24,Cardiology,Medicare,North Campus,60–74,0.555,Moderate,6,0
+SYN-00413,2025-08-23,Respiratory,Medicare,Central Campus,18–39,0.411,Moderate,5,0
+SYN-00414,2025-02-27,Respiratory,Private,West Campus,60–74,0.506,Moderate,7,0
+SYN-00415,2025-01-07,Cardiology,Private,West Campus,60–74,0.262,Low,1,0
+SYN-00416,2025-07-18,Cardiology,Private,North Campus,18–39,0.348,Low,9,0
+SYN-00417,2025-01-11,Cardiology,Medicaid,North Campus,75+,0.868,High,11,0
+SYN-00418,2025-04-27,Diabetes,Private,West Campus,18–39,0.245,Low,2,0
+SYN-00419,2025-12-16,Neurology,Private,North Campus,60–74,0.448,Moderate,6,0
+SYN-00420,2025-10-03,Respiratory,Private,North Campus,40–59,0.622,Moderate,4,1
+SYN-00421,2025-11-10,Respiratory,Medicare,Central Campus,40–59,0.848,High,6,0
+SYN-00422,2025-06-05,Neurology,Medicaid,North Campus,75+,0.883,High,9,1
+SYN-00423,2025-11-09,General Medicine,Medicaid,Central Campus,18–39,0.309,Low,1,0
+SYN-00424,2025-05-17,Orthopedics,Private,Central Campus,60–74,0.418,Moderate,5,1
+SYN-00425,2025-12-01,General Medicine,Self-pay,Central Campus,40–59,0.485,Moderate,3,0
+SYN-00426,2025-12-03,Orthopedics,Medicaid,North Campus,40–59,0.761,High,7,0
+SYN-00427,2025-03-30,Respiratory,Medicaid,Central Campus,60–74,0.302,Low,2,0
+SYN-00428,2025-09-01,Cardiology,Medicare,West Campus,60–74,0.513,Moderate,8,1
+SYN-00429,2025-10-24,Cardiology,Medicaid,North Campus,75+,0.98,High,10,1
+SYN-00430,2025-02-11,Neurology,Private,North Campus,40–59,0.424,Moderate,6,0
+SYN-00431,2025-07-22,Cardiology,Medicare,West Campus,40–59,0.227,Low,5,0
+SYN-00432,2025-07-08,Respiratory,Private,North Campus,18–39,0.28,Low,4,0
+SYN-00433,2025-11-28,Cardiology,Medicare,North Campus,75+,0.769,High,3,0
+SYN-00434,2025-03-30,General Medicine,Medicare,West Campus,40–59,0.383,Moderate,5,0
+SYN-00435,2025-06-16,Cardiology,Private,North Campus,60–74,0.336,Low,4,0
+SYN-00436,2025-06-03,Orthopedics,Self-pay,Central Campus,40–59,0.303,Low,4,1
+SYN-00437,2025-05-30,Respiratory,Medicare,North Campus,60–74,0.301,Low,4,0
+SYN-00438,2025-10-12,Diabetes,Medicaid,North Campus,40–59,0.57,Moderate,6,1
+SYN-00439,2025-02-22,Diabetes,Private,North Campus,60–74,0.537,Moderate,9,0
+SYN-00440,2025-10-25,General Medicine,Private,Central Campus,40–59,0.66,High,5,0
+SYN-00441,2025-04-06,Respiratory,Medicare,North Campus,60–74,0.68,High,8,0
+SYN-00442,2025-07-17,Cardiology,Medicare,North Campus,40–59,0.642,Moderate,11,1
+SYN-00443,2025-02-24,General Medicine,Private,North Campus,75+,0.477,Moderate,6,1
+SYN-00444,2025-01-11,Neurology,Medicare,Central Campus,40–59,0.472,Moderate,6,0
+SYN-00445,2025-02-25,Diabetes,Private,West Campus,60–74,0.587,Moderate,5,0
+SYN-00446,2025-02-06,Respiratory,Private,West Campus,60–74,0.562,Moderate,3,0
+SYN-00447,2025-11-14,Respiratory,Private,Central Campus,40–59,0.688,High,12,0
+SYN-00448,2025-08-12,Orthopedics,Private,Central Campus,18–39,0.309,Low,4,0
+SYN-00449,2025-03-26,General Medicine,Medicare,North Campus,18–39,0.64,Moderate,4,0
+SYN-00450,2025-02-17,General Medicine,Private,Central Campus,60–74,0.239,Low,5,1
+SYN-00451,2025-03-09,Respiratory,Private,Central Campus,75+,0.578,Moderate,5,0
+SYN-00452,2025-03-01,Respiratory,Medicare,Central Campus,75+,0.658,High,3,0
+SYN-00453,2025-02-02,Respiratory,Private,North Campus,40–59,0.442,Moderate,7,0
+SYN-00454,2025-04-12,General Medicine,Private,West Campus,40–59,0.18,Low,1,0
+SYN-00455,2025-06-09,Orthopedics,Private,Central Campus,60–74,0.392,Moderate,6,1
+SYN-00456,2025-03-16,Diabetes,Private,Central Campus,18–39,0.233,Low,8,0
+SYN-00457,2025-12-29,Cardiology,Private,West Campus,60–74,0.407,Moderate,5,0
+SYN-00458,2025-10-03,General Medicine,Medicare,Central Campus,40–59,0.229,Low,1,0
+SYN-00459,2025-05-30,Orthopedics,Medicare,Central Campus,60–74,0.275,Low,4,0
+SYN-00460,2025-12-27,Diabetes,Private,North Campus,40–59,0.671,High,3,0
+SYN-00461,2025-02-17,Respiratory,Private,North Campus,75+,0.298,Low,6,0
+SYN-00462,2025-03-23,Cardiology,Medicaid,Central Campus,60–74,0.352,Moderate,8,0
+SYN-00463,2025-09-22,General Medicine,Medicare,North Campus,60–74,0.689,High,2,0
+SYN-00464,2025-05-26,Cardiology,Medicare,Central Campus,40–59,0.524,Moderate,5,0
+SYN-00465,2025-05-30,Diabetes,Medicare,North Campus,18–39,0.521,Moderate,12,0
+SYN-00466,2025-11-05,General Medicine,Medicaid,West Campus,60–74,0.494,Moderate,7,1
+SYN-00467,2025-04-06,Cardiology,Private,North Campus,60–74,0.747,High,6,0
+SYN-00468,2025-04-23,Orthopedics,Private,North Campus,18–39,0.487,Moderate,6,0
+SYN-00469,2025-03-19,General Medicine,Private,Central Campus,40–59,0.151,Low,4,0
+SYN-00470,2025-09-08,General Medicine,Medicare,North Campus,75+,0.558,Moderate,5,1
+SYN-00471,2025-10-21,General Medicine,Private,North Campus,60–74,0.317,Low,5,0
+SYN-00472,2025-02-10,Neurology,Medicaid,North Campus,40–59,0.2,Low,7,0
+SYN-00473,2025-05-29,Diabetes,Private,North Campus,60–74,0.284,Low,5,0
+SYN-00474,2025-04-20,Cardiology,Medicaid,Central Campus,75+,0.98,High,6,0
+SYN-00475,2025-03-18,Diabetes,Medicaid,Central Campus,75+,0.802,High,5,1
+SYN-00476,2025-05-20,Cardiology,Medicare,Central Campus,40–59,0.555,Moderate,4,0
+SYN-00477,2025-05-19,Diabetes,Private,Central Campus,60–74,0.744,High,7,0
+SYN-00478,2025-03-17,Respiratory,Medicaid,West Campus,75+,0.526,Moderate,5,0
+SYN-00479,2025-09-29,Cardiology,Medicare,Central Campus,60–74,0.616,Moderate,8,0
+SYN-00480,2025-11-22,Diabetes,Private,North Campus,18–39,0.437,Moderate,5,0
+SYN-00481,2025-08-12,Orthopedics,Private,West Campus,60–74,0.515,Moderate,8,0
+SYN-00482,2025-01-11,General Medicine,Medicare,Central Campus,18–39,0.178,Low,2,0
+SYN-00483,2025-01-08,Neurology,Medicare,West Campus,60–74,0.063,Low,4,0
+SYN-00484,2025-10-23,Cardiology,Medicaid,Central Campus,75+,0.749,High,7,0
+SYN-00485,2025-06-09,Neurology,Medicare,Central Campus,60–74,0.243,Low,4,1
+SYN-00486,2025-08-12,Respiratory,Medicare,Central Campus,60–74,0.375,Moderate,5,0
+SYN-00487,2025-07-22,General Medicine,Private,West Campus,60–74,0.409,Moderate,2,0
+SYN-00488,2025-09-18,Neurology,Private,North Campus,18–39,0.118,Low,3,0
+SYN-00489,2025-01-09,General Medicine,Private,North Campus,40–59,0.339,Low,7,0
+SYN-00490,2025-02-28,General Medicine,Private,West Campus,40–59,0.168,Low,1,0
+SYN-00491,2025-06-14,Cardiology,Medicare,Central Campus,40–59,0.726,High,6,0
+SYN-00492,2025-11-11,General Medicine,Private,Central Campus,75+,0.592,Moderate,6,1
+SYN-00493,2025-12-03,Cardiology,Private,North Campus,40–59,0.276,Low,7,1
+SYN-00494,2025-09-14,Neurology,Medicare,North Campus,60–74,0.73,High,6,1
+SYN-00495,2025-06-21,General Medicine,Medicare,West Campus,40–59,0.359,Moderate,4,1
+SYN-00496,2025-03-09,General Medicine,Private,Central Campus,60–74,0.767,High,10,1
+SYN-00497,2025-11-27,Diabetes,Self-pay,North Campus,75+,0.354,Moderate,5,0
+SYN-00498,2025-09-25,Respiratory,Private,Central Campus,18–39,0.256,Low,6,0
+SYN-00499,2025-09-20,Cardiology,Medicaid,North Campus,18–39,0.838,High,5,1
+SYN-00500,2025-05-21,Respiratory,Medicaid,Central Campus,18–39,0.223,Low,8,0
+SYN-00501,2025-01-08,Diabetes,Medicare,North Campus,75+,0.145,Low,3,1
+SYN-00502,2025-08-21,Cardiology,Medicare,North Campus,75+,0.874,High,6,1
+SYN-00503,2025-03-31,Respiratory,Medicare,North Campus,18–39,0.386,Moderate,6,0
+SYN-00504,2025-05-29,Orthopedics,Private,West Campus,75+,0.315,Low,6,0
+SYN-00505,2025-11-02,Respiratory,Private,North Campus,40–59,0.201,Low,1,0
+SYN-00506,2025-12-20,Orthopedics,Self-pay,North Campus,18–39,0.673,High,5,0
+SYN-00507,2025-11-06,Cardiology,Private,Central Campus,18–39,0.758,High,4,0
+SYN-00508,2025-09-27,General Medicine,Medicaid,West Campus,40–59,0.086,Low,4,0
+SYN-00509,2025-10-15,Neurology,Private,North Campus,75+,0.722,High,11,1
+SYN-00510,2025-07-22,Diabetes,Private,North Campus,75+,0.692,High,8,0
+SYN-00511,2025-04-10,Neurology,Private,Central Campus,40–59,0.78,High,8,1
+SYN-00512,2025-10-09,Respiratory,Private,Central Campus,18–39,0.829,High,5,0
+SYN-00513,2025-09-07,Cardiology,Private,Central Campus,18–39,0.714,High,9,1
+SYN-00514,2025-01-25,General Medicine,Private,North Campus,18–39,0.174,Low,6,0
+SYN-00515,2025-03-31,Cardiology,Self-pay,North Campus,18–39,0.519,Moderate,8,0
+SYN-00516,2025-07-18,Orthopedics,Medicare,West Campus,60–74,0.178,Low,6,0
+SYN-00517,2025-12-21,General Medicine,Private,North Campus,60–74,0.307,Low,4,0
+SYN-00518,2025-12-15,Cardiology,Medicaid,Central Campus,75+,0.576,Moderate,5,0
+SYN-00519,2025-11-04,Diabetes,Medicaid,North Campus,60–74,0.122,Low,7,0
+SYN-00520,2025-11-22,Orthopedics,Medicaid,West Campus,75+,0.407,Moderate,8,0
+SYN-00521,2025-03-03,Cardiology,Self-pay,West Campus,18–39,0.379,Moderate,9,0
+SYN-00522,2025-03-22,Orthopedics,Medicaid,North Campus,18–39,0.023,Low,1,0
+SYN-00523,2025-03-16,Orthopedics,Private,North Campus,18–39,0.508,Moderate,7,0
+SYN-00524,2025-10-26,General Medicine,Private,West Campus,60–74,0.439,Moderate,5,1
+SYN-00525,2025-01-21,General Medicine,Private,Central Campus,75+,0.437,Moderate,5,0
+SYN-00526,2025-02-20,General Medicine,Medicaid,North Campus,75+,0.507,Moderate,3,0
+SYN-00527,2025-10-10,Cardiology,Self-pay,West Campus,60–74,0.361,Moderate,3,0
+SYN-00528,2025-08-01,Cardiology,Medicare,West Campus,60–74,0.269,Low,3,0
+SYN-00529,2025-08-28,Respiratory,Medicaid,North Campus,18–39,0.53,Moderate,4,0
+SYN-00530,2025-06-08,Respiratory,Private,West Campus,60–74,0.82,High,7,1
+SYN-00531,2025-09-23,Diabetes,Medicaid,Central Campus,75+,0.738,High,10,0
+SYN-00532,2025-08-27,Neurology,Medicare,North Campus,40–59,0.53,Moderate,5,0
+SYN-00533,2025-02-10,General Medicine,Private,Central Campus,40–59,0.781,High,7,0
+SYN-00534,2025-12-22,Cardiology,Medicare,North Campus,40–59,0.307,Low,3,0
+SYN-00535,2025-05-20,Diabetes,Private,North Campus,75+,0.356,Moderate,1,0
+SYN-00536,2025-02-07,General Medicine,Private,Central Campus,75+,0.801,High,5,0
+SYN-00537,2025-08-15,Respiratory,Medicare,North Campus,60–74,0.242,Low,7,0
+SYN-00538,2025-03-29,General Medicine,Medicaid,Central Campus,75+,0.408,Moderate,9,0
+SYN-00539,2025-12-08,General Medicine,Medicare,Central Campus,40–59,0.78,High,7,1
+SYN-00540,2025-08-27,Diabetes,Medicare,Central Campus,75+,0.928,High,10,0
+SYN-00541,2025-06-04,Cardiology,Medicare,West Campus,18–39,0.466,Moderate,4,0
+SYN-00542,2025-06-12,Respiratory,Medicare,North Campus,60–74,0.247,Low,4,0
+SYN-00543,2025-06-01,Cardiology,Medicaid,Central Campus,40–59,0.208,Low,6,0
+SYN-00544,2025-04-16,General Medicine,Medicaid,West Campus,60–74,0.395,Moderate,5,0
+SYN-00545,2025-10-24,Cardiology,Medicare,North Campus,40–59,0.216,Low,1,0
+SYN-00546,2025-06-05,General Medicine,Medicaid,Central Campus,40–59,0.527,Moderate,10,0
+SYN-00547,2025-03-27,Orthopedics,Medicare,Central Campus,75+,0.605,Moderate,9,0
+SYN-00548,2025-08-30,General Medicine,Private,Central Campus,60–74,0.286,Low,2,0
+SYN-00549,2025-03-29,Respiratory,Medicaid,Central Campus,60–74,0.882,High,5,0
+SYN-00550,2025-05-25,Neurology,Self-pay,North Campus,40–59,0.395,Moderate,5,0
+SYN-00551,2025-08-28,Respiratory,Medicaid,Central Campus,60–74,0.759,High,9,1
+SYN-00552,2025-09-16,Respiratory,Private,Central Campus,40–59,0.293,Low,1,0
+SYN-00553,2025-05-27,Diabetes,Medicare,West Campus,40–59,0.402,Moderate,5,1
+SYN-00554,2025-08-24,General Medicine,Medicaid,Central Campus,40–59,0.311,Low,10,0
+SYN-00555,2025-05-16,General Medicine,Medicare,North Campus,18–39,0.507,Moderate,6,0
+SYN-00556,2025-08-08,General Medicine,Medicare,North Campus,75+,0.57,Moderate,2,0
+SYN-00557,2025-09-10,Cardiology,Medicare,West Campus,40–59,0.513,Moderate,7,0
+SYN-00558,2025-09-02,Orthopedics,Private,Central Campus,40–59,0.156,Low,3,0
+SYN-00559,2025-08-07,Respiratory,Medicare,West Campus,40–59,0.575,Moderate,4,0
+SYN-00560,2025-02-16,Respiratory,Private,North Campus,40–59,0.288,Low,2,0
+SYN-00561,2025-10-30,Respiratory,Medicare,North Campus,60–74,0.7,High,6,1
+SYN-00562,2025-05-20,Orthopedics,Medicaid,Central Campus,75+,0.25,Low,4,0
+SYN-00563,2025-02-26,Respiratory,Private,North Campus,75+,0.804,High,6,1
+SYN-00564,2025-02-26,Cardiology,Medicare,West Campus,75+,0.507,Moderate,3,0
+SYN-00565,2025-10-03,General Medicine,Medicare,North Campus,18–39,0.025,Low,1,0
+SYN-00566,2025-06-30,General Medicine,Private,Central Campus,40–59,0.376,Moderate,8,0
+SYN-00567,2025-10-04,General Medicine,Medicare,Central Campus,60–74,0.588,Moderate,7,0
+SYN-00568,2025-05-23,General Medicine,Private,Central Campus,40–59,0.114,Low,1,0
+SYN-00569,2025-05-30,Diabetes,Medicaid,West Campus,75+,0.541,Moderate,6,0
+SYN-00570,2025-06-15,Orthopedics,Medicare,Central Campus,40–59,0.257,Low,8,0
+SYN-00571,2025-03-23,Diabetes,Private,Central Campus,40–59,0.355,Moderate,5,0
+SYN-00572,2025-11-27,Orthopedics,Medicaid,West Campus,75+,0.369,Moderate,5,0
+SYN-00573,2025-02-15,Respiratory,Medicare,Central Campus,40–59,0.208,Low,4,0
+SYN-00574,2025-04-28,Respiratory,Medicaid,Central Campus,75+,0.559,Moderate,3,1
+SYN-00575,2025-03-07,Diabetes,Medicaid,North Campus,40–59,0.277,Low,6,0
+SYN-00576,2025-04-15,Orthopedics,Private,North Campus,75+,0.642,Moderate,4,0
+SYN-00577,2025-07-22,Orthopedics,Medicaid,West Campus,75+,0.969,High,9,0
+SYN-00578,2025-07-04,General Medicine,Medicare,Central Campus,40–59,0.343,Low,5,0
+SYN-00579,2025-06-13,Respiratory,Private,West Campus,60–74,0.388,Moderate,5,0
+SYN-00580,2025-10-17,Respiratory,Self-pay,Central Campus,75+,0.556,Moderate,6,0
+SYN-00581,2025-09-24,Diabetes,Medicare,Central Campus,18–39,0.491,Moderate,8,0
+SYN-00582,2025-09-02,Orthopedics,Private,Central Campus,40–59,0.221,Low,4,0
+SYN-00583,2025-12-10,Cardiology,Private,West Campus,75+,0.89,High,12,0
+SYN-00584,2025-12-16,General Medicine,Self-pay,Central Campus,60–74,0.088,Low,1,0
+SYN-00585,2025-11-10,Diabetes,Private,Central Campus,60–74,0.54,Moderate,4,0
+SYN-00586,2025-07-15,General Medicine,Medicare,North Campus,60–74,0.685,High,8,0
+SYN-00587,2025-11-20,Diabetes,Medicare,North Campus,60–74,0.42,Moderate,3,1
+SYN-00588,2025-05-05,Respiratory,Private,Central Campus,75+,0.751,High,7,0
+SYN-00589,2025-05-04,Cardiology,Self-pay,Central Campus,75+,0.476,Moderate,7,0
+SYN-00590,2025-11-18,Respiratory,Self-pay,West Campus,75+,0.744,High,9,1
+SYN-00591,2025-05-10,Neurology,Medicare,Central Campus,40–59,0.547,Moderate,8,0
+SYN-00592,2025-01-22,Neurology,Medicare,Central Campus,75+,0.419,Moderate,3,1
+SYN-00593,2025-05-28,Respiratory,Medicaid,North Campus,18–39,0.244,Low,5,0
+SYN-00594,2025-08-07,Cardiology,Medicare,Central Campus,75+,0.98,High,12,1
+SYN-00595,2025-09-18,Cardiology,Private,Central Campus,40–59,0.351,Moderate,3,0
+SYN-00596,2025-06-03,Respiratory,Medicare,North Campus,75+,0.573,Moderate,4,1
+SYN-00597,2025-01-17,Cardiology,Medicare,West Campus,60–74,0.683,High,6,0
+SYN-00598,2025-07-10,Respiratory,Private,Central Campus,60–74,0.38,Moderate,8,1
+SYN-00599,2025-08-01,Orthopedics,Medicaid,North Campus,60–74,0.418,Moderate,6,0
+SYN-00600,2025-07-15,Cardiology,Self-pay,Central Campus,60–74,0.7,High,6,0
+SYN-00601,2025-06-13,Diabetes,Private,North Campus,75+,0.459,Moderate,5,1
+SYN-00602,2025-03-12,Respiratory,Medicare,North Campus,75+,0.711,High,6,1
+SYN-00603,2025-09-17,Neurology,Medicare,North Campus,60–74,0.414,Moderate,2,0
+SYN-00604,2025-05-02,Cardiology,Private,North Campus,40–59,0.26,Low,1,0
+SYN-00605,2025-07-13,Cardiology,Private,Central Campus,75+,0.416,Moderate,4,0
+SYN-00606,2025-01-19,Respiratory,Private,Central Campus,60–74,0.833,High,6,1
+SYN-00607,2025-09-25,Orthopedics,Medicaid,North Campus,60–74,0.519,Moderate,8,0
+SYN-00608,2025-01-12,Respiratory,Self-pay,Central Campus,75+,0.62,Moderate,3,1
+SYN-00609,2025-06-08,Diabetes,Private,North Campus,18–39,0.43,Moderate,3,1
+SYN-00610,2025-06-01,Diabetes,Private,Central Campus,60–74,0.168,Low,4,1
+SYN-00611,2025-02-23,Neurology,Private,Central Campus,60–74,0.266,Low,8,0
+SYN-00612,2025-05-13,General Medicine,Private,Central Campus,60–74,0.521,Moderate,4,0
+SYN-00613,2025-03-20,Cardiology,Medicare,North Campus,18–39,0.725,High,7,1
+SYN-00614,2025-11-07,Orthopedics,Medicaid,North Campus,60–74,0.34,Low,7,0
+SYN-00615,2025-10-05,Respiratory,Medicare,Central Campus,75+,0.599,Moderate,4,0
+SYN-00616,2025-09-10,General Medicine,Medicare,West Campus,18–39,0.315,Low,3,0
+SYN-00617,2025-09-10,Orthopedics,Private,Central Campus,40–59,0.36,Moderate,3,0
+SYN-00618,2025-02-08,Diabetes,Private,North Campus,75+,0.396,Moderate,7,1
+SYN-00619,2025-12-31,Orthopedics,Medicare,Central Campus,60–74,0.09,Low,4,0
+SYN-00620,2025-01-30,General Medicine,Medicare,North Campus,75+,0.241,Low,3,1
+SYN-00621,2025-09-05,General Medicine,Private,North Campus,60–74,0.32,Low,3,0
+SYN-00622,2025-02-20,Diabetes,Medicare,West Campus,40–59,0.519,Moderate,5,0
+SYN-00623,2025-08-01,Orthopedics,Medicare,Central Campus,60–74,0.31,Low,8,0
+SYN-00624,2025-01-27,General Medicine,Private,West Campus,40–59,0.277,Low,5,0
+SYN-00625,2025-01-21,Diabetes,Private,Central Campus,75+,0.474,Moderate,4,0
+SYN-00626,2025-09-23,Respiratory,Private,Central Campus,60–74,0.52,Moderate,2,0
+SYN-00627,2025-11-13,General Medicine,Medicare,Central Campus,60–74,0.625,Moderate,2,0
+SYN-00628,2025-09-22,Respiratory,Private,West Campus,60–74,0.684,High,9,0
+SYN-00629,2025-06-07,Diabetes,Medicaid,North Campus,60–74,0.7,High,7,1
+SYN-00630,2025-03-02,Cardiology,Medicaid,North Campus,40–59,0.192,Low,2,0
+SYN-00631,2025-03-24,Cardiology,Medicaid,Central Campus,60–74,0.344,Low,7,0
+SYN-00632,2025-01-29,Cardiology,Private,Central Campus,75+,0.499,Moderate,6,0
+SYN-00633,2025-07-19,Respiratory,Private,North Campus,18–39,0.838,High,10,0
+SYN-00634,2025-09-28,Cardiology,Medicare,Central Campus,40–59,0.647,Moderate,5,1
+SYN-00635,2025-03-18,Respiratory,Medicaid,West Campus,18–39,0.692,High,7,0
+SYN-00636,2025-02-17,General Medicine,Medicaid,Central Campus,75+,0.51,Moderate,2,1
+SYN-00637,2025-08-26,Respiratory,Medicaid,Central Campus,75+,0.522,Moderate,5,0
+SYN-00638,2025-04-03,General Medicine,Medicare,Central Campus,40–59,0.249,Low,1,0
+SYN-00639,2025-10-03,Neurology,Medicaid,North Campus,75+,0.437,Moderate,7,0
+SYN-00640,2025-12-03,Neurology,Medicaid,Central Campus,75+,0.686,High,5,1
+SYN-00641,2025-10-21,Orthopedics,Medicare,West Campus,60–74,0.329,Low,7,0
+SYN-00642,2025-07-29,General Medicine,Medicare,North Campus,60–74,0.208,Low,1,0
+SYN-00643,2025-09-22,Neurology,Medicare,Central Campus,60–74,0.163,Low,2,0
+SYN-00644,2025-09-18,Cardiology,Medicare,Central Campus,75+,0.79,High,11,0
+SYN-00645,2025-12-02,Respiratory,Self-pay,Central Campus,60–74,0.457,Moderate,4,0
+SYN-00646,2025-04-19,Orthopedics,Medicare,Central Campus,60–74,0.52,Moderate,4,0
+SYN-00647,2025-08-04,General Medicine,Private,West Campus,40–59,0.21,Low,3,0
+SYN-00648,2025-03-10,Respiratory,Medicaid,West Campus,60–74,0.349,Low,1,0
+SYN-00649,2025-10-17,Diabetes,Medicare,West Campus,60–74,0.242,Low,4,0
+SYN-00650,2025-10-04,Orthopedics,Private,North Campus,40–59,0.578,Moderate,5,0
+SYN-00651,2025-12-15,Diabetes,Private,West Campus,18–39,0.386,Moderate,3,0
+SYN-00652,2025-06-30,Diabetes,Medicare,Central Campus,75+,0.549,Moderate,9,0
+SYN-00653,2025-04-12,Diabetes,Medicare,North Campus,60–74,0.387,Moderate,3,1
+SYN-00654,2025-12-07,Respiratory,Medicaid,North Campus,18–39,0.331,Low,7,0
+SYN-00655,2025-06-07,Orthopedics,Self-pay,Central Campus,18–39,0.343,Low,7,0
+SYN-00656,2025-12-21,Respiratory,Medicare,North Campus,40–59,0.626,Moderate,6,0
+SYN-00657,2025-08-28,Diabetes,Private,West Campus,40–59,0.232,Low,5,1
+SYN-00658,2025-09-21,Diabetes,Medicare,Central Campus,60–74,0.464,Moderate,6,1
+SYN-00659,2025-06-15,Cardiology,Medicare,North Campus,75+,0.344,Low,3,0
+SYN-00660,2025-11-12,Cardiology,Private,West Campus,75+,0.305,Low,6,0
+SYN-00661,2025-01-16,Diabetes,Medicaid,Central Campus,18–39,0.289,Low,4,0
+SYN-00662,2025-08-17,Neurology,Medicare,North Campus,75+,0.386,Moderate,1,0
+SYN-00663,2025-07-27,Orthopedics,Private,West Campus,18–39,0.08,Low,6,0
+SYN-00664,2025-11-11,Cardiology,Self-pay,Central Campus,60–74,0.87,High,8,1
+SYN-00665,2025-09-30,Cardiology,Medicare,West Campus,60–74,0.471,Moderate,6,1
+SYN-00666,2025-04-28,General Medicine,Private,North Campus,75+,0.595,Moderate,3,0
+SYN-00667,2025-03-25,Orthopedics,Medicare,West Campus,75+,0.423,Moderate,3,1
+SYN-00668,2025-11-23,Diabetes,Private,North Campus,40–59,0.193,Low,5,0
+SYN-00669,2025-04-26,Cardiology,Private,North Campus,18–39,0.922,High,6,0
+SYN-00670,2025-05-12,Respiratory,Medicare,North Campus,75+,0.611,Moderate,6,0
+SYN-00671,2025-08-22,General Medicine,Medicare,West Campus,60–74,0.296,Low,4,1
+SYN-00672,2025-02-22,Cardiology,Private,North Campus,18–39,0.409,Moderate,2,0
+SYN-00673,2025-05-07,Diabetes,Medicare,North Campus,40–59,0.371,Moderate,2,0
+SYN-00674,2025-04-25,Cardiology,Medicaid,Central Campus,60–74,0.23,Low,4,1
+SYN-00675,2025-02-27,Diabetes,Medicare,Central Campus,60–74,0.553,Moderate,5,1
+SYN-00676,2025-12-24,Cardiology,Medicare,North Campus,40–59,0.601,Moderate,7,0
+SYN-00677,2025-11-30,Cardiology,Medicare,North Campus,60–74,0.451,Moderate,1,1
+SYN-00678,2025-03-24,General Medicine,Private,Central Campus,60–74,0.222,Low,5,1
+SYN-00679,2025-10-04,Neurology,Medicaid,Central Campus,60–74,0.13,Low,1,0
+SYN-00680,2025-10-15,Respiratory,Medicare,Central Campus,40–59,0.646,Moderate,7,0
+SYN-00681,2025-04-21,Diabetes,Private,West Campus,75+,0.39,Moderate,8,1
+SYN-00682,2025-01-02,Neurology,Private,Central Campus,40–59,0.095,Low,2,0
+SYN-00683,2025-09-19,Neurology,Private,Central Campus,75+,0.537,Moderate,4,0
+SYN-00684,2025-08-13,General Medicine,Private,West Campus,40–59,0.323,Low,5,0
+SYN-00685,2025-03-06,Neurology,Private,West Campus,75+,0.771,High,4,0
+SYN-00686,2025-07-21,Cardiology,Medicare,West Campus,40–59,0.125,Low,3,1
+SYN-00687,2025-12-11,Diabetes,Medicare,Central Campus,40–59,0.361,Moderate,8,1
+SYN-00688,2025-09-21,Respiratory,Medicare,North Campus,40–59,0.19,Low,6,0
+SYN-00689,2025-05-07,Orthopedics,Medicare,North Campus,18–39,0.265,Low,2,0
+SYN-00690,2025-10-15,Orthopedics,Medicare,Central Campus,18–39,0.307,Low,7,0
+SYN-00691,2025-08-01,General Medicine,Private,Central Campus,60–74,0.212,Low,3,0
+SYN-00692,2025-05-16,Neurology,Medicare,West Campus,75+,0.432,Moderate,3,0
+SYN-00693,2025-07-30,Respiratory,Medicare,Central Campus,60–74,0.432,Moderate,3,0
+SYN-00694,2025-10-07,General Medicine,Medicaid,North Campus,40–59,0.356,Moderate,4,0
+SYN-00695,2025-11-14,Orthopedics,Medicaid,North Campus,40–59,0.243,Low,6,0
+SYN-00696,2025-04-16,Respiratory,Medicare,Central Campus,60–74,0.295,Low,6,0
+SYN-00697,2025-10-22,Cardiology,Medicare,West Campus,75+,0.37,Moderate,7,0
+SYN-00698,2025-08-22,Neurology,Private,North Campus,60–74,0.276,Low,5,1
+SYN-00699,2025-07-07,Respiratory,Medicare,Central Campus,40–59,0.436,Moderate,8,0
+SYN-00700,2025-01-06,General Medicine,Medicare,West Campus,60–74,0.489,Moderate,9,1
+SYN-00701,2025-04-03,General Medicine,Private,Central Campus,18–39,0.534,Moderate,9,0
+SYN-00702,2025-06-27,Respiratory,Private,North Campus,60–74,0.322,Low,5,0
+SYN-00703,2025-06-05,Orthopedics,Private,North Campus,18–39,0.253,Low,5,0
+SYN-00704,2025-09-29,Respiratory,Medicare,West Campus,75+,0.98,High,10,0
+SYN-00705,2025-09-12,Cardiology,Medicaid,North Campus,18–39,0.608,Moderate,5,0
+SYN-00706,2025-01-10,Orthopedics,Private,Central Campus,60–74,0.411,Moderate,6,1
+SYN-00707,2025-06-20,Cardiology,Private,Central Campus,60–74,0.351,Moderate,4,1
+SYN-00708,2025-05-09,Respiratory,Medicare,Central Campus,40–59,0.758,High,7,1
+SYN-00709,2025-06-16,General Medicine,Medicaid,Central Campus,60–74,0.333,Low,9,0
+SYN-00710,2025-04-03,General Medicine,Self-pay,West Campus,18–39,0.687,High,5,1
+SYN-00711,2025-11-05,Diabetes,Medicaid,Central Campus,75+,0.426,Moderate,4,0
+SYN-00712,2025-03-23,Orthopedics,Private,North Campus,60–74,0.42,Moderate,4,0
+SYN-00713,2025-07-13,Diabetes,Medicare,North Campus,18–39,0.571,Moderate,9,1
+SYN-00714,2025-02-24,Cardiology,Medicare,North Campus,18–39,0.235,Low,4,0
+SYN-00715,2025-09-25,General Medicine,Self-pay,Central Campus,40–59,0.333,Low,3,0
+SYN-00716,2025-09-10,Orthopedics,Medicare,North Campus,60–74,0.214,Low,3,0
+SYN-00717,2025-06-16,Cardiology,Medicaid,West Campus,60–74,0.278,Low,4,0
+SYN-00718,2025-12-21,Cardiology,Medicare,Central Campus,18–39,0.21,Low,2,0
+SYN-00719,2025-10-06,Diabetes,Medicare,North Campus,60–74,0.714,High,6,0
+SYN-00720,2025-09-13,Neurology,Medicare,North Campus,40–59,0.586,Moderate,6,0
+SYN-00721,2025-04-04,Respiratory,Medicare,North Campus,40–59,0.616,Moderate,4,0
+SYN-00722,2025-10-01,Respiratory,Private,North Campus,40–59,0.782,High,4,0
+SYN-00723,2025-10-16,Neurology,Medicaid,North Campus,18–39,0.244,Low,4,0
+SYN-00724,2025-07-21,Cardiology,Self-pay,Central Campus,18–39,0.373,Moderate,6,0
+SYN-00725,2025-10-29,Diabetes,Medicare,North Campus,40–59,0.648,Moderate,6,0
+SYN-00726,2025-08-27,General Medicine,Medicare,West Campus,75+,0.194,Low,2,0
+SYN-00727,2025-04-09,Diabetes,Private,Central Campus,40–59,0.6,Moderate,6,1
+SYN-00728,2025-05-16,Cardiology,Medicare,Central Campus,75+,0.448,Moderate,1,0
+SYN-00729,2025-07-17,Orthopedics,Medicare,Central Campus,75+,0.844,High,9,1
+SYN-00730,2025-04-05,Diabetes,Medicaid,North Campus,75+,0.171,Low,8,0
+SYN-00731,2025-06-02,Orthopedics,Medicaid,Central Campus,60–74,0.192,Low,2,0
+SYN-00732,2025-07-27,Respiratory,Medicare,Central Campus,75+,0.537,Moderate,4,0
+SYN-00733,2025-02-11,General Medicine,Medicare,West Campus,40–59,0.449,Moderate,4,0
+SYN-00734,2025-01-21,Diabetes,Private,Central Campus,75+,0.725,High,4,0
+SYN-00735,2025-05-18,Orthopedics,Medicaid,Central Campus,60–74,0.177,Low,4,0
+SYN-00736,2025-07-09,Diabetes,Private,North Campus,60–74,0.739,High,9,1
+SYN-00737,2025-01-04,Cardiology,Medicare,Central Campus,60–74,0.666,High,6,0
+SYN-00738,2025-10-28,Diabetes,Medicare,Central Campus,60–74,0.488,Moderate,4,0
+SYN-00739,2025-10-01,Diabetes,Medicare,West Campus,60–74,0.557,Moderate,6,0
+SYN-00740,2025-10-12,Respiratory,Private,Central Campus,18–39,0.208,Low,5,0
+SYN-00741,2025-03-31,General Medicine,Medicare,Central Campus,60–74,0.298,Low,3,0
+SYN-00742,2025-11-18,Respiratory,Medicare,Central Campus,40–59,0.546,Moderate,7,0
+SYN-00743,2025-10-09,Diabetes,Medicaid,Central Campus,40–59,0.137,Low,2,0
+SYN-00744,2025-03-28,Respiratory,Medicare,West Campus,60–74,0.098,Low,3,0
+SYN-00745,2025-05-31,Respiratory,Medicare,Central Campus,75+,0.644,Moderate,7,0
+SYN-00746,2025-10-12,Respiratory,Private,West Campus,75+,0.65,High,6,1
+SYN-00747,2025-04-08,Cardiology,Self-pay,Central Campus,60–74,0.249,Low,7,0
+SYN-00748,2025-10-10,Respiratory,Medicare,Central Campus,18–39,0.28,Low,10,0
+SYN-00749,2025-06-11,Cardiology,Medicare,North Campus,75+,0.455,Moderate,6,1
+SYN-00750,2025-01-14,Respiratory,Self-pay,Central Campus,18–39,0.682,High,7,1
+SYN-00751,2025-02-28,Neurology,Medicaid,West Campus,75+,0.761,High,6,0
+SYN-00752,2025-08-31,Diabetes,Private,Central Campus,18–39,0.611,Moderate,8,0
+SYN-00753,2025-06-09,Diabetes,Private,West Campus,75+,0.61,Moderate,4,0
+SYN-00754,2025-03-19,Respiratory,Private,North Campus,40–59,0.645,Moderate,7,0
+SYN-00755,2025-09-22,Diabetes,Medicare,Central Campus,40–59,0.276,Low,4,0
+SYN-00756,2025-01-28,General Medicine,Medicaid,North Campus,40–59,0.342,Low,7,0
+SYN-00757,2025-01-16,General Medicine,Medicaid,North Campus,75+,0.418,Moderate,8,1
+SYN-00758,2025-02-27,Cardiology,Private,North Campus,75+,0.619,Moderate,7,0
+SYN-00759,2025-12-23,Diabetes,Medicare,North Campus,60–74,0.439,Moderate,6,0
+SYN-00760,2025-10-18,Respiratory,Medicaid,West Campus,18–39,0.294,Low,4,0
+SYN-00761,2025-09-15,Respiratory,Medicaid,North Campus,60–74,0.237,Low,7,1
+SYN-00762,2025-02-06,Orthopedics,Medicare,West Campus,40–59,0.423,Moderate,8,0
+SYN-00763,2025-05-18,Diabetes,Self-pay,Central Campus,40–59,0.234,Low,2,1
+SYN-00764,2025-03-09,General Medicine,Private,West Campus,60–74,0.187,Low,2,0
+SYN-00765,2025-05-23,Orthopedics,Private,West Campus,40–59,0.335,Low,2,0
+SYN-00766,2025-01-09,Respiratory,Private,Central Campus,60–74,0.306,Low,6,0
+SYN-00767,2025-12-17,Cardiology,Self-pay,North Campus,60–74,0.474,Moderate,7,0
+SYN-00768,2025-01-03,General Medicine,Medicare,Central Campus,60–74,0.655,High,5,0
+SYN-00769,2025-07-18,General Medicine,Private,Central Campus,60–74,0.245,Low,2,0
+SYN-00770,2025-08-08,Diabetes,Medicare,Central Campus,40–59,0.427,Moderate,4,1
+SYN-00771,2025-06-04,Diabetes,Private,West Campus,60–74,0.291,Low,5,0
+SYN-00772,2025-11-14,Cardiology,Medicare,North Campus,18–39,0.415,Moderate,7,0
+SYN-00773,2025-11-27,Diabetes,Self-pay,West Campus,60–74,0.592,Moderate,4,0
+SYN-00774,2025-08-31,General Medicine,Medicare,West Campus,75+,0.444,Moderate,3,0
+SYN-00775,2025-01-03,Cardiology,Private,Central Campus,40–59,0.433,Moderate,7,0
+SYN-00776,2025-05-02,Respiratory,Private,North Campus,75+,0.68,High,11,0
+SYN-00777,2025-03-05,Diabetes,Private,Central Campus,75+,0.679,High,6,0
+SYN-00778,2025-01-02,Respiratory,Private,North Campus,60–74,0.694,High,5,0
+SYN-00779,2025-01-21,Respiratory,Private,Central Campus,40–59,0.27,Low,8,0
+SYN-00780,2025-04-26,General Medicine,Private,North Campus,18–39,0.132,Low,6,0
+SYN-00781,2025-06-25,Respiratory,Private,North Campus,40–59,0.829,High,4,1
+SYN-00782,2025-03-06,Cardiology,Private,Central Campus,40–59,0.313,Low,1,0
+SYN-00783,2025-07-06,General Medicine,Medicare,Central Campus,18–39,0.192,Low,9,0
+SYN-00784,2025-01-16,General Medicine,Medicare,North Campus,40–59,0.12,Low,6,0
+SYN-00785,2025-09-05,Diabetes,Private,Central Campus,75+,0.247,Low,6,0
+SYN-00786,2025-07-23,Cardiology,Medicare,North Campus,40–59,0.238,Low,5,0
+SYN-00787,2025-09-14,Respiratory,Private,North Campus,75+,0.395,Moderate,6,0
+SYN-00788,2025-02-23,Respiratory,Medicaid,Central Campus,60–74,0.671,High,9,1
+SYN-00789,2025-02-05,General Medicine,Medicare,North Campus,18–39,0.623,Moderate,9,0
+SYN-00790,2025-05-20,General Medicine,Private,North Campus,40–59,0.487,Moderate,9,0
+SYN-00791,2025-04-19,Cardiology,Medicaid,Central Campus,18–39,0.639,Moderate,6,0
+SYN-00792,2025-08-15,Orthopedics,Private,Central Campus,40–59,0.041,Low,2,0
+SYN-00793,2025-10-31,Respiratory,Self-pay,Central Campus,18–39,0.603,Moderate,5,1
+SYN-00794,2025-04-23,Cardiology,Private,North Campus,40–59,0.696,High,8,0
+SYN-00795,2025-02-08,Cardiology,Medicaid,North Campus,60–74,0.234,Low,4,0
+SYN-00796,2025-06-27,Diabetes,Medicaid,West Campus,75+,0.745,High,10,0
+SYN-00797,2025-05-03,Orthopedics,Medicaid,Central Campus,40–59,0.378,Moderate,4,0
+SYN-00798,2025-05-20,Orthopedics,Medicaid,Central Campus,18–39,0.41,Moderate,7,0
+SYN-00799,2025-05-17,Diabetes,Private,Central Campus,18–39,0.624,Moderate,9,1
+SYN-00800,2025-02-23,Orthopedics,Medicare,North Campus,40–59,0.287,Low,6,1
+SYN-00801,2025-08-19,Respiratory,Medicare,North Campus,60–74,0.466,Moderate,8,1
+SYN-00802,2025-06-17,Respiratory,Private,North Campus,18–39,0.378,Moderate,8,0
+SYN-00803,2025-11-08,Neurology,Private,West Campus,40–59,0.17,Low,1,0
+SYN-00804,2025-11-09,Cardiology,Medicare,Central Campus,60–74,0.898,High,12,0
+SYN-00805,2025-06-09,Neurology,Private,Central Campus,40–59,0.372,Moderate,3,0
+SYN-00806,2025-03-05,Orthopedics,Medicaid,Central Campus,40–59,0.274,Low,6,0
+SYN-00807,2025-04-16,Orthopedics,Private,North Campus,40–59,0.38,Moderate,3,0
+SYN-00808,2025-09-18,Orthopedics,Medicare,Central Campus,60–74,0.554,Moderate,7,0
+SYN-00809,2025-12-25,Respiratory,Medicare,North Campus,60–74,0.215,Low,2,0
+SYN-00810,2025-02-28,Diabetes,Medicare,West Campus,75+,0.351,Moderate,6,0
+SYN-00811,2025-02-10,Cardiology,Medicare,Central Campus,40–59,0.557,Moderate,8,0
+SYN-00812,2025-12-09,Respiratory,Medicare,Central Campus,60–74,0.475,Moderate,3,0
+SYN-00813,2025-09-13,Cardiology,Self-pay,North Campus,40–59,0.326,Low,5,0
+SYN-00814,2025-09-30,Orthopedics,Medicare,Central Campus,60–74,0.4,Moderate,7,1
+SYN-00815,2025-11-26,Cardiology,Medicare,North Campus,40–59,0.752,High,7,0
+SYN-00816,2025-10-16,Orthopedics,Medicare,Central Campus,40–59,0.639,Moderate,13,1
+SYN-00817,2025-02-28,Orthopedics,Medicare,North Campus,60–74,0.261,Low,5,0
+SYN-00818,2025-05-12,Orthopedics,Private,North Campus,60–74,0.378,Moderate,9,0
+SYN-00819,2025-02-03,Diabetes,Medicare,Central Campus,40–59,0.118,Low,3,0
+SYN-00820,2025-06-09,General Medicine,Medicaid,North Campus,60–74,0.316,Low,4,0
+SYN-00821,2025-05-11,Orthopedics,Medicaid,Central Campus,60–74,0.18,Low,2,0
+SYN-00822,2025-05-07,General Medicine,Medicare,North Campus,18–39,0.413,Moderate,6,1
+SYN-00823,2025-09-03,Orthopedics,Medicare,Central Campus,60–74,0.262,Low,4,0
+SYN-00824,2025-02-23,Respiratory,Medicaid,West Campus,18–39,0.46,Moderate,2,0
+SYN-00825,2025-07-06,Orthopedics,Medicare,North Campus,75+,0.525,Moderate,6,1
+SYN-00826,2025-10-13,Respiratory,Private,Central Campus,75+,0.409,Moderate,4,1
+SYN-00827,2025-06-27,Respiratory,Medicaid,Central Campus,60–74,0.665,High,5,0
+SYN-00828,2025-11-26,Orthopedics,Medicare,Central Campus,40–59,0.354,Moderate,2,0
+SYN-00829,2025-04-23,Diabetes,Medicare,Central Campus,18–39,0.595,Moderate,8,0
+SYN-00830,2025-07-30,General Medicine,Private,North Campus,40–59,0.151,Low,6,0
+SYN-00831,2025-09-09,Respiratory,Private,Central Campus,18–39,0.281,Low,2,0
+SYN-00832,2025-02-14,Diabetes,Medicare,Central Campus,18–39,0.026,Low,2,0
+SYN-00833,2025-05-24,Neurology,Private,North Campus,18–39,0.539,Moderate,7,1
+SYN-00834,2025-07-19,General Medicine,Medicare,Central Campus,40–59,0.521,Moderate,4,0
+SYN-00835,2025-07-13,Orthopedics,Medicare,West Campus,75+,0.492,Moderate,6,0
+SYN-00836,2025-02-19,General Medicine,Private,West Campus,60–74,0.149,Low,5,0
+SYN-00837,2025-08-02,Respiratory,Private,Central Campus,60–74,0.902,High,3,1
+SYN-00838,2025-03-09,Orthopedics,Medicare,Central Campus,75+,0.584,Moderate,4,0
+SYN-00839,2025-06-05,General Medicine,Medicare,Central Campus,75+,0.833,High,6,0
+SYN-00840,2025-09-01,General Medicine,Medicare,North Campus,60–74,0.445,Moderate,4,0
+SYN-00841,2025-06-12,General Medicine,Private,North Campus,60–74,0.156,Low,5,0
+SYN-00842,2025-01-27,Respiratory,Medicare,North Campus,75+,0.924,High,9,1
+SYN-00843,2025-02-27,Cardiology,Private,Central Campus,60–74,0.748,High,6,0
+SYN-00844,2025-01-22,Cardiology,Private,Central Campus,18–39,0.347,Low,7,0
+SYN-00845,2025-05-24,Neurology,Medicaid,Central Campus,40–59,0.137,Low,10,0
+SYN-00846,2025-05-11,Neurology,Medicare,Central Campus,18–39,0.419,Moderate,6,1
+SYN-00847,2025-07-24,Diabetes,Private,Central Campus,75+,0.723,High,7,1
+SYN-00848,2025-06-27,General Medicine,Private,Central Campus,40–59,0.271,Low,2,0
+SYN-00849,2025-04-13,Cardiology,Private,Central Campus,60–74,0.635,Moderate,1,0
+SYN-00850,2025-05-09,Respiratory,Medicare,North Campus,60–74,0.422,Moderate,4,0
+SYN-00851,2025-06-23,Respiratory,Medicare,West Campus,75+,0.674,High,8,0
+SYN-00852,2025-09-07,Orthopedics,Medicare,Central Campus,18–39,0.729,High,9,1
+SYN-00853,2025-08-04,Orthopedics,Private,North Campus,40–59,0.259,Low,1,0
+SYN-00854,2025-07-08,Diabetes,Medicare,Central Campus,40–59,0.667,High,5,1
+SYN-00855,2025-08-25,General Medicine,Private,Central Campus,40–59,0.382,Moderate,4,0
+SYN-00856,2025-05-28,Neurology,Medicare,Central Campus,60–74,0.682,High,5,1
+SYN-00857,2025-11-21,Orthopedics,Medicare,Central Campus,60–74,0.393,Moderate,5,0
+SYN-00858,2025-10-19,Orthopedics,Private,West Campus,18–39,0.362,Moderate,5,0
+SYN-00859,2025-07-18,Cardiology,Medicaid,North Campus,18–39,0.265,Low,5,0
+SYN-00860,2025-02-16,General Medicine,Private,Central Campus,60–74,0.246,Low,3,0
+SYN-00861,2025-11-29,Cardiology,Private,Central Campus,40–59,0.284,Low,4,0
+SYN-00862,2025-12-30,General Medicine,Private,Central Campus,60–74,0.219,Low,7,0
+SYN-00863,2025-04-29,Respiratory,Medicaid,Central Campus,40–59,0.83,High,5,1
+SYN-00864,2025-09-04,Cardiology,Medicare,North Campus,18–39,0.626,Moderate,5,0
+SYN-00865,2025-05-11,Cardiology,Medicaid,North Campus,75+,0.849,High,7,1
+SYN-00866,2025-10-12,Neurology,Private,North Campus,40–59,0.186,Low,7,0
+SYN-00867,2025-06-13,General Medicine,Private,North Campus,18–39,0.447,Moderate,7,1
+SYN-00868,2025-06-04,Respiratory,Private,Central Campus,60–74,0.432,Moderate,5,1
+SYN-00869,2025-10-18,Cardiology,Private,North Campus,40–59,0.56,Moderate,8,0
+SYN-00870,2025-08-06,General Medicine,Medicare,North Campus,60–74,0.393,Moderate,7,0
+SYN-00871,2025-03-11,General Medicine,Medicaid,North Campus,40–59,0.729,High,6,0
+SYN-00872,2025-12-17,Neurology,Private,West Campus,40–59,0.572,Moderate,6,0
+SYN-00873,2025-09-04,Diabetes,Medicare,West Campus,40–59,0.702,High,3,0
+SYN-00874,2025-09-10,Diabetes,Medicaid,Central Campus,40–59,0.676,High,5,0
+SYN-00875,2025-07-07,Orthopedics,Private,North Campus,40–59,0.514,Moderate,6,0
+SYN-00876,2025-04-06,Neurology,Private,North Campus,60–74,0.233,Low,6,0
+SYN-00877,2025-12-14,Cardiology,Private,North Campus,60–74,0.266,Low,7,0
+SYN-00878,2025-03-31,Neurology,Self-pay,Central Campus,75+,0.377,Moderate,3,1
+SYN-00879,2025-12-25,Respiratory,Medicare,West Campus,18–39,0.427,Moderate,5,1
+SYN-00880,2025-04-03,Respiratory,Self-pay,West Campus,40–59,0.725,High,6,1
+SYN-00881,2025-10-25,Cardiology,Medicare,North Campus,40–59,0.36,Moderate,8,0
+SYN-00882,2025-01-27,Respiratory,Medicare,North Campus,75+,0.879,High,4,0
+SYN-00883,2025-05-14,Neurology,Private,West Campus,75+,0.619,Moderate,7,0
+SYN-00884,2025-01-31,Diabetes,Private,North Campus,18–39,0.435,Moderate,4,0
+SYN-00885,2025-08-25,Diabetes,Medicaid,Central Campus,40–59,0.268,Low,6,0
+SYN-00886,2025-04-18,Cardiology,Medicare,West Campus,18–39,0.58,Moderate,7,0
+SYN-00887,2025-10-10,General Medicine,Medicare,North Campus,18–39,0.517,Moderate,6,1
+SYN-00888,2025-07-25,Diabetes,Medicaid,Central Campus,40–59,0.422,Moderate,4,0
+SYN-00889,2025-12-19,Respiratory,Private,North Campus,40–59,0.089,Low,1,0
+SYN-00890,2025-01-17,Respiratory,Private,Central Campus,60–74,0.322,Low,1,0
+SYN-00891,2025-06-04,Cardiology,Medicare,North Campus,18–39,0.458,Moderate,6,0
+SYN-00892,2025-12-24,Cardiology,Self-pay,Central Campus,18–39,0.807,High,10,0
+SYN-00893,2025-01-31,Cardiology,Private,Central Campus,40–59,0.437,Moderate,4,0
+SYN-00894,2025-09-12,Orthopedics,Private,West Campus,40–59,0.131,Low,1,0
+SYN-00895,2025-07-24,Cardiology,Medicaid,Central Campus,18–39,0.319,Low,9,0
+SYN-00896,2025-04-07,General Medicine,Private,North Campus,18–39,0.332,Low,3,0
+SYN-00897,2025-12-02,General Medicine,Private,North Campus,60–74,0.184,Low,1,0
+SYN-00898,2025-12-07,General Medicine,Medicare,West Campus,40–59,0.424,Moderate,7,0
+SYN-00899,2025-04-30,Respiratory,Medicare,North Campus,60–74,0.633,Moderate,3,0
+SYN-00900,2025-02-04,Diabetes,Medicare,North Campus,18–39,0.094,Low,5,0
+SYN-00901,2025-06-10,Diabetes,Medicare,Central Campus,60–74,0.36,Moderate,2,0
+SYN-00902,2025-01-04,Cardiology,Medicare,Central Campus,40–59,0.667,High,5,0
+SYN-00903,2025-10-25,General Medicine,Medicaid,North Campus,60–74,0.239,Low,5,1
+SYN-00904,2025-06-30,Orthopedics,Medicare,North Campus,75+,0.724,High,7,0
+SYN-00905,2025-05-08,Diabetes,Private,West Campus,18–39,0.135,Low,1,0
+SYN-00906,2025-11-26,Orthopedics,Medicare,North Campus,40–59,0.216,Low,3,0
+SYN-00907,2025-12-22,Cardiology,Medicare,West Campus,60–74,0.507,Moderate,7,0
+SYN-00908,2025-11-20,Respiratory,Private,Central Campus,75+,0.573,Moderate,3,0
+SYN-00909,2025-11-10,General Medicine,Medicare,West Campus,60–74,0.12,Low,3,1
+SYN-00910,2025-11-24,General Medicine,Self-pay,West Campus,40–59,0.332,Low,7,0
+SYN-00911,2025-08-06,Respiratory,Private,West Campus,40–59,0.525,Moderate,6,1
+SYN-00912,2025-05-28,Neurology,Private,Central Campus,60–74,0.253,Low,5,1
+SYN-00913,2025-05-30,General Medicine,Medicaid,West Campus,18–39,0.388,Moderate,4,0
+SYN-00914,2025-04-21,Cardiology,Medicare,West Campus,18–39,0.484,Moderate,5,0
+SYN-00915,2025-06-06,Cardiology,Medicare,North Campus,40–59,0.377,Moderate,1,0
+SYN-00916,2025-04-07,General Medicine,Medicare,Central Campus,60–74,0.364,Moderate,5,0
+SYN-00917,2025-11-25,Cardiology,Medicaid,North Campus,60–74,0.197,Low,3,1
+SYN-00918,2025-07-26,Orthopedics,Private,Central Campus,75+,0.645,Moderate,5,0
+SYN-00919,2025-10-26,Cardiology,Medicare,West Campus,60–74,0.392,Moderate,5,1
+SYN-00920,2025-05-25,Diabetes,Medicare,Central Campus,75+,0.398,Moderate,6,0
+SYN-00921,2025-05-14,Cardiology,Private,North Campus,18–39,0.475,Moderate,7,0
+SYN-00922,2025-01-01,Cardiology,Medicare,West Campus,60–74,0.911,High,8,0
+SYN-00923,2025-11-14,Cardiology,Private,North Campus,75+,0.796,High,4,0
+SYN-00924,2025-11-13,Respiratory,Private,North Campus,40–59,0.316,Low,7,0
+SYN-00925,2025-08-12,General Medicine,Medicaid,West Campus,75+,0.687,High,5,0
+SYN-00926,2025-11-14,Diabetes,Medicaid,Central Campus,18–39,0.673,High,8,0
+SYN-00927,2025-09-09,General Medicine,Medicaid,North Campus,60–74,0.437,Moderate,4,1
+SYN-00928,2025-09-28,Orthopedics,Private,Central Campus,18–39,0.164,Low,4,0
+SYN-00929,2025-07-19,Cardiology,Medicare,North Campus,75+,0.664,High,2,0
+SYN-00930,2025-03-18,Respiratory,Private,West Campus,40–59,0.336,Low,8,0
+SYN-00931,2025-07-05,Respiratory,Medicare,Central Campus,60–74,0.676,High,4,0
+SYN-00932,2025-08-18,Cardiology,Private,West Campus,40–59,0.709,High,7,1
+SYN-00933,2025-01-09,Orthopedics,Medicaid,Central Campus,40–59,0.59,Moderate,8,1
+SYN-00934,2025-10-18,General Medicine,Medicaid,Central Campus,75+,0.501,Moderate,4,1
+SYN-00935,2025-12-14,Cardiology,Medicare,North Campus,60–74,0.291,Low,3,0
+SYN-00936,2025-10-28,General Medicine,Private,Central Campus,18–39,0.231,Low,6,0
+SYN-00937,2025-09-09,General Medicine,Self-pay,Central Campus,40–59,0.247,Low,4,0
+SYN-00938,2025-10-03,Cardiology,Medicaid,North Campus,18–39,0.289,Low,2,0
+SYN-00939,2025-12-01,Diabetes,Medicaid,West Campus,60–74,0.448,Moderate,6,0
+SYN-00940,2025-06-02,Cardiology,Medicare,North Campus,60–74,0.521,Moderate,3,0
+SYN-00941,2025-05-04,Cardiology,Private,North Campus,60–74,0.436,Moderate,4,0
+SYN-00942,2025-06-04,Orthopedics,Private,North Campus,40–59,0.477,Moderate,1,1
+SYN-00943,2025-12-14,Neurology,Medicaid,Central Campus,40–59,0.353,Moderate,1,0
+SYN-00944,2025-07-27,Orthopedics,Medicare,Central Campus,60–74,0.437,Moderate,6,0
+SYN-00945,2025-07-17,General Medicine,Medicare,West Campus,75+,0.437,Moderate,8,0
+SYN-00946,2025-12-15,Orthopedics,Private,Central Campus,75+,0.457,Moderate,7,0
+SYN-00947,2025-06-04,Diabetes,Medicaid,North Campus,60–74,0.564,Moderate,5,0
+SYN-00948,2025-01-06,Respiratory,Private,Central Campus,60–74,0.515,Moderate,7,0
+SYN-00949,2025-09-05,Cardiology,Medicaid,North Campus,60–74,0.524,Moderate,10,0
+SYN-00950,2025-07-19,General Medicine,Medicaid,North Campus,60–74,0.337,Low,1,0
+SYN-00951,2025-07-08,Respiratory,Medicaid,Central Campus,40–59,0.231,Low,4,1
+SYN-00952,2025-08-31,General Medicine,Medicaid,Central Campus,40–59,0.098,Low,2,0
+SYN-00953,2025-11-01,Respiratory,Medicare,Central Campus,18–39,0.762,High,8,1
+SYN-00954,2025-04-05,Respiratory,Self-pay,Central Campus,75+,0.462,Moderate,6,0
+SYN-00955,2025-06-02,Neurology,Medicare,West Campus,60–74,0.928,High,9,1
+SYN-00956,2025-03-24,Diabetes,Private,Central Campus,60–74,0.359,Moderate,6,0
+SYN-00957,2025-10-31,General Medicine,Private,North Campus,60–74,0.417,Moderate,9,0
+SYN-00958,2025-02-19,Respiratory,Self-pay,North Campus,60–74,0.462,Moderate,8,0
+SYN-00959,2025-11-08,Cardiology,Medicare,North Campus,18–39,0.511,Moderate,6,1
+SYN-00960,2025-07-30,Cardiology,Medicare,Central Campus,60–74,0.428,Moderate,4,1
+SYN-00961,2025-03-01,Diabetes,Medicare,North Campus,40–59,0.603,Moderate,6,1
+SYN-00962,2025-10-22,Diabetes,Medicaid,North Campus,75+,0.32,Low,7,0
+SYN-00963,2025-01-23,Neurology,Medicare,West Campus,18–39,0.123,Low,3,0
+SYN-00964,2025-10-31,General Medicine,Medicare,West Campus,75+,0.631,Moderate,8,0
+SYN-00965,2025-07-14,General Medicine,Medicaid,North Campus,60–74,0.491,Moderate,8,0
+SYN-00966,2025-05-31,Cardiology,Medicare,Central Campus,60–74,0.528,Moderate,8,0
+SYN-00967,2025-01-26,Respiratory,Private,Central Campus,18–39,0.462,Moderate,1,0
+SYN-00968,2025-05-29,Cardiology,Medicare,Central Campus,60–74,0.602,Moderate,2,0
+SYN-00969,2025-10-16,Respiratory,Medicare,Central Campus,60–74,0.643,Moderate,9,0
+SYN-00970,2025-07-25,Cardiology,Medicare,West Campus,75+,0.706,High,8,0
+SYN-00971,2025-05-29,Cardiology,Medicaid,West Campus,18–39,0.41,Moderate,3,0
+SYN-00972,2025-10-25,Cardiology,Medicare,West Campus,40–59,0.221,Low,1,0
+SYN-00973,2025-08-03,Cardiology,Medicaid,West Campus,40–59,0.323,Low,4,0
+SYN-00974,2025-09-15,Cardiology,Medicare,Central Campus,60–74,0.501,Moderate,3,0
+SYN-00975,2025-09-21,General Medicine,Medicaid,North Campus,60–74,0.324,Low,8,0
+SYN-00976,2025-08-12,Orthopedics,Self-pay,North Campus,60–74,0.185,Low,2,0
+SYN-00977,2025-08-08,Respiratory,Medicare,North Campus,40–59,0.435,Moderate,7,0
+SYN-00978,2025-06-17,General Medicine,Medicare,West Campus,18–39,0.173,Low,1,0
+SYN-00979,2025-07-06,Respiratory,Medicaid,North Campus,60–74,0.685,High,6,1
+SYN-00980,2025-04-01,Cardiology,Medicare,West Campus,75+,0.419,Moderate,6,0
+SYN-00981,2025-03-20,Cardiology,Medicare,Central Campus,60–74,0.818,High,8,0
+SYN-00982,2025-10-05,Diabetes,Medicare,North Campus,75+,0.587,Moderate,8,0
+SYN-00983,2025-05-24,Cardiology,Medicare,West Campus,75+,0.597,Moderate,7,0
+SYN-00984,2025-04-12,Cardiology,Private,West Campus,40–59,0.98,High,7,1
+SYN-00985,2025-06-15,Cardiology,Medicare,North Campus,75+,0.658,High,7,0
+SYN-00986,2025-04-28,Diabetes,Self-pay,Central Campus,75+,0.401,Moderate,1,0
+SYN-00987,2025-03-01,General Medicine,Private,West Campus,18–39,0.276,Low,4,0
+SYN-00988,2025-05-15,Diabetes,Medicaid,Central Campus,40–59,0.292,Low,6,0
+SYN-00989,2025-06-28,General Medicine,Medicare,North Campus,60–74,0.106,Low,1,0
+SYN-00990,2025-08-02,Diabetes,Medicare,West Campus,40–59,0.468,Moderate,5,0
+SYN-00991,2025-07-20,General Medicine,Medicare,Central Campus,60–74,0.552,Moderate,7,0
+SYN-00992,2025-01-19,Neurology,Private,Central Campus,40–59,0.214,Low,2,0
+SYN-00993,2025-09-16,Respiratory,Private,North Campus,18–39,0.187,Low,6,0
+SYN-00994,2025-02-04,Cardiology,Medicaid,West Campus,75+,0.61,Moderate,6,0
+SYN-00995,2025-10-08,Cardiology,Private,Central Campus,60–74,0.412,Moderate,4,0
+SYN-00996,2025-08-22,Diabetes,Medicaid,West Campus,40–59,0.81,High,8,0
+SYN-00997,2025-09-10,General Medicine,Medicare,North Campus,40–59,0.4,Moderate,6,0
+SYN-00998,2025-12-11,Orthopedics,Private,West Campus,18–39,0.687,High,7,0
+SYN-00999,2025-11-29,General Medicine,Medicare,West Campus,18–39,0.155,Low,8,0
+SYN-01000,2025-02-26,Cardiology,Medicare,Central Campus,60–74,0.294,Low,6,0
+SYN-01001,2025-09-25,Orthopedics,Private,Central Campus,18–39,0.494,Moderate,5,0
+SYN-01002,2025-02-08,Respiratory,Self-pay,North Campus,40–59,0.331,Low,4,1
+SYN-01003,2025-09-12,Respiratory,Private,North Campus,75+,0.385,Moderate,6,1
+SYN-01004,2025-12-25,General Medicine,Private,West Campus,60–74,0.419,Moderate,6,0
+SYN-01005,2025-10-22,Respiratory,Medicare,North Campus,40–59,0.574,Moderate,5,0
+SYN-01006,2025-05-07,Cardiology,Self-pay,Central Campus,60–74,0.441,Moderate,4,0
+SYN-01007,2025-10-27,Cardiology,Medicare,North Campus,75+,0.299,Low,3,1
+SYN-01008,2025-06-26,Cardiology,Medicare,Central Campus,40–59,0.671,High,4,0
+SYN-01009,2025-10-08,Cardiology,Private,West Campus,18–39,0.635,Moderate,6,1
+SYN-01010,2025-10-15,Cardiology,Private,West Campus,75+,0.93,High,7,0
+SYN-01011,2025-06-05,Diabetes,Private,West Campus,40–59,0.322,Low,4,0
+SYN-01012,2025-09-05,Cardiology,Private,West Campus,40–59,0.212,Low,7,0
+SYN-01013,2025-04-22,Neurology,Self-pay,North Campus,60–74,0.46,Moderate,4,0
+SYN-01014,2025-02-28,Diabetes,Private,North Campus,75+,0.381,Moderate,6,0
+SYN-01015,2025-07-03,Cardiology,Private,Central Campus,60–74,0.89,High,9,0
+SYN-01016,2025-08-09,Cardiology,Medicaid,Central Campus,40–59,0.466,Moderate,4,0
+SYN-01017,2025-06-25,Cardiology,Private,Central Campus,60–74,0.277,Low,4,0
+SYN-01018,2025-02-12,Respiratory,Medicare,Central Campus,60–74,0.771,High,9,1
+SYN-01019,2025-01-01,Respiratory,Private,West Campus,75+,0.431,Moderate,5,1
+SYN-01020,2025-09-02,Neurology,Private,West Campus,40–59,0.347,Low,3,0
+SYN-01021,2025-06-02,Cardiology,Self-pay,North Campus,60–74,0.5,Moderate,2,1
+SYN-01022,2025-05-25,Cardiology,Medicaid,West Campus,75+,0.775,High,8,0
+SYN-01023,2025-11-30,Cardiology,Medicare,North Campus,40–59,0.3,Low,1,0
+SYN-01024,2025-07-18,Orthopedics,Medicaid,Central Campus,60–74,0.844,High,6,1
+SYN-01025,2025-07-05,Diabetes,Private,North Campus,60–74,0.489,Moderate,3,0
+SYN-01026,2025-03-22,Diabetes,Private,West Campus,18–39,0.338,Low,6,0
+SYN-01027,2025-03-03,Cardiology,Medicaid,Central Campus,60–74,0.815,High,8,0
+SYN-01028,2025-08-26,General Medicine,Private,Central Campus,18–39,0.066,Low,1,0
+SYN-01029,2025-03-15,Diabetes,Private,West Campus,18–39,0.548,Moderate,2,0
+SYN-01030,2025-06-09,Diabetes,Private,Central Campus,75+,0.635,Moderate,11,1
+SYN-01031,2025-07-16,General Medicine,Medicare,West Campus,40–59,0.114,Low,2,0
+SYN-01032,2025-05-26,Diabetes,Medicare,Central Campus,75+,0.394,Moderate,5,0
+SYN-01033,2025-02-21,Diabetes,Private,North Campus,40–59,0.741,High,9,0
+SYN-01034,2025-07-01,Respiratory,Medicare,Central Campus,75+,0.837,High,6,0
+SYN-01035,2025-03-27,Cardiology,Private,Central Campus,18–39,0.368,Moderate,8,0
+SYN-01036,2025-12-02,Diabetes,Private,Central Campus,60–74,0.322,Low,4,1
+SYN-01037,2025-10-22,Cardiology,Private,Central Campus,18–39,0.221,Low,2,0
+SYN-01038,2025-06-29,Neurology,Medicare,West Campus,40–59,0.3,Low,6,0
+SYN-01039,2025-08-29,Cardiology,Private,Central Campus,60–74,0.515,Moderate,3,0
+SYN-01040,2025-06-01,Diabetes,Medicare,West Campus,75+,0.191,Low,4,0
+SYN-01041,2025-12-14,Cardiology,Self-pay,North Campus,75+,0.461,Moderate,5,1
+SYN-01042,2025-02-06,General Medicine,Medicare,West Campus,60–74,0.148,Low,3,0
+SYN-01043,2025-07-21,Cardiology,Medicaid,North Campus,18–39,0.326,Low,6,0
+SYN-01044,2025-02-20,General Medicine,Medicare,North Campus,60–74,0.121,Low,4,0
+SYN-01045,2025-06-27,General Medicine,Medicare,West Campus,18–39,0.389,Moderate,5,0
+SYN-01046,2025-02-26,General Medicine,Medicaid,Central Campus,75+,0.355,Moderate,8,0
+SYN-01047,2025-02-09,Diabetes,Private,West Campus,40–59,0.553,Moderate,3,0
+SYN-01048,2025-04-07,Orthopedics,Private,Central Campus,60–74,0.214,Low,3,0
+SYN-01049,2025-05-06,Orthopedics,Self-pay,Central Campus,75+,0.765,High,4,1
+SYN-01050,2025-09-04,General Medicine,Medicare,North Campus,60–74,0.14,Low,1,0
+SYN-01051,2025-10-10,Neurology,Private,North Campus,60–74,0.67,High,6,1
+SYN-01052,2025-11-20,Neurology,Medicaid,Central Campus,60–74,0.426,Moderate,1,0
+SYN-01053,2025-03-04,General Medicine,Medicare,West Campus,60–74,0.392,Moderate,4,0
+SYN-01054,2025-11-06,Cardiology,Medicare,North Campus,18–39,0.368,Moderate,6,0
+SYN-01055,2025-02-23,Diabetes,Medicare,Central Campus,60–74,0.61,Moderate,11,0
+SYN-01056,2025-04-20,Orthopedics,Medicaid,North Campus,40–59,0.335,Low,5,0
+SYN-01057,2025-07-09,Neurology,Medicare,Central Campus,18–39,0.226,Low,4,0
+SYN-01058,2025-06-02,Cardiology,Medicare,West Campus,18–39,0.478,Moderate,8,0
+SYN-01059,2025-08-12,General Medicine,Medicare,Central Campus,60–74,0.113,Low,1,0
+SYN-01060,2025-01-06,Respiratory,Private,North Campus,60–74,0.364,Moderate,9,0
+SYN-01061,2025-02-26,Diabetes,Private,Central Campus,40–59,0.317,Low,9,0
+SYN-01062,2025-03-26,Cardiology,Medicare,West Campus,18–39,0.223,Low,6,0
+SYN-01063,2025-09-04,Diabetes,Private,Central Campus,18–39,0.412,Moderate,6,0
+SYN-01064,2025-02-23,General Medicine,Self-pay,North Campus,40–59,0.439,Moderate,8,0
+SYN-01065,2025-12-22,Orthopedics,Medicare,West Campus,75+,0.547,Moderate,5,0
+SYN-01066,2025-05-06,Diabetes,Private,Central Campus,40–59,0.425,Moderate,3,0
+SYN-01067,2025-11-02,Diabetes,Private,Central Campus,75+,0.454,Moderate,2,0
+SYN-01068,2025-12-22,Neurology,Medicare,Central Campus,60–74,0.38,Moderate,2,0
+SYN-01069,2025-11-20,Respiratory,Medicaid,West Campus,60–74,0.646,Moderate,11,0
+SYN-01070,2025-01-05,Diabetes,Private,North Campus,40–59,0.36,Moderate,3,0
+SYN-01071,2025-08-07,Respiratory,Medicare,North Campus,75+,0.609,Moderate,7,0
+SYN-01072,2025-04-19,Cardiology,Medicare,Central Campus,75+,0.773,High,7,0
+SYN-01073,2025-07-06,Cardiology,Private,West Campus,60–74,0.217,Low,8,0
+SYN-01074,2025-04-09,Orthopedics,Self-pay,West Campus,40–59,0.54,Moderate,7,0
+SYN-01075,2025-08-16,Cardiology,Medicare,Central Campus,40–59,0.223,Low,1,0
+SYN-01076,2025-02-20,Orthopedics,Private,Central Campus,75+,0.538,Moderate,5,0
+SYN-01077,2025-01-20,General Medicine,Private,West Campus,75+,0.376,Moderate,1,0
+SYN-01078,2025-07-16,Respiratory,Self-pay,North Campus,18–39,0.911,High,8,0
+SYN-01079,2025-10-20,General Medicine,Medicare,Central Campus,18–39,0.525,Moderate,6,0
+SYN-01080,2025-09-21,Neurology,Self-pay,Central Campus,75+,0.661,High,5,0
+SYN-01081,2025-05-19,Cardiology,Private,Central Campus,40–59,0.327,Low,7,0
+SYN-01082,2025-10-24,Respiratory,Private,North Campus,60–74,0.41,Moderate,5,0
+SYN-01083,2025-04-13,Cardiology,Medicare,North Campus,18–39,0.301,Low,8,0
+SYN-01084,2025-01-23,Neurology,Medicaid,North Campus,60–74,0.214,Low,4,0
+SYN-01085,2025-02-17,Orthopedics,Private,North Campus,60–74,0.392,Moderate,7,0
+SYN-01086,2025-10-28,Orthopedics,Private,Central Campus,40–59,0.484,Moderate,4,0
+SYN-01087,2025-08-21,Respiratory,Self-pay,North Campus,60–74,0.51,Moderate,5,0
+SYN-01088,2025-06-01,General Medicine,Private,North Campus,40–59,0.278,Low,4,1
+SYN-01089,2025-02-08,Orthopedics,Medicare,North Campus,40–59,0.186,Low,2,0
+SYN-01090,2025-04-30,General Medicine,Private,North Campus,40–59,0.4,Moderate,5,0
+SYN-01091,2025-10-04,Diabetes,Medicaid,Central Campus,40–59,0.411,Moderate,7,0
+SYN-01092,2025-07-26,General Medicine,Medicare,Central Campus,60–74,0.45,Moderate,5,0
+SYN-01093,2025-11-27,General Medicine,Medicaid,North Campus,75+,0.815,High,10,1
+SYN-01094,2025-02-26,Orthopedics,Medicaid,Central Campus,75+,0.609,Moderate,8,0
+SYN-01095,2025-01-08,Diabetes,Medicare,Central Campus,60–74,0.55,Moderate,8,0
+SYN-01096,2025-03-19,Diabetes,Medicaid,West Campus,18–39,0.605,Moderate,6,1
+SYN-01097,2025-09-11,Orthopedics,Private,Central Campus,18–39,0.513,Moderate,6,0
+SYN-01098,2025-09-24,Respiratory,Private,West Campus,60–74,0.259,Low,7,0
+SYN-01099,2025-02-07,Diabetes,Medicare,North Campus,40–59,0.419,Moderate,6,0
+SYN-01100,2025-01-03,Diabetes,Private,Central Campus,40–59,0.426,Moderate,9,0
+SYN-01101,2025-05-17,General Medicine,Medicaid,Central Campus,60–74,0.241,Low,4,0
+SYN-01102,2025-04-15,General Medicine,Medicaid,North Campus,75+,0.884,High,8,0
+SYN-01103,2025-11-08,Orthopedics,Private,Central Campus,18–39,0.42,Moderate,7,0
+SYN-01104,2025-10-28,Orthopedics,Self-pay,West Campus,75+,0.474,Moderate,3,0
+SYN-01105,2025-11-23,Cardiology,Medicare,West Campus,60–74,0.668,High,7,1
+SYN-01106,2025-07-22,Respiratory,Private,Central Campus,40–59,0.532,Moderate,8,0
+SYN-01107,2025-06-23,Orthopedics,Medicaid,Central Campus,40–59,0.166,Low,8,0
+SYN-01108,2025-01-21,General Medicine,Private,North Campus,40–59,0.633,Moderate,3,0
+SYN-01109,2025-11-26,Orthopedics,Medicare,West Campus,18–39,0.133,Low,7,0
+SYN-01110,2025-01-14,Cardiology,Medicare,North Campus,40–59,0.42,Moderate,3,0
+SYN-01111,2025-09-24,Respiratory,Private,North Campus,60–74,0.174,Low,2,0
+SYN-01112,2025-04-18,Diabetes,Medicaid,Central Campus,40–59,0.418,Moderate,6,0
+SYN-01113,2025-02-16,General Medicine,Medicare,North Campus,60–74,0.229,Low,5,0
+SYN-01114,2025-10-02,Respiratory,Private,West Campus,60–74,0.539,Moderate,5,0
+SYN-01115,2025-02-09,Neurology,Medicaid,Central Campus,75+,0.494,Moderate,7,0
+SYN-01116,2025-11-02,Cardiology,Private,North Campus,18–39,0.509,Moderate,5,0
+SYN-01117,2025-01-10,Diabetes,Private,Central Campus,40–59,0.598,Moderate,6,0
+SYN-01118,2025-04-19,Diabetes,Medicaid,North Campus,60–74,0.646,Moderate,5,0
+SYN-01119,2025-08-16,Cardiology,Private,North Campus,40–59,0.244,Low,5,0
+SYN-01120,2025-09-29,Cardiology,Private,North Campus,18–39,0.657,High,4,0
+SYN-01121,2025-12-03,Cardiology,Medicaid,Central Campus,60–74,0.584,Moderate,5,0
+SYN-01122,2025-10-09,Diabetes,Private,Central Campus,75+,0.53,Moderate,8,1
+SYN-01123,2025-08-24,General Medicine,Medicaid,West Campus,18–39,0.292,Low,1,0
+SYN-01124,2025-09-16,General Medicine,Private,Central Campus,60–74,0.513,Moderate,5,0
+SYN-01125,2025-10-07,Respiratory,Medicare,Central Campus,75+,0.554,Moderate,4,1
+SYN-01126,2025-01-26,General Medicine,Medicare,Central Campus,60–74,0.051,Low,3,0
+SYN-01127,2025-01-12,Orthopedics,Private,West Campus,18–39,0.397,Moderate,9,1
+SYN-01128,2025-06-17,Cardiology,Medicaid,North Campus,40–59,0.541,Moderate,1,0
+SYN-01129,2025-12-16,Cardiology,Medicaid,North Campus,60–74,0.638,Moderate,5,1
+SYN-01130,2025-08-23,Cardiology,Private,North Campus,60–74,0.553,Moderate,5,0
+SYN-01131,2025-10-02,Diabetes,Private,North Campus,60–74,0.322,Low,1,0
+SYN-01132,2025-08-06,Diabetes,Medicaid,Central Campus,60–74,0.126,Low,1,0
+SYN-01133,2025-05-18,Neurology,Medicare,North Campus,75+,0.431,Moderate,5,1
+SYN-01134,2025-01-03,Neurology,Private,Central Campus,75+,0.364,Moderate,5,0
+SYN-01135,2025-01-21,Respiratory,Medicare,West Campus,18–39,0.774,High,9,0
+SYN-01136,2025-08-08,Cardiology,Private,Central Campus,18–39,0.658,High,10,0
+SYN-01137,2025-06-25,Cardiology,Medicare,Central Campus,40–59,0.832,High,7,0
+SYN-01138,2025-03-25,Neurology,Medicaid,Central Campus,40–59,0.142,Low,6,0
+SYN-01139,2025-03-06,Cardiology,Medicare,Central Campus,40–59,0.579,Moderate,7,1
+SYN-01140,2025-11-05,Neurology,Medicare,West Campus,18–39,0.36,Moderate,5,0
+SYN-01141,2025-11-23,Neurology,Medicaid,Central Campus,60–74,0.374,Moderate,5,0
+SYN-01142,2025-08-04,General Medicine,Medicaid,Central Campus,60–74,0.095,Low,1,0
+SYN-01143,2025-03-25,Cardiology,Private,West Campus,60–74,0.628,Moderate,6,0
+SYN-01144,2025-11-20,Orthopedics,Private,North Campus,75+,0.393,Moderate,4,0
+SYN-01145,2025-08-09,Orthopedics,Self-pay,Central Campus,60–74,0.332,Low,3,0
+SYN-01146,2025-12-25,Diabetes,Self-pay,West Campus,75+,0.422,Moderate,4,1
+SYN-01147,2025-01-04,General Medicine,Medicare,Central Campus,40–59,0.576,Moderate,6,0
+SYN-01148,2025-08-22,General Medicine,Medicaid,North Campus,60–74,0.341,Low,4,1
+SYN-01149,2025-06-09,Respiratory,Private,Central Campus,60–74,0.561,Moderate,3,1
+SYN-01150,2025-06-07,General Medicine,Self-pay,North Campus,60–74,0.425,Moderate,5,0
+SYN-01151,2025-02-28,Diabetes,Medicare,Central Campus,60–74,0.06,Low,1,0
+SYN-01152,2025-10-26,Cardiology,Self-pay,Central Campus,40–59,0.861,High,6,0
+SYN-01153,2025-11-14,General Medicine,Private,West Campus,60–74,0.71,High,10,0
+SYN-01154,2025-03-01,General Medicine,Private,Central Campus,75+,0.364,Moderate,6,0
+SYN-01155,2025-10-26,General Medicine,Private,North Campus,60–74,0.187,Low,3,0
+SYN-01156,2025-02-17,Diabetes,Self-pay,North Campus,60–74,0.552,Moderate,6,0
+SYN-01157,2025-09-14,Orthopedics,Private,North Campus,60–74,0.273,Low,2,0
+SYN-01158,2025-06-16,Cardiology,Medicare,North Campus,40–59,0.432,Moderate,7,0
+SYN-01159,2025-07-17,Orthopedics,Private,West Campus,40–59,0.449,Moderate,7,0
+SYN-01160,2025-08-15,General Medicine,Private,Central Campus,40–59,0.455,Moderate,11,1
+SYN-01161,2025-07-21,Orthopedics,Private,Central Campus,60–74,0.338,Low,6,0
+SYN-01162,2025-11-10,General Medicine,Medicaid,North Campus,75+,0.714,High,12,1
+SYN-01163,2025-02-18,Cardiology,Medicare,West Campus,40–59,0.195,Low,5,0
+SYN-01164,2025-08-13,Orthopedics,Medicare,Central Campus,18–39,0.196,Low,5,0
+SYN-01165,2025-08-17,Cardiology,Medicare,Central Campus,75+,0.389,Moderate,3,0
+SYN-01166,2025-07-18,Diabetes,Self-pay,Central Campus,40–59,0.743,High,12,0
+SYN-01167,2025-04-25,Orthopedics,Medicare,Central Campus,40–59,0.284,Low,3,0
+SYN-01168,2025-03-14,General Medicine,Medicaid,North Campus,75+,0.508,Moderate,8,0
+SYN-01169,2025-08-13,Cardiology,Private,North Campus,75+,0.574,Moderate,8,0
+SYN-01170,2025-06-20,Diabetes,Private,North Campus,18–39,0.484,Moderate,8,0
+SYN-01171,2025-10-28,Diabetes,Private,Central Campus,75+,0.617,Moderate,8,1
+SYN-01172,2025-10-25,Cardiology,Private,North Campus,40–59,0.391,Moderate,2,0
+SYN-01173,2025-04-23,Orthopedics,Medicaid,West Campus,60–74,0.436,Moderate,5,0
+SYN-01174,2025-03-14,Neurology,Medicare,North Campus,40–59,0.275,Low,3,0
+SYN-01175,2025-11-05,Respiratory,Medicaid,North Campus,18–39,0.483,Moderate,7,0
+SYN-01176,2025-11-12,Respiratory,Self-pay,West Campus,60–74,0.601,Moderate,5,1
+SYN-01177,2025-05-16,Neurology,Self-pay,North Campus,18–39,0.116,Low,3,0
+SYN-01178,2025-07-06,Cardiology,Medicaid,Central Campus,40–59,0.395,Moderate,3,0
+SYN-01179,2025-08-29,General Medicine,Private,Central Campus,60–74,0.093,Low,1,0
+SYN-01180,2025-06-08,Orthopedics,Private,North Campus,40–59,0.105,Low,4,0
+SYN-01181,2025-08-02,Respiratory,Medicaid,Central Campus,60–74,0.811,High,8,1
+SYN-01182,2025-03-11,General Medicine,Medicare,West Campus,18–39,0.286,Low,2,0
+SYN-01183,2025-04-14,Diabetes,Private,North Campus,40–59,0.188,Low,6,0
+SYN-01184,2025-08-14,Diabetes,Medicare,North Campus,40–59,0.415,Moderate,7,0
+SYN-01185,2025-06-10,Neurology,Medicare,North Campus,40–59,0.248,Low,2,0
+SYN-01186,2025-08-22,General Medicine,Private,Central Campus,40–59,0.378,Moderate,7,0
+SYN-01187,2025-09-27,Orthopedics,Private,West Campus,40–59,0.36,Moderate,6,0
+SYN-01188,2025-11-17,Cardiology,Private,North Campus,75+,0.579,Moderate,5,0
+SYN-01189,2025-02-22,Cardiology,Private,West Campus,40–59,0.32,Low,8,0
+SYN-01190,2025-04-21,Respiratory,Medicare,West Campus,18–39,0.429,Moderate,4,0
+SYN-01191,2025-10-09,General Medicine,Medicaid,North Campus,40–59,0.189,Low,5,1
+SYN-01192,2025-05-21,Respiratory,Medicare,North Campus,75+,0.432,Moderate,8,0
+SYN-01193,2025-11-15,Neurology,Medicaid,Central Campus,40–59,0.461,Moderate,6,1
+SYN-01194,2025-03-03,Orthopedics,Private,West Campus,40–59,0.398,Moderate,5,0
+SYN-01195,2025-05-08,Respiratory,Private,North Campus,18–39,0.933,High,8,0
+SYN-01196,2025-08-16,Respiratory,Medicare,North Campus,40–59,0.171,Low,3,0
+SYN-01197,2025-03-16,Cardiology,Private,West Campus,60–74,0.146,Low,3,0
+SYN-01198,2025-09-12,General Medicine,Private,West Campus,18–39,0.519,Moderate,7,0
+SYN-01199,2025-08-13,Respiratory,Medicare,Central Campus,75+,0.349,Low,3,1
+SYN-01200,2025-03-31,Cardiology,Private,Central Campus,60–74,0.549,Moderate,4,1
+SYN-01201,2025-06-07,General Medicine,Medicare,West Campus,18–39,0.296,Low,6,0
+SYN-01202,2025-05-15,General Medicine,Medicaid,North Campus,40–59,0.176,Low,7,0
+SYN-01203,2025-07-29,General Medicine,Medicaid,North Campus,40–59,0.099,Low,5,0
+SYN-01204,2025-07-21,General Medicine,Private,Central Campus,40–59,0.563,Moderate,7,1
+SYN-01205,2025-02-15,Neurology,Medicaid,Central Campus,40–59,0.411,Moderate,8,0
+SYN-01206,2025-05-04,Diabetes,Private,West Campus,75+,0.705,High,4,0
+SYN-01207,2025-01-11,Diabetes,Private,North Campus,60–74,0.655,High,8,0
+SYN-01208,2025-07-03,General Medicine,Medicaid,North Campus,40–59,0.652,High,7,0
+SYN-01209,2025-04-17,Orthopedics,Medicare,West Campus,75+,0.503,Moderate,1,0
+SYN-01210,2025-06-12,Orthopedics,Self-pay,West Campus,60–74,0.369,Moderate,5,0
+SYN-01211,2025-05-25,General Medicine,Medicare,Central Campus,60–74,0.262,Low,5,0
+SYN-01212,2025-01-18,Orthopedics,Medicare,Central Campus,60–74,0.237,Low,5,0
+SYN-01213,2025-02-04,Cardiology,Medicaid,Central Campus,75+,0.505,Moderate,10,1
+SYN-01214,2025-11-15,Cardiology,Private,Central Campus,60–74,0.502,Moderate,6,0
+SYN-01215,2025-03-03,Neurology,Medicare,West Campus,60–74,0.072,Low,5,0
+SYN-01216,2025-01-05,Cardiology,Medicaid,West Campus,40–59,0.537,Moderate,4,0
+SYN-01217,2025-03-25,Orthopedics,Medicaid,Central Campus,18–39,0.455,Moderate,6,0
+SYN-01218,2025-03-08,Cardiology,Medicare,North Campus,40–59,0.795,High,8,0
+SYN-01219,2025-01-07,Cardiology,Private,Central Campus,40–59,0.778,High,5,0
+SYN-01220,2025-01-15,Cardiology,Medicaid,Central Campus,75+,0.408,Moderate,3,0
+SYN-01221,2025-04-11,Diabetes,Private,North Campus,60–74,0.067,Low,1,0
+SYN-01222,2025-06-23,Orthopedics,Private,Central Campus,60–74,0.623,Moderate,8,0
+SYN-01223,2025-01-29,Respiratory,Medicaid,Central Campus,18–39,0.433,Moderate,1,0
+SYN-01224,2025-11-21,Respiratory,Private,Central Campus,60–74,0.588,Moderate,3,1
+SYN-01225,2025-08-12,Orthopedics,Private,North Campus,60–74,0.281,Low,8,0
+SYN-01226,2025-03-09,Cardiology,Private,West Campus,40–59,0.326,Low,5,0
+SYN-01227,2025-08-15,Respiratory,Private,North Campus,40–59,0.451,Moderate,5,0
+SYN-01228,2025-03-17,Diabetes,Private,West Campus,40–59,0.692,High,7,0
+SYN-01229,2025-10-01,Cardiology,Medicare,North Campus,75+,0.756,High,6,0
+SYN-01230,2025-03-24,General Medicine,Medicaid,Central Campus,60–74,0.091,Low,6,0
+SYN-01231,2025-01-17,Respiratory,Medicaid,Central Campus,75+,0.501,Moderate,8,0
+SYN-01232,2025-01-19,Diabetes,Private,Central Campus,18–39,0.607,Moderate,8,0
+SYN-01233,2025-02-15,Respiratory,Medicare,North Campus,60–74,0.381,Moderate,3,0
+SYN-01234,2025-10-02,Respiratory,Private,Central Campus,75+,0.864,High,6,0
+SYN-01235,2025-07-07,Neurology,Private,West Campus,60–74,0.4,Moderate,3,0
+SYN-01236,2025-01-29,Respiratory,Medicare,Central Campus,60–74,0.411,Moderate,4,1
+SYN-01237,2025-10-27,Orthopedics,Medicaid,North Campus,75+,0.715,High,7,0
+SYN-01238,2025-08-30,Respiratory,Private,West Campus,60–74,0.226,Low,1,0
+SYN-01239,2025-04-01,Orthopedics,Medicare,North Campus,40–59,0.123,Low,3,0
+SYN-01240,2025-08-18,Diabetes,Private,North Campus,40–59,0.099,Low,3,0
+SYN-01241,2025-06-22,General Medicine,Medicare,West Campus,75+,0.639,Moderate,9,0
+SYN-01242,2025-07-18,Respiratory,Private,West Campus,40–59,0.61,Moderate,9,0
+SYN-01243,2025-03-28,Neurology,Medicaid,North Campus,60–74,0.107,Low,2,0
+SYN-01244,2025-05-30,Cardiology,Private,Central Campus,60–74,0.779,High,8,0
+SYN-01245,2025-07-15,Neurology,Private,Central Campus,40–59,0.326,Low,5,1
+SYN-01246,2025-12-08,Orthopedics,Private,Central Campus,60–74,0.397,Moderate,2,0
+SYN-01247,2025-03-30,Respiratory,Private,West Campus,75+,0.698,High,2,0
+SYN-01248,2025-03-08,Neurology,Medicare,Central Campus,40–59,0.649,Moderate,10,0
+SYN-01249,2025-07-12,Cardiology,Medicare,North Campus,75+,0.62,Moderate,7,0
+SYN-01250,2025-08-19,Respiratory,Medicare,Central Campus,75+,0.581,Moderate,4,0
+SYN-01251,2025-07-15,Cardiology,Medicare,North Campus,40–59,0.473,Moderate,6,0
+SYN-01252,2025-09-16,Respiratory,Self-pay,Central Campus,60–74,0.549,Moderate,9,1
+SYN-01253,2025-08-31,General Medicine,Private,North Campus,18–39,0.951,High,12,0
+SYN-01254,2025-04-09,Diabetes,Private,North Campus,75+,0.547,Moderate,5,0
+SYN-01255,2025-07-30,Cardiology,Self-pay,West Campus,75+,0.601,Moderate,9,0
+SYN-01256,2025-01-30,Respiratory,Self-pay,Central Campus,75+,0.548,Moderate,6,0
+SYN-01257,2025-10-14,Cardiology,Medicare,North Campus,75+,0.434,Moderate,2,0
+SYN-01258,2025-06-10,Diabetes,Private,Central Campus,60–74,0.459,Moderate,7,0
+SYN-01259,2025-12-12,Orthopedics,Medicaid,Central Campus,40–59,0.592,Moderate,8,1
+SYN-01260,2025-07-21,Orthopedics,Medicare,North Campus,60–74,0.525,Moderate,7,0
+SYN-01261,2025-03-24,Respiratory,Self-pay,North Campus,75+,0.506,Moderate,7,0
+SYN-01262,2025-06-20,Respiratory,Private,Central Campus,75+,0.539,Moderate,5,0
+SYN-01263,2025-08-04,Cardiology,Private,North Campus,60–74,0.405,Moderate,2,0
+SYN-01264,2025-05-10,Cardiology,Private,Central Campus,75+,0.441,Moderate,7,1
+SYN-01265,2025-02-01,General Medicine,Medicare,West Campus,40–59,0.205,Low,1,0
+SYN-01266,2025-11-02,Respiratory,Private,North Campus,40–59,0.562,Moderate,7,1
+SYN-01267,2025-03-27,Diabetes,Medicare,Central Campus,40–59,0.186,Low,2,0
+SYN-01268,2025-01-08,General Medicine,Medicare,Central Campus,18–39,0.47,Moderate,4,0
+SYN-01269,2025-01-04,Orthopedics,Medicare,Central Campus,18–39,0.757,High,8,0
+SYN-01270,2025-07-22,Cardiology,Medicare,North Campus,75+,0.711,High,5,0
+SYN-01271,2025-12-20,Diabetes,Medicare,West Campus,40–59,0.595,Moderate,4,1
+SYN-01272,2025-10-04,Diabetes,Medicaid,Central Campus,18–39,0.154,Low,7,0
+SYN-01273,2025-05-17,Neurology,Medicare,Central Campus,18–39,0.48,Moderate,3,0
+SYN-01274,2025-05-24,General Medicine,Private,West Campus,40–59,0.341,Low,4,1
+SYN-01275,2025-10-25,Respiratory,Private,Central Campus,40–59,0.828,High,12,1
+SYN-01276,2025-08-20,Cardiology,Medicare,Central Campus,60–74,0.566,Moderate,8,1
+SYN-01277,2025-07-20,Orthopedics,Medicare,Central Campus,40–59,0.141,Low,4,0
+SYN-01278,2025-10-01,General Medicine,Medicare,North Campus,40–59,0.164,Low,7,0
+SYN-01279,2025-01-01,Respiratory,Medicare,Central Campus,40–59,0.591,Moderate,8,1
+SYN-01280,2025-10-27,General Medicine,Medicare,Central Campus,60–74,0.57,Moderate,8,0
+SYN-01281,2025-12-25,Neurology,Medicare,Central Campus,75+,0.823,High,7,1
+SYN-01282,2025-04-08,Respiratory,Private,Central Campus,60–74,0.378,Moderate,4,0
+SYN-01283,2025-02-22,Respiratory,Self-pay,Central Campus,40–59,0.409,Moderate,7,1
+SYN-01284,2025-06-23,Neurology,Medicaid,North Campus,18–39,0.045,Low,5,0
+SYN-01285,2025-10-22,Respiratory,Private,West Campus,60–74,0.949,High,11,1
+SYN-01286,2025-11-02,Respiratory,Self-pay,North Campus,18–39,0.752,High,9,1
+SYN-01287,2025-08-29,General Medicine,Private,Central Campus,40–59,0.109,Low,3,1
+SYN-01288,2025-11-09,Cardiology,Private,West Campus,40–59,0.412,Moderate,6,0
+SYN-01289,2025-11-27,Orthopedics,Medicare,Central Campus,18–39,0.37,Moderate,5,0
+SYN-01290,2025-03-19,General Medicine,Private,Central Campus,60–74,0.213,Low,1,0
+SYN-01291,2025-07-24,General Medicine,Medicare,Central Campus,75+,0.643,Moderate,9,0
+SYN-01292,2025-06-08,Cardiology,Medicare,West Campus,75+,0.541,Moderate,7,0
+SYN-01293,2025-12-11,Cardiology,Private,Central Campus,60–74,0.241,Low,3,0
+SYN-01294,2025-07-16,Orthopedics,Medicare,Central Campus,60–74,0.413,Moderate,6,1
+SYN-01295,2025-06-25,Neurology,Medicare,Central Campus,40–59,0.348,Low,6,0
+SYN-01296,2025-11-01,Neurology,Medicare,West Campus,18–39,0.175,Low,9,0
+SYN-01297,2025-07-17,Orthopedics,Medicare,North Campus,40–59,0.596,Moderate,6,0
+SYN-01298,2025-05-16,Orthopedics,Medicaid,North Campus,40–59,0.427,Moderate,7,0
+SYN-01299,2025-09-10,Cardiology,Medicare,North Campus,18–39,0.476,Moderate,6,0
+SYN-01300,2025-02-01,General Medicine,Private,Central Campus,60–74,0.185,Low,5,0
+SYN-01301,2025-08-05,General Medicine,Private,Central Campus,60–74,0.093,Low,5,0
+SYN-01302,2025-11-17,Cardiology,Private,West Campus,75+,0.367,Moderate,3,0
+SYN-01303,2025-11-12,General Medicine,Medicaid,Central Campus,75+,0.725,High,8,0
+SYN-01304,2025-04-01,Diabetes,Medicare,North Campus,75+,0.98,High,9,0
+SYN-01305,2025-01-15,Respiratory,Medicaid,North Campus,40–59,0.298,Low,7,0
+SYN-01306,2025-01-13,Neurology,Medicaid,Central Campus,18–39,0.815,High,11,1
+SYN-01307,2025-05-15,Respiratory,Medicare,North Campus,40–59,0.506,Moderate,5,1
+SYN-01308,2025-07-01,Orthopedics,Medicare,North Campus,60–74,0.324,Low,6,0
+SYN-01309,2025-01-12,Orthopedics,Medicare,Central Campus,75+,0.355,Moderate,5,0
+SYN-01310,2025-04-15,Diabetes,Medicaid,Central Campus,40–59,0.586,Moderate,5,0
+SYN-01311,2025-07-01,Orthopedics,Private,Central Campus,40–59,0.417,Moderate,7,0
+SYN-01312,2025-06-04,Cardiology,Medicaid,North Campus,75+,0.626,Moderate,5,0
+SYN-01313,2025-06-28,General Medicine,Medicare,North Campus,40–59,0.831,High,10,0
+SYN-01314,2025-04-22,General Medicine,Medicaid,West Campus,40–59,0.176,Low,4,0
+SYN-01315,2025-07-26,Cardiology,Self-pay,Central Campus,60–74,0.516,Moderate,6,1
+SYN-01316,2025-03-14,General Medicine,Medicare,Central Campus,40–59,0.492,Moderate,10,1
+SYN-01317,2025-03-14,Orthopedics,Private,Central Campus,75+,0.335,Low,3,1
+SYN-01318,2025-02-14,Neurology,Private,North Campus,60–74,0.462,Moderate,3,0
+SYN-01319,2025-05-13,Cardiology,Private,Central Campus,75+,0.333,Low,3,1
+SYN-01320,2025-06-05,Cardiology,Medicare,North Campus,60–74,0.297,Low,5,1
+SYN-01321,2025-07-23,Neurology,Self-pay,Central Campus,75+,0.497,Moderate,6,1
+SYN-01322,2025-05-03,General Medicine,Medicaid,Central Campus,60–74,0.438,Moderate,8,1
+SYN-01323,2025-04-01,Cardiology,Medicare,Central Campus,60–74,0.797,High,7,0
+SYN-01324,2025-01-08,General Medicine,Medicaid,North Campus,60–74,0.194,Low,2,0
+SYN-01325,2025-06-10,Neurology,Medicare,North Campus,60–74,0.292,Low,2,0
+SYN-01326,2025-08-20,Cardiology,Medicare,Central Campus,75+,0.659,High,5,0
+SYN-01327,2025-09-03,Respiratory,Private,North Campus,18–39,0.773,High,11,0
+SYN-01328,2025-12-15,Respiratory,Medicare,Central Campus,18–39,0.63,Moderate,8,1
+SYN-01329,2025-01-01,Respiratory,Self-pay,North Campus,75+,0.518,Moderate,8,0
+SYN-01330,2025-03-09,General Medicine,Private,West Campus,60–74,0.395,Moderate,2,0
+SYN-01331,2025-09-29,General Medicine,Private,North Campus,75+,0.381,Moderate,1,1
+SYN-01332,2025-03-07,Neurology,Private,West Campus,60–74,0.625,Moderate,7,0
+SYN-01333,2025-02-01,Cardiology,Private,Central Campus,40–59,0.658,High,5,1
+SYN-01334,2025-11-21,Respiratory,Private,Central Campus,18–39,0.175,Low,3,0
+SYN-01335,2025-08-14,Cardiology,Private,Central Campus,60–74,0.352,Moderate,4,0
+SYN-01336,2025-05-22,General Medicine,Medicare,West Campus,75+,0.176,Low,6,0
+SYN-01337,2025-07-29,General Medicine,Medicare,North Campus,18–39,0.375,Moderate,2,0
+SYN-01338,2025-05-28,Respiratory,Medicare,West Campus,18–39,0.955,High,9,1
+SYN-01339,2025-02-26,Neurology,Self-pay,West Campus,75+,0.391,Moderate,4,0
+SYN-01340,2025-09-28,Neurology,Private,West Campus,40–59,0.423,Moderate,7,0
+SYN-01341,2025-11-18,Cardiology,Medicaid,Central Campus,40–59,0.63,Moderate,6,0
+SYN-01342,2025-06-13,General Medicine,Private,Central Campus,60–74,0.183,Low,5,0
+SYN-01343,2025-11-07,Diabetes,Private,West Campus,18–39,0.406,Moderate,4,1
+SYN-01344,2025-02-22,Diabetes,Medicare,North Campus,75+,0.395,Moderate,6,0
+SYN-01345,2025-09-26,Cardiology,Medicare,Central Campus,40–59,0.589,Moderate,3,1
+SYN-01346,2025-03-01,Respiratory,Medicaid,Central Campus,40–59,0.605,Moderate,8,0
+SYN-01347,2025-08-27,General Medicine,Medicaid,North Campus,75+,0.277,Low,6,0
+SYN-01348,2025-02-06,General Medicine,Private,Central Campus,60–74,0.288,Low,8,0
+SYN-01349,2025-09-22,Orthopedics,Medicaid,North Campus,60–74,0.471,Moderate,8,0
+SYN-01350,2025-03-28,Cardiology,Medicaid,Central Campus,18–39,0.616,Moderate,8,0
+SYN-01351,2025-10-01,Respiratory,Private,North Campus,60–74,0.696,High,3,1
+SYN-01352,2025-01-07,Diabetes,Medicare,North Campus,60–74,0.32,Low,3,0
+SYN-01353,2025-05-05,Respiratory,Self-pay,Central Campus,40–59,0.228,Low,5,0
+SYN-01354,2025-11-10,Orthopedics,Private,North Campus,75+,0.71,High,9,0
+SYN-01355,2025-10-25,General Medicine,Medicare,North Campus,18–39,0.202,Low,3,1
+SYN-01356,2025-11-15,Diabetes,Medicare,Central Campus,60–74,0.463,Moderate,7,0
+SYN-01357,2025-01-06,Neurology,Medicare,West Campus,75+,0.286,Low,7,0
+SYN-01358,2025-05-08,Diabetes,Medicaid,West Campus,40–59,0.174,Low,3,0
+SYN-01359,2025-02-03,Diabetes,Medicare,North Campus,40–59,0.088,Low,2,0
+SYN-01360,2025-12-09,Respiratory,Private,North Campus,40–59,0.174,Low,4,0
+SYN-01361,2025-11-12,Respiratory,Medicaid,North Campus,60–74,0.167,Low,1,0
+SYN-01362,2025-11-28,Neurology,Medicaid,Central Campus,75+,0.476,Moderate,4,0
+SYN-01363,2025-05-26,Respiratory,Self-pay,North Campus,60–74,0.471,Moderate,5,0
+SYN-01364,2025-04-26,Orthopedics,Private,Central Campus,60–74,0.622,Moderate,6,0
+SYN-01365,2025-03-19,Cardiology,Medicaid,West Campus,18–39,0.668,High,3,1
+SYN-01366,2025-12-16,Respiratory,Medicare,West Campus,75+,0.484,Moderate,8,0
+SYN-01367,2025-01-31,Orthopedics,Private,Central Campus,75+,0.272,Low,3,0
+SYN-01368,2025-03-25,Cardiology,Private,West Campus,60–74,0.665,High,7,0
+SYN-01369,2025-02-24,Diabetes,Medicare,North Campus,75+,0.22,Low,7,0
+SYN-01370,2025-10-12,General Medicine,Self-pay,North Campus,75+,0.395,Moderate,7,0
+SYN-01371,2025-01-05,Diabetes,Private,Central Campus,75+,0.478,Moderate,8,0
+SYN-01372,2025-03-17,Respiratory,Self-pay,North Campus,18–39,0.512,Moderate,7,0
+SYN-01373,2025-01-22,Orthopedics,Medicaid,Central Campus,60–74,0.671,High,8,1
+SYN-01374,2025-09-05,Respiratory,Private,West Campus,75+,0.25,Low,7,0
+SYN-01375,2025-09-18,Diabetes,Private,North Campus,40–59,0.57,Moderate,7,0
+SYN-01376,2025-02-05,Orthopedics,Private,Central Campus,18–39,0.313,Low,8,0
+SYN-01377,2025-02-01,Orthopedics,Medicaid,Central Campus,75+,0.245,Low,2,0
+SYN-01378,2025-06-13,Respiratory,Medicare,North Campus,75+,0.628,Moderate,5,0
+SYN-01379,2025-12-22,Cardiology,Medicare,West Campus,18–39,0.638,Moderate,7,0
+SYN-01380,2025-06-08,Orthopedics,Private,North Campus,40–59,0.203,Low,4,0
+SYN-01381,2025-03-12,Orthopedics,Medicare,North Campus,75+,0.233,Low,5,0
+SYN-01382,2025-04-04,Neurology,Medicaid,Central Campus,60–74,0.361,Moderate,4,0
+SYN-01383,2025-10-15,General Medicine,Private,Central Campus,40–59,0.39,Moderate,7,0
+SYN-01384,2025-06-07,Cardiology,Private,West Campus,60–74,0.444,Moderate,6,1
+SYN-01385,2025-07-21,Cardiology,Medicaid,Central Campus,40–59,0.845,High,8,0
+SYN-01386,2025-09-11,General Medicine,Private,West Campus,18–39,0.762,High,7,0
+SYN-01387,2025-07-03,Respiratory,Medicaid,North Campus,40–59,0.201,Low,2,0
+SYN-01388,2025-12-04,Respiratory,Medicare,North Campus,18–39,0.475,Moderate,6,0
+SYN-01389,2025-08-11,Respiratory,Medicare,West Campus,40–59,0.608,Moderate,8,0
+SYN-01390,2025-07-13,Diabetes,Private,North Campus,40–59,0.412,Moderate,5,1
+SYN-01391,2025-11-12,Diabetes,Medicare,West Campus,40–59,0.193,Low,1,0
+SYN-01392,2025-05-02,General Medicine,Self-pay,Central Campus,18–39,0.231,Low,7,1
+SYN-01393,2025-03-19,Orthopedics,Medicare,North Campus,75+,0.77,High,8,0
+SYN-01394,2025-12-29,General Medicine,Private,West Campus,60–74,0.588,Moderate,5,0
+SYN-01395,2025-09-04,General Medicine,Private,West Campus,75+,0.676,High,7,0
+SYN-01396,2025-05-26,Respiratory,Medicare,Central Campus,18–39,0.597,Moderate,6,0
+SYN-01397,2025-05-05,General Medicine,Private,Central Campus,40–59,0.473,Moderate,4,0
+SYN-01398,2025-07-13,General Medicine,Private,West Campus,40–59,0.522,Moderate,5,0
+SYN-01399,2025-06-20,Cardiology,Private,West Campus,75+,0.522,Moderate,5,0
+SYN-01400,2025-08-26,General Medicine,Self-pay,Central Campus,40–59,0.083,Low,6,0
+SYN-01401,2025-05-05,Cardiology,Medicaid,Central Campus,75+,0.474,Moderate,3,0
+SYN-01402,2025-03-04,General Medicine,Private,West Campus,18–39,0.741,High,8,0
+SYN-01403,2025-10-16,Diabetes,Medicare,Central Campus,40–59,0.514,Moderate,3,0
+SYN-01404,2025-09-05,Cardiology,Medicare,Central Campus,60–74,0.524,Moderate,11,0
+SYN-01405,2025-06-10,Respiratory,Private,Central Campus,60–74,0.593,Moderate,6,0
+SYN-01406,2025-08-04,Respiratory,Medicare,Central Campus,40–59,0.57,Moderate,7,1
+SYN-01407,2025-03-18,Cardiology,Medicare,North Campus,18–39,0.266,Low,5,0
+SYN-01408,2025-07-01,Neurology,Private,West Campus,75+,0.7,High,4,0
+SYN-01409,2025-06-05,General Medicine,Private,Central Campus,40–59,0.153,Low,2,0
+SYN-01410,2025-02-13,General Medicine,Private,West Campus,40–59,0.262,Low,3,0
+SYN-01411,2025-02-28,General Medicine,Private,West Campus,40–59,0.654,High,5,1
+SYN-01412,2025-10-03,Diabetes,Medicare,Central Campus,60–74,0.213,Low,3,0
+SYN-01413,2025-11-10,Respiratory,Medicaid,West Campus,40–59,0.376,Moderate,5,0
+SYN-01414,2025-08-22,Cardiology,Medicare,Central Campus,60–74,0.498,Moderate,7,0
+SYN-01415,2025-06-11,Cardiology,Medicare,North Campus,60–74,0.224,Low,9,0
+SYN-01416,2025-06-20,Orthopedics,Medicare,West Campus,75+,0.443,Moderate,4,0
+SYN-01417,2025-10-17,Cardiology,Medicare,Central Campus,18–39,0.749,High,7,0
+SYN-01418,2025-03-29,Respiratory,Private,West Campus,60–74,0.572,Moderate,8,0
+SYN-01419,2025-08-23,Respiratory,Medicare,North Campus,40–59,0.366,Moderate,1,1
+SYN-01420,2025-11-20,Cardiology,Medicare,North Campus,75+,0.587,Moderate,4,0
+SYN-01421,2025-05-07,Cardiology,Medicaid,West Campus,75+,0.686,High,6,0
+SYN-01422,2025-07-15,Diabetes,Self-pay,Central Campus,60–74,0.565,Moderate,9,0
+SYN-01423,2025-07-06,Cardiology,Medicaid,North Campus,75+,0.854,High,7,0
+SYN-01424,2025-01-10,Diabetes,Medicaid,North Campus,75+,0.224,Low,4,0
+SYN-01425,2025-08-23,Orthopedics,Private,Central Campus,40–59,0.177,Low,3,0
+SYN-01426,2025-03-21,Diabetes,Private,Central Campus,60–74,0.665,High,7,0
+SYN-01427,2025-04-02,Cardiology,Medicare,Central Campus,60–74,0.574,Moderate,5,0
+SYN-01428,2025-09-15,Respiratory,Medicare,Central Campus,75+,0.659,High,8,0
+SYN-01429,2025-11-03,Diabetes,Medicare,North Campus,40–59,0.639,Moderate,7,0
+SYN-01430,2025-06-29,Cardiology,Medicare,North Campus,40–59,0.745,High,5,1
+SYN-01431,2025-03-03,Cardiology,Medicare,North Campus,40–59,0.463,Moderate,5,0
+SYN-01432,2025-10-18,Respiratory,Medicaid,West Campus,40–59,0.732,High,1,0
+SYN-01433,2025-05-28,Diabetes,Medicare,Central Campus,60–74,0.457,Moderate,4,1
+SYN-01434,2025-08-11,Orthopedics,Self-pay,Central Campus,75+,0.716,High,6,0
+SYN-01435,2025-10-03,Cardiology,Medicare,North Campus,60–74,0.25,Low,2,0
+SYN-01436,2025-04-10,Orthopedics,Private,Central Campus,40–59,0.388,Moderate,5,0
+SYN-01437,2025-05-24,Respiratory,Medicaid,Central Campus,75+,0.373,Moderate,8,1
+SYN-01438,2025-07-02,Orthopedics,Medicare,West Campus,75+,0.557,Moderate,7,0
+SYN-01439,2025-02-02,Cardiology,Medicare,Central Campus,60–74,0.34,Low,4,0
+SYN-01440,2025-10-22,Diabetes,Medicare,Central Campus,18–39,0.425,Moderate,4,0
+SYN-01441,2025-08-16,Cardiology,Private,North Campus,60–74,0.29,Low,3,0
+SYN-01442,2025-02-26,Diabetes,Medicare,West Campus,18–39,0.683,High,6,0
+SYN-01443,2025-11-16,General Medicine,Self-pay,North Campus,60–74,0.485,Moderate,6,0
+SYN-01444,2025-04-06,Respiratory,Self-pay,Central Campus,40–59,0.392,Moderate,1,0
+SYN-01445,2025-08-05,Orthopedics,Self-pay,West Campus,75+,0.448,Moderate,5,0
+SYN-01446,2025-11-28,Respiratory,Medicare,Central Campus,60–74,0.385,Moderate,5,0
+SYN-01447,2025-08-17,Cardiology,Private,Central Campus,60–74,0.333,Low,6,0
+SYN-01448,2025-08-18,Respiratory,Private,West Campus,40–59,0.322,Low,4,1
+SYN-01449,2025-01-04,General Medicine,Private,North Campus,60–74,0.423,Moderate,4,0
+SYN-01450,2025-04-16,Orthopedics,Medicare,Central Campus,40–59,0.351,Moderate,4,0
+SYN-01451,2025-06-22,Diabetes,Self-pay,West Campus,75+,0.344,Low,1,0
+SYN-01452,2025-11-21,General Medicine,Self-pay,Central Campus,60–74,0.636,Moderate,9,0
+SYN-01453,2025-10-07,Cardiology,Medicare,North Campus,40–59,0.426,Moderate,7,0
+SYN-01454,2025-10-02,Diabetes,Medicare,West Campus,40–59,0.391,Moderate,8,0
+SYN-01455,2025-04-04,Respiratory,Private,North Campus,40–59,0.161,Low,8,0
+SYN-01456,2025-04-15,Diabetes,Medicaid,North Campus,60–74,0.625,Moderate,9,0
+SYN-01457,2025-07-15,Cardiology,Private,Central Campus,40–59,0.57,Moderate,5,0
+SYN-01458,2025-12-26,Cardiology,Private,North Campus,60–74,0.249,Low,2,0
+SYN-01459,2025-05-25,General Medicine,Medicare,North Campus,60–74,0.107,Low,7,0
+SYN-01460,2025-11-13,Neurology,Private,Central Campus,18–39,0.312,Low,6,0
+SYN-01461,2025-01-16,Respiratory,Medicaid,West Campus,40–59,0.43,Moderate,5,1
+SYN-01462,2025-01-15,General Medicine,Private,North Campus,60–74,0.275,Low,6,0
+SYN-01463,2025-09-25,Respiratory,Private,North Campus,40–59,0.355,Moderate,4,0
+SYN-01464,2025-10-16,Respiratory,Medicare,Central Campus,60–74,0.554,Moderate,8,0
+SYN-01465,2025-05-19,Cardiology,Private,North Campus,18–39,0.832,High,9,1
+SYN-01466,2025-02-26,Neurology,Private,West Campus,40–59,0.459,Moderate,4,0
+SYN-01467,2025-12-24,Respiratory,Private,Central Campus,75+,0.479,Moderate,5,0
+SYN-01468,2025-01-02,Diabetes,Medicaid,Central Campus,60–74,0.17,Low,1,0
+SYN-01469,2025-08-19,Neurology,Private,North Campus,18–39,0.159,Low,1,0
+SYN-01470,2025-07-02,General Medicine,Medicaid,Central Campus,75+,0.771,High,5,0
+SYN-01471,2025-10-22,Neurology,Medicare,Central Campus,40–59,0.393,Moderate,4,0
+SYN-01472,2025-08-27,Orthopedics,Private,Central Campus,40–59,0.02,Low,4,0
+SYN-01473,2025-07-22,Orthopedics,Self-pay,West Campus,60–74,0.402,Moderate,5,0
+SYN-01474,2025-10-20,Respiratory,Private,North Campus,40–59,0.58,Moderate,8,0
+SYN-01475,2025-06-30,Neurology,Medicare,North Campus,75+,0.541,Moderate,1,0
+SYN-01476,2025-07-04,Cardiology,Medicare,West Campus,18–39,0.253,Low,4,0
+SYN-01477,2025-09-09,Cardiology,Private,West Campus,18–39,0.711,High,9,0
+SYN-01478,2025-07-24,Respiratory,Private,Central Campus,40–59,0.342,Low,11,0
+SYN-01479,2025-01-26,Respiratory,Medicare,Central Campus,18–39,0.402,Moderate,6,0
+SYN-01480,2025-09-25,Diabetes,Self-pay,North Campus,75+,0.155,Low,3,0
+SYN-01481,2025-08-04,Orthopedics,Private,Central Campus,75+,0.492,Moderate,5,0
+SYN-01482,2025-10-06,Diabetes,Medicaid,North Campus,18–39,0.172,Low,6,0
+SYN-01483,2025-10-21,General Medicine,Private,Central Campus,18–39,0.466,Moderate,5,0
+SYN-01484,2025-08-08,Respiratory,Private,North Campus,40–59,0.552,Moderate,4,0
+SYN-01485,2025-03-05,Respiratory,Medicare,Central Campus,75+,0.679,High,1,0
+SYN-01486,2025-02-07,Diabetes,Medicaid,West Campus,40–59,0.417,Moderate,6,0
+SYN-01487,2025-12-10,General Medicine,Medicare,Central Campus,18–39,0.19,Low,7,1
+SYN-01488,2025-04-07,General Medicine,Medicaid,North Campus,40–59,0.267,Low,4,0
+SYN-01489,2025-01-07,Neurology,Medicaid,North Campus,18–39,0.033,Low,2,0
+SYN-01490,2025-03-26,Neurology,Medicaid,Central Campus,18–39,0.297,Low,7,0
+SYN-01491,2025-10-17,Cardiology,Private,Central Campus,40–59,0.229,Low,1,0
+SYN-01492,2025-11-06,General Medicine,Private,North Campus,60–74,0.417,Moderate,6,0
+SYN-01493,2025-03-25,Orthopedics,Medicare,Central Campus,75+,0.581,Moderate,7,1
+SYN-01494,2025-01-10,Respiratory,Self-pay,North Campus,60–74,0.462,Moderate,7,0
+SYN-01495,2025-04-19,General Medicine,Medicaid,West Campus,60–74,0.35,Moderate,6,0
+SYN-01496,2025-04-21,Respiratory,Medicare,North Campus,75+,0.344,Low,9,0
+SYN-01497,2025-09-24,Orthopedics,Medicare,Central Campus,40–59,0.297,Low,3,0
+SYN-01498,2025-12-09,Diabetes,Private,North Campus,75+,0.953,High,10,1
+SYN-01499,2025-09-15,General Medicine,Medicare,Central Campus,60–74,0.424,Moderate,6,1
+SYN-01500,2025-04-04,General Medicine,Medicare,West Campus,60–74,0.427,Moderate,5,0
+SYN-01501,2025-01-30,Orthopedics,Medicare,North Campus,18–39,0.304,Low,3,0
+SYN-01502,2025-08-14,Diabetes,Private,North Campus,60–74,0.412,Moderate,2,0
+SYN-01503,2025-10-18,General Medicine,Private,West Campus,75+,0.771,High,11,0
+SYN-01504,2025-05-28,General Medicine,Private,West Campus,75+,0.293,Low,8,0
+SYN-01505,2025-07-10,Respiratory,Medicare,North Campus,40–59,0.389,Moderate,7,0
+SYN-01506,2025-05-16,Respiratory,Private,North Campus,60–74,0.388,Moderate,4,1
+SYN-01507,2025-04-06,Respiratory,Medicaid,North Campus,40–59,0.275,Low,6,0
+SYN-01508,2025-03-17,Respiratory,Medicare,North Campus,60–74,0.115,Low,2,0
+SYN-01509,2025-11-21,General Medicine,Medicare,West Campus,18–39,0.265,Low,3,0
+SYN-01510,2025-08-15,Orthopedics,Medicare,Central Campus,60–74,0.114,Low,3,0
+SYN-01511,2025-02-04,Respiratory,Medicaid,West Campus,75+,0.896,High,8,0
+SYN-01512,2025-09-27,Orthopedics,Medicare,North Campus,75+,0.313,Low,1,0
+SYN-01513,2025-02-13,Cardiology,Medicare,North Campus,18–39,0.408,Moderate,7,0
+SYN-01514,2025-03-19,Cardiology,Medicare,North Campus,60–74,0.208,Low,3,0
+SYN-01515,2025-08-25,Respiratory,Medicare,West Campus,60–74,0.73,High,5,0
+SYN-01516,2025-10-25,Diabetes,Medicare,Central Campus,18–39,0.458,Moderate,3,0
+SYN-01517,2025-07-08,Respiratory,Medicare,North Campus,60–74,0.488,Moderate,7,0
+SYN-01518,2025-12-18,Cardiology,Private,North Campus,18–39,0.448,Moderate,3,0
+SYN-01519,2025-07-13,Cardiology,Medicare,North Campus,75+,0.641,Moderate,7,0
+SYN-01520,2025-01-27,General Medicine,Medicare,West Campus,60–74,0.392,Moderate,1,0
+SYN-01521,2025-02-15,Respiratory,Medicaid,West Campus,60–74,0.376,Moderate,5,0
+SYN-01522,2025-09-15,Diabetes,Medicare,West Campus,75+,0.703,High,5,1
+SYN-01523,2025-03-22,Cardiology,Medicare,North Campus,75+,0.326,Low,4,1
+SYN-01524,2025-05-27,Cardiology,Medicare,North Campus,60–74,0.576,Moderate,6,1
+SYN-01525,2025-04-16,Respiratory,Medicaid,Central Campus,18–39,0.12,Low,2,1
+SYN-01526,2025-11-07,Diabetes,Medicaid,Central Campus,18–39,0.339,Low,7,0
+SYN-01527,2025-09-29,Diabetes,Medicare,Central Campus,75+,0.821,High,7,1
+SYN-01528,2025-09-10,Respiratory,Medicare,West Campus,18–39,0.617,Moderate,8,0
+SYN-01529,2025-01-10,Cardiology,Medicaid,Central Campus,75+,0.98,High,10,0
+SYN-01530,2025-08-30,General Medicine,Private,West Campus,60–74,0.186,Low,2,1
+SYN-01531,2025-10-01,Diabetes,Private,North Campus,60–74,0.283,Low,3,0
+SYN-01532,2025-01-23,Diabetes,Private,West Campus,18–39,0.377,Moderate,6,0
+SYN-01533,2025-12-10,Neurology,Medicare,North Campus,40–59,0.225,Low,2,0
+SYN-01534,2025-04-03,Neurology,Medicare,North Campus,40–59,0.727,High,8,1
+SYN-01535,2025-07-16,Cardiology,Medicare,Central Campus,75+,0.891,High,8,0
+SYN-01536,2025-01-13,Orthopedics,Medicare,Central Campus,60–74,0.226,Low,2,0
+SYN-01537,2025-03-21,Neurology,Private,West Campus,40–59,0.597,Moderate,7,0
+SYN-01538,2025-06-16,Orthopedics,Private,Central Campus,75+,0.368,Moderate,6,0
+SYN-01539,2025-05-13,General Medicine,Private,Central Campus,75+,0.534,Moderate,10,0
+SYN-01540,2025-10-24,Cardiology,Medicaid,North Campus,18–39,0.184,Low,1,0
+SYN-01541,2025-05-12,Cardiology,Medicaid,Central Campus,18–39,0.175,Low,2,0
+SYN-01542,2025-02-05,Neurology,Private,North Campus,75+,0.857,High,7,1
+SYN-01543,2025-07-20,Respiratory,Private,Central Campus,75+,0.299,Low,2,0
+SYN-01544,2025-01-26,Neurology,Private,Central Campus,40–59,0.284,Low,2,0
+SYN-01545,2025-10-17,Respiratory,Private,West Campus,60–74,0.224,Low,5,0
+SYN-01546,2025-01-13,Diabetes,Medicare,Central Campus,75+,0.458,Moderate,4,0
+SYN-01547,2025-01-18,Respiratory,Medicare,Central Campus,40–59,0.401,Moderate,3,0
+SYN-01548,2025-07-16,General Medicine,Medicaid,Central Campus,18–39,0.129,Low,1,0
+SYN-01549,2025-04-16,Respiratory,Private,North Campus,75+,0.98,High,10,1
+SYN-01550,2025-03-13,Neurology,Private,North Campus,18–39,0.318,Low,5,0
+SYN-01551,2025-11-03,Orthopedics,Medicaid,Central Campus,60–74,0.306,Low,5,0
+SYN-01552,2025-12-15,Respiratory,Private,Central Campus,60–74,0.514,Moderate,4,0
+SYN-01553,2025-10-24,Neurology,Private,Central Campus,60–74,0.587,Moderate,7,1
+SYN-01554,2025-07-23,Diabetes,Medicare,North Campus,40–59,0.325,Low,3,0
+SYN-01555,2025-11-28,Orthopedics,Private,Central Campus,40–59,0.22,Low,1,0
+SYN-01556,2025-06-05,Diabetes,Medicare,North Campus,60–74,0.609,Moderate,9,0
+SYN-01557,2025-05-15,Diabetes,Private,West Campus,75+,0.756,High,3,1
+SYN-01558,2025-11-11,Respiratory,Medicare,North Campus,40–59,0.286,Low,6,0
+SYN-01559,2025-10-08,Diabetes,Medicaid,Central Campus,75+,0.579,Moderate,6,0
+SYN-01560,2025-08-31,Respiratory,Private,West Campus,60–74,0.692,High,6,0
+SYN-01561,2025-04-20,Diabetes,Medicaid,Central Campus,18–39,0.617,Moderate,5,0
+SYN-01562,2025-12-01,General Medicine,Medicare,North Campus,40–59,0.333,Low,6,1
+SYN-01563,2025-10-13,General Medicine,Self-pay,Central Campus,40–59,0.399,Moderate,2,0
+SYN-01564,2025-12-23,Cardiology,Private,Central Campus,18–39,0.487,Moderate,6,1
+SYN-01565,2025-08-12,Respiratory,Private,West Campus,18–39,0.301,Low,7,0
+SYN-01566,2025-08-14,Respiratory,Medicaid,Central Campus,60–74,0.626,Moderate,9,0
+SYN-01567,2025-07-06,Neurology,Medicare,Central Campus,40–59,0.362,Moderate,6,1
+SYN-01568,2025-05-20,Neurology,Private,West Campus,40–59,0.73,High,3,0
+SYN-01569,2025-12-18,Cardiology,Medicare,Central Campus,40–59,0.427,Moderate,4,0
+SYN-01570,2025-08-18,Orthopedics,Private,North Campus,75+,0.709,High,3,0
+SYN-01571,2025-03-31,Cardiology,Private,North Campus,75+,0.467,Moderate,6,0
+SYN-01572,2025-05-11,Respiratory,Private,West Campus,75+,0.505,Moderate,6,1
+SYN-01573,2025-11-03,Cardiology,Medicare,Central Campus,40–59,0.479,Moderate,8,0
+SYN-01574,2025-11-05,Diabetes,Medicare,North Campus,75+,0.433,Moderate,4,0
+SYN-01575,2025-08-18,Respiratory,Medicaid,Central Campus,40–59,0.168,Low,1,0
+SYN-01576,2025-11-14,Respiratory,Medicare,North Campus,60–74,0.393,Moderate,6,0
+SYN-01577,2025-11-18,General Medicine,Private,Central Campus,60–74,0.137,Low,8,0
+SYN-01578,2025-08-29,Cardiology,Medicaid,West Campus,60–74,0.251,Low,2,0
+SYN-01579,2025-07-03,Respiratory,Private,West Campus,75+,0.548,Moderate,4,0
+SYN-01580,2025-08-23,Orthopedics,Medicaid,North Campus,60–74,0.207,Low,6,0
+SYN-01581,2025-06-28,Respiratory,Private,North Campus,18–39,0.183,Low,4,0
+SYN-01582,2025-03-02,Diabetes,Medicare,West Campus,75+,0.477,Moderate,4,0
+SYN-01583,2025-03-22,Diabetes,Medicaid,North Campus,75+,0.356,Moderate,12,1
+SYN-01584,2025-04-11,Neurology,Private,North Campus,18–39,0.496,Moderate,4,0
+SYN-01585,2025-09-13,Respiratory,Private,North Campus,18–39,0.452,Moderate,8,0
+SYN-01586,2025-03-21,General Medicine,Medicare,Central Campus,60–74,0.467,Moderate,10,0
+SYN-01587,2025-06-19,Respiratory,Medicare,Central Campus,60–74,0.265,Low,5,0
+SYN-01588,2025-07-23,Respiratory,Private,North Campus,18–39,0.243,Low,1,0
+SYN-01589,2025-02-15,Neurology,Private,North Campus,60–74,0.518,Moderate,5,0
+SYN-01590,2025-06-24,Respiratory,Medicare,North Campus,75+,0.493,Moderate,2,0
+SYN-01591,2025-07-19,Diabetes,Medicare,Central Campus,18–39,0.254,Low,7,0
+SYN-01592,2025-09-03,Neurology,Medicaid,North Campus,60–74,0.201,Low,5,0
+SYN-01593,2025-08-05,General Medicine,Medicare,North Campus,75+,0.606,Moderate,8,0
+SYN-01594,2025-03-19,Cardiology,Medicare,Central Campus,18–39,0.592,Moderate,4,0
+SYN-01595,2025-07-13,Diabetes,Medicare,Central Campus,60–74,0.615,Moderate,8,1
+SYN-01596,2025-02-22,Cardiology,Medicare,Central Campus,75+,0.65,High,5,0
+SYN-01597,2025-11-15,Cardiology,Medicare,Central Campus,60–74,0.284,Low,4,0
+SYN-01598,2025-11-14,General Medicine,Self-pay,West Campus,75+,0.34,Low,8,0
+SYN-01599,2025-03-09,General Medicine,Private,North Campus,40–59,0.196,Low,1,0
+SYN-01600,2025-09-19,General Medicine,Private,North Campus,75+,0.321,Low,5,0
+SYN-01601,2025-12-30,Orthopedics,Medicaid,North Campus,40–59,0.253,Low,5,1
+SYN-01602,2025-08-01,Diabetes,Medicaid,Central Campus,18–39,0.683,High,8,1
+SYN-01603,2025-04-27,General Medicine,Private,Central Campus,60–74,0.395,Moderate,10,1
+SYN-01604,2025-03-08,Respiratory,Private,Central Campus,40–59,0.717,High,9,0
+SYN-01605,2025-07-05,Cardiology,Private,Central Campus,60–74,0.481,Moderate,8,1
+SYN-01606,2025-09-18,General Medicine,Self-pay,Central Campus,40–59,0.185,Low,8,0
+SYN-01607,2025-02-03,Orthopedics,Private,Central Campus,60–74,0.175,Low,2,1
+SYN-01608,2025-06-03,Neurology,Medicaid,Central Campus,60–74,0.144,Low,4,0
+SYN-01609,2025-06-11,Diabetes,Private,Central Campus,18–39,0.277,Low,5,0
+SYN-01610,2025-12-13,Cardiology,Medicaid,West Campus,60–74,0.241,Low,3,0
+SYN-01611,2025-01-08,Orthopedics,Medicaid,West Campus,75+,0.484,Moderate,5,1
+SYN-01612,2025-12-30,General Medicine,Private,Central Campus,40–59,0.458,Moderate,5,1
+SYN-01613,2025-12-13,General Medicine,Private,West Campus,75+,0.472,Moderate,8,0
+SYN-01614,2025-08-23,Diabetes,Private,Central Campus,18–39,0.543,Moderate,9,1
+SYN-01615,2025-08-16,Cardiology,Medicare,Central Campus,40–59,0.569,Moderate,5,1
+SYN-01616,2025-04-12,Diabetes,Private,North Campus,40–59,0.403,Moderate,6,1
+SYN-01617,2025-11-10,Respiratory,Private,West Campus,40–59,0.97,High,6,0
+SYN-01618,2025-11-23,Cardiology,Medicaid,North Campus,75+,0.664,High,12,1
+SYN-01619,2025-04-10,Cardiology,Private,Central Campus,75+,0.707,High,8,0
+SYN-01620,2025-07-31,Orthopedics,Private,Central Campus,40–59,0.257,Low,6,1
+SYN-01621,2025-11-07,Cardiology,Self-pay,West Campus,60–74,0.262,Low,8,0
+SYN-01622,2025-12-01,Respiratory,Private,Central Campus,40–59,0.641,Moderate,4,0
+SYN-01623,2025-11-29,Orthopedics,Medicare,West Campus,60–74,0.394,Moderate,5,0
+SYN-01624,2025-02-18,Orthopedics,Medicare,North Campus,75+,0.911,High,6,0
+SYN-01625,2025-02-05,Neurology,Medicaid,West Campus,60–74,0.375,Moderate,4,0
+SYN-01626,2025-05-21,Cardiology,Medicaid,Central Campus,18–39,0.745,High,6,1
+SYN-01627,2025-09-21,Neurology,Private,Central Campus,60–74,0.191,Low,4,0
+SYN-01628,2025-10-28,General Medicine,Private,North Campus,60–74,0.523,Moderate,3,0
+SYN-01629,2025-01-29,Cardiology,Private,Central Campus,40–59,0.32,Low,5,0
+SYN-01630,2025-01-17,General Medicine,Medicare,Central Campus,75+,0.347,Low,5,0
+SYN-01631,2025-04-15,General Medicine,Medicare,North Campus,60–74,0.246,Low,3,0
+SYN-01632,2025-10-28,General Medicine,Medicaid,Central Campus,60–74,0.682,High,6,0
+SYN-01633,2025-01-10,Orthopedics,Medicaid,North Campus,75+,0.409,Moderate,7,0
+SYN-01634,2025-06-26,Neurology,Private,North Campus,75+,0.653,High,7,1
+SYN-01635,2025-02-21,Diabetes,Private,North Campus,75+,0.721,High,8,1
+SYN-01636,2025-05-23,Respiratory,Private,Central Campus,40–59,0.496,Moderate,5,0
+SYN-01637,2025-01-07,Neurology,Private,North Campus,18–39,0.301,Low,3,0
+SYN-01638,2025-01-21,Orthopedics,Private,North Campus,60–74,0.313,Low,6,0
+SYN-01639,2025-01-27,Cardiology,Private,Central Campus,75+,0.403,Moderate,8,0
+SYN-01640,2025-09-06,General Medicine,Medicare,North Campus,60–74,0.229,Low,5,0
+SYN-01641,2025-04-17,Diabetes,Private,North Campus,40–59,0.235,Low,1,0
+SYN-01642,2025-10-12,Cardiology,Medicare,North Campus,60–74,0.298,Low,3,0
+SYN-01643,2025-06-03,Orthopedics,Medicare,Central Campus,40–59,0.598,Moderate,8,0
+SYN-01644,2025-01-30,Neurology,Medicare,Central Campus,75+,0.447,Moderate,6,0
+SYN-01645,2025-09-05,General Medicine,Private,Central Campus,40–59,0.305,Low,7,0
+SYN-01646,2025-04-15,Respiratory,Medicare,Central Campus,40–59,0.601,Moderate,4,0
+SYN-01647,2025-09-13,General Medicine,Medicaid,North Campus,18–39,0.488,Moderate,6,0
+SYN-01648,2025-04-15,Cardiology,Private,Central Campus,60–74,0.684,High,8,0
+SYN-01649,2025-01-11,Diabetes,Private,Central Campus,40–59,0.529,Moderate,6,0
+SYN-01650,2025-08-16,Orthopedics,Medicare,Central Campus,60–74,0.46,Moderate,4,0
+SYN-01651,2025-09-13,General Medicine,Medicare,North Campus,75+,0.159,Low,5,0
+SYN-01652,2025-06-02,Respiratory,Private,Central Campus,60–74,0.522,Moderate,8,0
+SYN-01653,2025-04-20,Orthopedics,Medicare,Central Campus,60–74,0.306,Low,6,1
+SYN-01654,2025-05-25,Neurology,Medicaid,North Campus,75+,0.242,Low,5,0
+SYN-01655,2025-11-14,Cardiology,Medicare,Central Campus,60–74,0.695,High,7,0
+SYN-01656,2025-02-08,General Medicine,Medicare,North Campus,60–74,0.411,Moderate,6,0
+SYN-01657,2025-01-01,Orthopedics,Private,North Campus,75+,0.269,Low,6,0
+SYN-01658,2025-06-06,Diabetes,Private,Central Campus,40–59,0.399,Moderate,2,1
+SYN-01659,2025-01-24,General Medicine,Private,Central Campus,40–59,0.725,High,2,0
+SYN-01660,2025-12-02,Respiratory,Medicare,Central Campus,75+,0.795,High,9,0
+SYN-01661,2025-01-01,Respiratory,Medicaid,Central Campus,60–74,0.445,Moderate,1,0
+SYN-01662,2025-04-28,Neurology,Medicare,Central Campus,75+,0.655,High,5,1
+SYN-01663,2025-09-08,Diabetes,Private,North Campus,60–74,0.217,Low,4,0
+SYN-01664,2025-04-20,General Medicine,Private,Central Campus,18–39,0.265,Low,5,0
+SYN-01665,2025-12-08,Diabetes,Medicare,Central Campus,60–74,0.255,Low,2,0
+SYN-01666,2025-01-10,Cardiology,Private,North Campus,75+,0.47,Moderate,9,0
+SYN-01667,2025-11-14,General Medicine,Private,North Campus,40–59,0.463,Moderate,5,0
+SYN-01668,2025-09-19,Cardiology,Medicaid,Central Campus,18–39,0.179,Low,1,1
+SYN-01669,2025-08-23,General Medicine,Medicaid,Central Campus,60–74,0.578,Moderate,5,0
+SYN-01670,2025-05-21,Cardiology,Private,Central Campus,18–39,0.282,Low,2,0
+SYN-01671,2025-02-27,Respiratory,Private,Central Campus,18–39,0.572,Moderate,3,1
+SYN-01672,2025-09-24,Cardiology,Medicaid,West Campus,40–59,0.374,Moderate,4,0
+SYN-01673,2025-08-07,Respiratory,Medicare,Central Campus,75+,0.567,Moderate,8,0
+SYN-01674,2025-03-10,General Medicine,Private,Central Campus,18–39,0.301,Low,1,0
+SYN-01675,2025-06-07,General Medicine,Medicare,North Campus,40–59,0.077,Low,1,0
+SYN-01676,2025-11-23,General Medicine,Medicaid,North Campus,75+,0.266,Low,5,0
+SYN-01677,2025-09-25,Diabetes,Medicaid,Central Campus,40–59,0.483,Moderate,5,1
+SYN-01678,2025-07-13,Respiratory,Medicaid,North Campus,40–59,0.643,Moderate,6,0
+SYN-01679,2025-01-17,Diabetes,Medicaid,Central Campus,60–74,0.562,Moderate,6,0
+SYN-01680,2025-05-02,General Medicine,Medicare,North Campus,18–39,0.217,Low,5,0
+SYN-01681,2025-02-22,Orthopedics,Medicare,West Campus,75+,0.744,High,7,0
+SYN-01682,2025-09-30,Neurology,Private,North Campus,40–59,0.804,High,7,0
+SYN-01683,2025-07-18,Cardiology,Medicare,West Campus,18–39,0.423,Moderate,8,1
+SYN-01684,2025-02-08,Respiratory,Medicare,Central Campus,60–74,0.21,Low,4,0
+SYN-01685,2025-01-19,Orthopedics,Medicare,North Campus,40–59,0.29,Low,5,0
+SYN-01686,2025-07-04,Respiratory,Private,North Campus,75+,0.433,Moderate,7,0
+SYN-01687,2025-04-09,Diabetes,Private,Central Campus,75+,0.17,Low,3,1
+SYN-01688,2025-12-24,Neurology,Private,Central Campus,60–74,0.582,Moderate,11,0
+SYN-01689,2025-07-23,Respiratory,Self-pay,Central Campus,40–59,0.751,High,7,1
+SYN-01690,2025-11-23,Respiratory,Medicaid,West Campus,75+,0.957,High,7,0
+SYN-01691,2025-02-16,Diabetes,Medicare,West Campus,18–39,0.289,Low,1,0
+SYN-01692,2025-12-14,Cardiology,Medicare,North Campus,75+,0.581,Moderate,5,0
+SYN-01693,2025-02-05,Neurology,Medicare,Central Campus,60–74,0.274,Low,3,0
+SYN-01694,2025-07-08,Orthopedics,Medicare,Central Campus,40–59,0.465,Moderate,8,0
+SYN-01695,2025-09-28,Respiratory,Private,Central Campus,75+,0.646,Moderate,6,0
+SYN-01696,2025-11-30,Respiratory,Medicare,Central Campus,18–39,0.484,Moderate,7,0
+SYN-01697,2025-09-20,Cardiology,Medicare,North Campus,60–74,0.374,Moderate,1,1
+SYN-01698,2025-06-23,Cardiology,Private,Central Campus,60–74,0.437,Moderate,4,0
+SYN-01699,2025-03-03,General Medicine,Medicaid,North Campus,40–59,0.569,Moderate,3,1
+SYN-01700,2025-12-04,Diabetes,Self-pay,North Campus,40–59,0.772,High,7,1
+SYN-01701,2025-03-19,Cardiology,Medicare,North Campus,60–74,0.293,Low,2,0
+SYN-01702,2025-10-01,General Medicine,Medicare,North Campus,75+,0.34,Low,9,0
+SYN-01703,2025-11-17,Orthopedics,Medicare,Central Campus,18–39,0.14,Low,5,1
+SYN-01704,2025-08-04,Neurology,Medicaid,Central Campus,40–59,0.422,Moderate,4,0
+SYN-01705,2025-10-19,Orthopedics,Private,North Campus,75+,0.713,High,8,1
+SYN-01706,2025-12-19,Orthopedics,Medicaid,North Campus,40–59,0.164,Low,6,0
+SYN-01707,2025-02-13,Diabetes,Medicare,North Campus,60–74,0.166,Low,6,0
+SYN-01708,2025-02-27,General Medicine,Private,West Campus,75+,0.851,High,10,1
+SYN-01709,2025-04-17,Diabetes,Private,North Campus,40–59,0.546,Moderate,9,0
+SYN-01710,2025-10-19,Respiratory,Private,North Campus,18–39,0.466,Moderate,7,0
+SYN-01711,2025-07-13,General Medicine,Medicare,Central Campus,40–59,0.379,Moderate,6,0
+SYN-01712,2025-02-21,Orthopedics,Medicare,Central Campus,75+,0.605,Moderate,6,0
+SYN-01713,2025-05-17,Respiratory,Medicare,North Campus,60–74,0.581,Moderate,4,0
+SYN-01714,2025-08-21,Orthopedics,Medicaid,Central Campus,60–74,0.179,Low,3,0
+SYN-01715,2025-06-30,General Medicine,Medicare,West Campus,60–74,0.359,Moderate,3,0
+SYN-01716,2025-12-31,Orthopedics,Private,Central Campus,60–74,0.682,High,9,0
+SYN-01717,2025-12-10,Neurology,Private,Central Campus,60–74,0.031,Low,4,0
+SYN-01718,2025-03-23,Cardiology,Self-pay,Central Campus,40–59,0.527,Moderate,6,0
+SYN-01719,2025-12-19,Respiratory,Medicare,North Campus,40–59,0.285,Low,6,0
+SYN-01720,2025-04-20,Diabetes,Private,North Campus,60–74,0.394,Moderate,6,0
+SYN-01721,2025-08-06,Cardiology,Private,Central Campus,60–74,0.474,Moderate,6,0
+SYN-01722,2025-06-30,General Medicine,Medicaid,North Campus,60–74,0.453,Moderate,8,0
+SYN-01723,2025-08-17,Diabetes,Private,North Campus,40–59,0.631,Moderate,4,0
+SYN-01724,2025-12-04,Diabetes,Medicare,North Campus,60–74,0.396,Moderate,4,0
+SYN-01725,2025-08-17,Cardiology,Medicare,Central Campus,40–59,0.396,Moderate,4,0
+SYN-01726,2025-09-09,Respiratory,Private,Central Campus,40–59,0.543,Moderate,9,0
+SYN-01727,2025-01-28,Neurology,Medicare,Central Campus,75+,0.315,Low,3,0
+SYN-01728,2025-08-03,General Medicine,Private,North Campus,75+,0.393,Moderate,2,0
+SYN-01729,2025-10-04,Cardiology,Private,West Campus,18–39,0.631,Moderate,6,0
+SYN-01730,2025-10-11,Cardiology,Medicare,North Campus,75+,0.468,Moderate,7,0
+SYN-01731,2025-02-17,Diabetes,Private,Central Campus,75+,0.752,High,5,0
+SYN-01732,2025-03-14,Cardiology,Private,Central Campus,18–39,0.467,Moderate,6,0
+SYN-01733,2025-01-08,Cardiology,Private,Central Campus,40–59,0.438,Moderate,1,0
+SYN-01734,2025-07-11,Cardiology,Medicare,North Campus,60–74,0.51,Moderate,7,0
+SYN-01735,2025-01-02,Cardiology,Private,West Campus,40–59,0.467,Moderate,6,0
+SYN-01736,2025-06-24,Respiratory,Medicare,Central Campus,75+,0.613,Moderate,7,0
+SYN-01737,2025-08-23,General Medicine,Medicaid,Central Campus,18–39,0.771,High,4,1
+SYN-01738,2025-06-02,General Medicine,Medicare,Central Campus,60–74,0.262,Low,3,0
+SYN-01739,2025-02-07,Cardiology,Medicare,North Campus,40–59,0.57,Moderate,7,0
+SYN-01740,2025-06-07,General Medicine,Medicare,North Campus,60–74,0.351,Moderate,4,0
+SYN-01741,2025-12-15,Cardiology,Medicaid,North Campus,60–74,0.383,Moderate,7,0
+SYN-01742,2025-09-19,Respiratory,Medicare,Central Campus,60–74,0.725,High,7,0
+SYN-01743,2025-01-08,Cardiology,Self-pay,North Campus,75+,0.475,Moderate,6,0
+SYN-01744,2025-09-06,Cardiology,Private,Central Campus,75+,0.476,Moderate,4,0
+SYN-01745,2025-12-15,Cardiology,Self-pay,Central Campus,40–59,0.457,Moderate,3,0
+SYN-01746,2025-12-13,Cardiology,Medicare,North Campus,75+,0.41,Moderate,4,1
+SYN-01747,2025-05-11,Cardiology,Medicaid,West Campus,75+,0.393,Moderate,3,0
+SYN-01748,2025-04-20,Diabetes,Private,Central Campus,40–59,0.537,Moderate,7,1
+SYN-01749,2025-05-15,General Medicine,Medicare,Central Campus,60–74,0.427,Moderate,5,1
+SYN-01750,2025-08-06,Diabetes,Medicare,North Campus,18–39,0.488,Moderate,5,0
+SYN-01751,2025-01-23,Orthopedics,Private,Central Campus,60–74,0.249,Low,3,0
+SYN-01752,2025-05-19,Diabetes,Private,Central Campus,40–59,0.361,Moderate,1,0
+SYN-01753,2025-01-21,Respiratory,Medicare,North Campus,18–39,0.684,High,4,0
+SYN-01754,2025-01-09,Cardiology,Medicare,West Campus,60–74,0.437,Moderate,1,0
+SYN-01755,2025-03-21,Respiratory,Medicaid,North Campus,40–59,0.724,High,4,0
+SYN-01756,2025-07-20,General Medicine,Medicaid,Central Campus,40–59,0.204,Low,4,0
+SYN-01757,2025-06-20,Respiratory,Private,Central Campus,40–59,0.158,Low,4,0
+SYN-01758,2025-05-17,Respiratory,Medicare,Central Campus,18–39,0.296,Low,4,0
+SYN-01759,2025-09-04,General Medicine,Medicaid,Central Campus,75+,0.667,High,3,0
+SYN-01760,2025-06-26,Cardiology,Medicare,North Campus,40–59,0.656,High,6,0
+SYN-01761,2025-10-15,Respiratory,Private,North Campus,18–39,0.81,High,6,1
+SYN-01762,2025-06-02,Diabetes,Private,North Campus,60–74,0.572,Moderate,4,0
+SYN-01763,2025-05-01,General Medicine,Medicare,Central Campus,40–59,0.192,Low,4,0
+SYN-01764,2025-01-13,Orthopedics,Medicare,North Campus,40–59,0.225,Low,3,0
+SYN-01765,2025-03-31,General Medicine,Medicaid,Central Campus,40–59,0.544,Moderate,8,0
+SYN-01766,2025-07-21,Orthopedics,Private,North Campus,40–59,0.647,Moderate,3,1
+SYN-01767,2025-11-30,Orthopedics,Private,West Campus,60–74,0.724,High,8,1
+SYN-01768,2025-09-13,Diabetes,Private,Central Campus,60–74,0.225,Low,5,1
+SYN-01769,2025-01-02,Orthopedics,Medicare,North Campus,60–74,0.706,High,11,0
+SYN-01770,2025-07-16,Cardiology,Medicaid,North Campus,40–59,0.685,High,5,0
+SYN-01771,2025-03-28,General Medicine,Medicare,West Campus,18–39,0.446,Moderate,5,0
+SYN-01772,2025-02-21,Cardiology,Private,North Campus,18–39,0.497,Moderate,3,1
+SYN-01773,2025-02-10,Respiratory,Medicaid,Central Campus,18–39,0.411,Moderate,6,0
+SYN-01774,2025-09-23,Diabetes,Medicaid,North Campus,40–59,0.559,Moderate,3,0
+SYN-01775,2025-03-13,Respiratory,Medicaid,Central Campus,75+,0.98,High,5,1
+SYN-01776,2025-09-30,Cardiology,Medicare,West Campus,75+,0.98,High,6,1
+SYN-01777,2025-05-03,Respiratory,Private,Central Campus,60–74,0.218,Low,5,0
+SYN-01778,2025-04-25,Neurology,Medicaid,Central Campus,40–59,0.408,Moderate,5,1
+SYN-01779,2025-09-18,Neurology,Medicaid,Central Campus,60–74,0.228,Low,9,0
+SYN-01780,2025-09-03,Respiratory,Medicare,Central Campus,60–74,0.649,Moderate,5,0
+SYN-01781,2025-02-20,Neurology,Self-pay,North Campus,40–59,0.675,High,7,0
+SYN-01782,2025-07-20,Orthopedics,Private,Central Campus,18–39,0.755,High,7,0
+SYN-01783,2025-01-19,Diabetes,Private,Central Campus,75+,0.493,Moderate,5,1
+SYN-01784,2025-06-13,Cardiology,Private,North Campus,60–74,0.365,Moderate,7,1
+SYN-01785,2025-03-31,General Medicine,Medicare,North Campus,18–39,0.126,Low,4,0
+SYN-01786,2025-01-24,General Medicine,Medicare,Central Campus,18–39,0.761,High,9,0
+SYN-01787,2025-05-21,Respiratory,Private,North Campus,40–59,0.451,Moderate,5,0
+SYN-01788,2025-12-17,Orthopedics,Private,Central Campus,40–59,0.423,Moderate,2,0
+SYN-01789,2025-08-11,Orthopedics,Self-pay,North Campus,40–59,0.116,Low,1,0
+SYN-01790,2025-07-17,Neurology,Medicaid,North Campus,60–74,0.725,High,7,0
+SYN-01791,2025-05-28,Cardiology,Medicare,North Campus,40–59,0.189,Low,4,0
+SYN-01792,2025-08-09,Orthopedics,Private,North Campus,18–39,0.223,Low,5,0
+SYN-01793,2025-03-21,Cardiology,Private,West Campus,60–74,0.269,Low,1,0
+SYN-01794,2025-05-23,Cardiology,Medicare,Central Campus,60–74,0.251,Low,2,0
+SYN-01795,2025-11-05,Diabetes,Medicaid,North Campus,60–74,0.442,Moderate,6,0
+SYN-01796,2025-06-04,Orthopedics,Medicare,Central Campus,75+,0.207,Low,1,0
+SYN-01797,2025-04-15,Cardiology,Medicare,Central Campus,60–74,0.537,Moderate,6,0
+SYN-01798,2025-01-09,Respiratory,Private,North Campus,75+,0.308,Low,6,0
+SYN-01799,2025-12-30,Orthopedics,Medicaid,Central Campus,40–59,0.363,Moderate,5,0
+SYN-01800,2025-11-15,Diabetes,Medicare,North Campus,60–74,0.389,Moderate,9,0
+SYN-01801,2025-10-04,General Medicine,Private,West Campus,40–59,0.808,High,11,1
+SYN-01802,2025-07-07,General Medicine,Private,West Campus,18–39,0.654,High,6,0
+SYN-01803,2025-03-25,General Medicine,Self-pay,Central Campus,40–59,0.146,Low,5,0
+SYN-01804,2025-12-07,Orthopedics,Medicare,Central Campus,75+,0.447,Moderate,5,0
+SYN-01805,2025-05-21,General Medicine,Medicaid,Central Campus,75+,0.57,Moderate,4,0
+SYN-01806,2025-01-09,Cardiology,Medicare,North Campus,75+,0.563,Moderate,4,0
+SYN-01807,2025-10-30,Cardiology,Medicare,North Campus,75+,0.287,Low,3,0
+SYN-01808,2025-01-14,Cardiology,Medicare,West Campus,60–74,0.661,High,6,0
+SYN-01809,2025-07-30,Cardiology,Medicare,Central Campus,75+,0.899,High,7,0
+SYN-01810,2025-02-01,Orthopedics,Private,North Campus,75+,0.421,Moderate,8,0
+SYN-01811,2025-07-14,Orthopedics,Private,Central Campus,40–59,0.399,Moderate,5,0
+SYN-01812,2025-05-20,Respiratory,Medicare,West Campus,60–74,0.378,Moderate,8,0
+SYN-01813,2025-08-14,General Medicine,Private,West Campus,60–74,0.672,High,7,0
+SYN-01814,2025-07-02,Respiratory,Medicare,West Campus,60–74,0.352,Moderate,7,0
+SYN-01815,2025-03-12,Neurology,Private,North Campus,40–59,0.596,Moderate,6,0
+SYN-01816,2025-03-12,Neurology,Medicare,Central Campus,18–39,0.257,Low,5,0
+SYN-01817,2025-12-27,Diabetes,Medicare,North Campus,18–39,0.362,Moderate,1,0
+SYN-01818,2025-11-06,Neurology,Private,North Campus,18–39,0.489,Moderate,4,0
+SYN-01819,2025-07-29,General Medicine,Private,Central Campus,60–74,0.495,Moderate,4,1
+SYN-01820,2025-03-11,Neurology,Medicare,Central Campus,40–59,0.313,Low,2,1
+SYN-01821,2025-10-19,Respiratory,Medicare,Central Campus,40–59,0.287,Low,8,0
+SYN-01822,2025-05-14,Cardiology,Self-pay,North Campus,40–59,0.502,Moderate,3,1
+SYN-01823,2025-09-23,General Medicine,Medicare,Central Campus,18–39,0.451,Moderate,8,0
+SYN-01824,2025-03-14,General Medicine,Private,Central Campus,60–74,0.265,Low,4,0
+SYN-01825,2025-01-08,General Medicine,Medicare,North Campus,60–74,0.489,Moderate,4,0
+SYN-01826,2025-02-09,Neurology,Medicare,Central Campus,60–74,0.762,High,8,0
+SYN-01827,2025-10-07,Diabetes,Private,Central Campus,18–39,0.285,Low,6,0
+SYN-01828,2025-12-02,Cardiology,Medicare,North Campus,75+,0.465,Moderate,5,0
+SYN-01829,2025-08-13,Orthopedics,Medicare,Central Campus,40–59,0.201,Low,4,0
+SYN-01830,2025-08-04,Diabetes,Medicare,North Campus,18–39,0.779,High,7,1
+SYN-01831,2025-08-10,General Medicine,Private,West Campus,40–59,0.249,Low,4,0
+SYN-01832,2025-02-04,General Medicine,Private,Central Campus,75+,0.316,Low,6,0
+SYN-01833,2025-11-06,Orthopedics,Medicare,North Campus,40–59,0.695,High,5,1
+SYN-01834,2025-02-12,Diabetes,Medicare,West Campus,75+,0.127,Low,4,0
+SYN-01835,2025-11-26,Diabetes,Medicare,North Campus,60–74,0.495,Moderate,5,0
+SYN-01836,2025-10-24,Diabetes,Medicaid,Central Campus,75+,0.711,High,10,0
+SYN-01837,2025-02-10,Respiratory,Private,North Campus,18–39,0.548,Moderate,6,0
+SYN-01838,2025-07-30,Diabetes,Medicare,Central Campus,60–74,0.265,Low,2,0
+SYN-01839,2025-08-26,Respiratory,Private,North Campus,60–74,0.407,Moderate,3,0
+SYN-01840,2025-04-19,Neurology,Medicare,North Campus,60–74,0.371,Moderate,6,0
+SYN-01841,2025-04-29,Diabetes,Private,North Campus,18–39,0.116,Low,4,0
+SYN-01842,2025-01-11,General Medicine,Private,Central Campus,60–74,0.13,Low,1,0
+SYN-01843,2025-12-10,Cardiology,Self-pay,West Campus,60–74,0.515,Moderate,7,0
+SYN-01844,2025-08-04,Cardiology,Self-pay,Central Campus,18–39,0.289,Low,3,0
+SYN-01845,2025-05-15,Respiratory,Medicare,North Campus,60–74,0.642,Moderate,2,0
+SYN-01846,2025-11-27,Orthopedics,Self-pay,Central Campus,18–39,0.497,Moderate,4,1
+SYN-01847,2025-05-15,Orthopedics,Private,North Campus,40–59,0.071,Low,1,0
+SYN-01848,2025-11-19,Orthopedics,Medicare,West Campus,40–59,0.642,Moderate,4,0
+SYN-01849,2025-04-05,Neurology,Medicare,Central Campus,60–74,0.571,Moderate,2,0
+SYN-01850,2025-11-17,Neurology,Medicare,North Campus,60–74,0.228,Low,5,0
+SYN-01851,2025-12-05,General Medicine,Self-pay,Central Campus,60–74,0.361,Moderate,6,1
+SYN-01852,2025-08-07,Cardiology,Medicare,West Campus,60–74,0.403,Moderate,3,0
+SYN-01853,2025-11-30,Respiratory,Private,West Campus,75+,0.279,Low,3,1
+SYN-01854,2025-05-31,Cardiology,Private,West Campus,40–59,0.793,High,5,1
+SYN-01855,2025-08-08,Cardiology,Medicare,Central Campus,60–74,0.488,Moderate,7,0
+SYN-01856,2025-07-05,Neurology,Medicaid,Central Campus,18–39,0.668,High,7,1
+SYN-01857,2025-12-02,Respiratory,Private,Central Campus,18–39,0.804,High,4,1
+SYN-01858,2025-11-05,Neurology,Private,North Campus,40–59,0.672,High,6,0
+SYN-01859,2025-05-24,Respiratory,Medicare,North Campus,60–74,0.655,High,6,0
+SYN-01860,2025-03-08,Respiratory,Private,Central Campus,60–74,0.868,High,7,1
+SYN-01861,2025-06-19,Diabetes,Medicare,North Campus,18–39,0.669,High,7,0
+SYN-01862,2025-08-18,General Medicine,Medicaid,Central Campus,40–59,0.237,Low,6,0
+SYN-01863,2025-03-14,Diabetes,Private,West Campus,40–59,0.303,Low,5,0
+SYN-01864,2025-04-18,Orthopedics,Self-pay,Central Campus,40–59,0.544,Moderate,7,0
+SYN-01865,2025-01-25,Respiratory,Private,Central Campus,60–74,0.158,Low,1,1
+SYN-01866,2025-05-02,General Medicine,Private,West Campus,75+,0.513,Moderate,6,0
+SYN-01867,2025-11-01,General Medicine,Medicare,Central Campus,40–59,0.473,Moderate,4,0
+SYN-01868,2025-03-04,Cardiology,Medicaid,West Campus,18–39,0.268,Low,3,0
+SYN-01869,2025-08-01,Cardiology,Private,North Campus,60–74,0.621,Moderate,4,0
+SYN-01870,2025-06-17,Cardiology,Private,Central Campus,60–74,0.677,High,6,1
+SYN-01871,2025-09-29,Orthopedics,Medicare,West Campus,40–59,0.134,Low,4,0
+SYN-01872,2025-06-03,General Medicine,Private,North Campus,60–74,0.224,Low,1,0
+SYN-01873,2025-07-27,Diabetes,Private,Central Campus,18–39,0.088,Low,5,0
+SYN-01874,2025-12-28,Respiratory,Medicaid,North Campus,18–39,0.173,Low,3,0
+SYN-01875,2025-02-16,Cardiology,Self-pay,Central Campus,60–74,0.292,Low,2,0
+SYN-01876,2025-08-20,Neurology,Medicaid,West Campus,40–59,0.432,Moderate,4,0
+SYN-01877,2025-06-28,General Medicine,Medicare,North Campus,18–39,0.324,Low,7,0
+SYN-01878,2025-09-23,Cardiology,Medicaid,West Campus,60–74,0.73,High,8,0
+SYN-01879,2025-08-05,Orthopedics,Medicare,Central Campus,40–59,0.812,High,8,1
+SYN-01880,2025-02-02,Respiratory,Medicare,North Campus,75+,0.478,Moderate,5,0
+SYN-01881,2025-08-05,Cardiology,Medicaid,Central Campus,60–74,0.877,High,5,1
+SYN-01882,2025-11-21,Respiratory,Private,West Campus,75+,0.474,Moderate,5,0
+SYN-01883,2025-10-24,Neurology,Private,Central Campus,75+,0.608,Moderate,6,0
+SYN-01884,2025-07-21,General Medicine,Medicaid,Central Campus,18–39,0.503,Moderate,9,0
+SYN-01885,2025-11-24,General Medicine,Medicare,Central Campus,40–59,0.41,Moderate,3,0
+SYN-01886,2025-09-13,Cardiology,Self-pay,Central Campus,18–39,0.249,Low,7,0
+SYN-01887,2025-07-26,Orthopedics,Medicaid,Central Campus,40–59,0.659,High,6,0
+SYN-01888,2025-04-03,Cardiology,Medicare,North Campus,60–74,0.628,Moderate,8,0
+SYN-01889,2025-01-26,General Medicine,Medicare,Central Campus,18–39,0.185,Low,5,0
+SYN-01890,2025-02-13,Respiratory,Private,West Campus,75+,0.55,Moderate,10,0
+SYN-01891,2025-11-04,Orthopedics,Medicare,North Campus,40–59,0.134,Low,1,0
+SYN-01892,2025-07-09,General Medicine,Medicaid,North Campus,75+,0.509,Moderate,3,0
+SYN-01893,2025-01-07,Cardiology,Private,Central Campus,75+,0.492,Moderate,3,0
+SYN-01894,2025-02-07,Orthopedics,Private,Central Campus,60–74,0.661,High,4,0
+SYN-01895,2025-05-25,Cardiology,Private,Central Campus,60–74,0.841,High,7,0
+SYN-01896,2025-08-16,Cardiology,Private,West Campus,18–39,0.331,Low,4,0
+SYN-01897,2025-10-08,Cardiology,Medicaid,Central Campus,75+,0.756,High,6,0
+SYN-01898,2025-03-06,Diabetes,Self-pay,Central Campus,18–39,0.378,Moderate,8,0
+SYN-01899,2025-05-04,Cardiology,Medicare,West Campus,60–74,0.94,High,9,0
+SYN-01900,2025-01-19,Cardiology,Medicaid,North Campus,18–39,0.38,Moderate,1,0
+SYN-01901,2025-07-05,Neurology,Medicare,Central Campus,60–74,0.882,High,10,0
+SYN-01902,2025-06-17,Cardiology,Medicare,Central Campus,60–74,0.334,Low,3,0
+SYN-01903,2025-06-30,Neurology,Private,North Campus,18–39,0.261,Low,6,0
+SYN-01904,2025-09-19,Neurology,Medicaid,West Campus,40–59,0.377,Moderate,6,0
+SYN-01905,2025-04-09,Respiratory,Private,Central Campus,40–59,0.509,Moderate,9,0
+SYN-01906,2025-05-22,Respiratory,Self-pay,Central Campus,60–74,0.664,High,7,1
+SYN-01907,2025-02-01,Diabetes,Medicare,Central Campus,18–39,0.762,High,9,0
+SYN-01908,2025-05-21,Neurology,Private,Central Campus,40–59,0.692,High,8,1
+SYN-01909,2025-10-13,Cardiology,Medicare,Central Campus,40–59,0.644,Moderate,7,0
+SYN-01910,2025-09-13,Neurology,Medicaid,North Campus,60–74,0.386,Moderate,1,1
+SYN-01911,2025-02-05,General Medicine,Medicare,North Campus,75+,0.76,High,9,1
+SYN-01912,2025-02-05,Orthopedics,Medicare,Central Campus,75+,0.664,High,6,0
+SYN-01913,2025-08-05,Neurology,Medicaid,Central Campus,40–59,0.489,Moderate,3,1
+SYN-01914,2025-01-19,Neurology,Private,Central Campus,18–39,0.441,Moderate,8,0
+SYN-01915,2025-07-12,Diabetes,Medicare,Central Campus,75+,0.484,Moderate,4,0
+SYN-01916,2025-05-04,Respiratory,Medicare,Central Campus,75+,0.449,Moderate,8,1
+SYN-01917,2025-05-31,Orthopedics,Medicare,West Campus,18–39,0.452,Moderate,6,0
+SYN-01918,2025-08-23,General Medicine,Medicare,West Campus,18–39,0.471,Moderate,8,0
+SYN-01919,2025-06-30,Respiratory,Private,West Campus,40–59,0.229,Low,5,0
+SYN-01920,2025-04-27,Cardiology,Medicare,Central Campus,60–74,0.349,Low,3,0
+SYN-01921,2025-07-11,Cardiology,Medicare,Central Campus,75+,0.572,Moderate,4,0
+SYN-01922,2025-03-27,Respiratory,Medicare,North Campus,60–74,0.563,Moderate,2,0
+SYN-01923,2025-03-22,Neurology,Medicaid,Central Campus,40–59,0.369,Moderate,5,0
+SYN-01924,2025-03-26,Respiratory,Medicare,North Campus,18–39,0.393,Moderate,6,0
+SYN-01925,2025-12-01,Respiratory,Private,North Campus,18–39,0.212,Low,5,0
+SYN-01926,2025-01-15,Orthopedics,Private,North Campus,40–59,0.171,Low,3,0
+SYN-01927,2025-10-31,Neurology,Medicaid,West Campus,60–74,0.273,Low,4,0
+SYN-01928,2025-12-24,General Medicine,Private,North Campus,40–59,0.483,Moderate,3,0
+SYN-01929,2025-02-23,Cardiology,Medicare,Central Campus,60–74,0.374,Moderate,5,0
+SYN-01930,2025-09-02,Respiratory,Private,Central Campus,40–59,0.339,Low,8,1
+SYN-01931,2025-03-20,Orthopedics,Private,North Campus,40–59,0.383,Moderate,4,0
+SYN-01932,2025-09-25,Cardiology,Medicaid,West Campus,75+,0.617,Moderate,5,0
+SYN-01933,2025-02-15,Cardiology,Private,North Campus,18–39,0.414,Moderate,7,0
+SYN-01934,2025-06-27,Diabetes,Private,Central Campus,60–74,0.606,Moderate,7,1
+SYN-01935,2025-04-17,General Medicine,Private,North Campus,40–59,0.414,Moderate,5,0
+SYN-01936,2025-01-22,Respiratory,Medicare,Central Campus,18–39,0.751,High,5,0
+SYN-01937,2025-03-12,General Medicine,Medicaid,North Campus,40–59,0.42,Moderate,3,1
+SYN-01938,2025-04-27,Neurology,Private,North Campus,40–59,0.282,Low,2,0
+SYN-01939,2025-02-17,Respiratory,Private,West Campus,40–59,0.369,Moderate,7,1
+SYN-01940,2025-04-08,Diabetes,Private,North Campus,18–39,0.377,Moderate,2,1
+SYN-01941,2025-06-19,Respiratory,Medicaid,Central Campus,60–74,0.388,Moderate,6,0
+SYN-01942,2025-06-12,General Medicine,Private,North Campus,40–59,0.477,Moderate,1,0
+SYN-01943,2025-07-31,General Medicine,Medicaid,North Campus,60–74,0.104,Low,5,0
+SYN-01944,2025-09-26,Respiratory,Medicare,West Campus,75+,0.75,High,8,1
+SYN-01945,2025-12-09,Cardiology,Medicare,West Campus,60–74,0.363,Moderate,7,0
+SYN-01946,2025-12-03,Neurology,Medicaid,Central Campus,75+,0.537,Moderate,7,0
+SYN-01947,2025-03-28,Respiratory,Medicaid,North Campus,60–74,0.38,Moderate,1,1
+SYN-01948,2025-03-11,General Medicine,Medicare,North Campus,60–74,0.443,Moderate,2,0
+SYN-01949,2025-11-11,General Medicine,Medicaid,North Campus,75+,0.701,High,10,0
+SYN-01950,2025-03-21,General Medicine,Self-pay,North Campus,18–39,0.522,Moderate,6,0
+SYN-01951,2025-05-15,General Medicine,Medicare,Central Campus,60–74,0.143,Low,3,0
+SYN-01952,2025-08-26,Cardiology,Self-pay,North Campus,60–74,0.167,Low,2,0
+SYN-01953,2025-03-07,Respiratory,Private,North Campus,60–74,0.402,Moderate,4,1
+SYN-01954,2025-12-02,Cardiology,Private,North Campus,40–59,0.439,Moderate,4,0
+SYN-01955,2025-02-21,Orthopedics,Medicaid,West Campus,18–39,0.386,Moderate,4,0
+SYN-01956,2025-03-02,Neurology,Medicaid,North Campus,40–59,0.044,Low,2,0
+SYN-01957,2025-11-26,Respiratory,Private,North Campus,60–74,0.221,Low,5,0
+SYN-01958,2025-09-02,Respiratory,Medicare,Central Campus,60–74,0.361,Moderate,6,1
+SYN-01959,2025-03-05,Orthopedics,Private,North Campus,40–59,0.138,Low,1,0
+SYN-01960,2025-06-10,Neurology,Medicaid,Central Campus,60–74,0.243,Low,3,0
+SYN-01961,2025-06-24,Respiratory,Private,Central Campus,40–59,0.554,Moderate,10,0
+SYN-01962,2025-10-25,General Medicine,Medicare,Central Campus,40–59,0.27,Low,6,0
+SYN-01963,2025-05-27,Respiratory,Self-pay,North Campus,75+,0.341,Low,2,0
+SYN-01964,2025-11-28,Respiratory,Private,West Campus,40–59,0.688,High,9,1
+SYN-01965,2025-02-23,Orthopedics,Private,North Campus,60–74,0.475,Moderate,5,0
+SYN-01966,2025-11-26,General Medicine,Medicaid,Central Campus,40–59,0.224,Low,8,0
+SYN-01967,2025-08-03,Respiratory,Medicaid,North Campus,40–59,0.687,High,6,0
+SYN-01968,2025-11-14,Orthopedics,Medicaid,Central Campus,60–74,0.131,Low,2,0
+SYN-01969,2025-09-06,General Medicine,Medicare,West Campus,40–59,0.576,Moderate,6,0
+SYN-01970,2025-09-23,Respiratory,Medicare,Central Campus,40–59,0.874,High,9,0
+SYN-01971,2025-01-09,Cardiology,Medicaid,North Campus,75+,0.96,High,11,1
+SYN-01972,2025-03-15,Neurology,Private,North Campus,60–74,0.323,Low,6,0
+SYN-01973,2025-01-23,General Medicine,Private,North Campus,60–74,0.443,Moderate,5,0
+SYN-01974,2025-09-01,Respiratory,Medicare,North Campus,40–59,0.523,Moderate,6,0
+SYN-01975,2025-09-23,General Medicine,Self-pay,Central Campus,60–74,0.42,Moderate,4,0
+SYN-01976,2025-01-09,Respiratory,Private,Central Campus,75+,0.306,Low,4,1
+SYN-01977,2025-03-18,Diabetes,Private,North Campus,40–59,0.221,Low,5,0
+SYN-01978,2025-08-07,Diabetes,Medicare,North Campus,75+,0.76,High,8,1
+SYN-01979,2025-10-25,Diabetes,Self-pay,West Campus,60–74,0.527,Moderate,4,0
+SYN-01980,2025-08-28,Orthopedics,Medicare,West Campus,18–39,0.249,Low,3,0
+SYN-01981,2025-08-12,Orthopedics,Private,North Campus,40–59,0.676,High,6,0
+SYN-01982,2025-06-28,Cardiology,Medicaid,Central Campus,40–59,0.796,High,10,0
+SYN-01983,2025-07-10,Cardiology,Medicare,Central Campus,60–74,0.838,High,7,1
+SYN-01984,2025-03-10,Cardiology,Medicare,Central Campus,40–59,0.41,Moderate,7,0
+SYN-01985,2025-06-14,Neurology,Medicare,Central Campus,60–74,0.132,Low,5,0
+SYN-01986,2025-08-15,Neurology,Medicaid,West Campus,40–59,0.483,Moderate,3,1
+SYN-01987,2025-08-10,Orthopedics,Private,Central Campus,18–39,0.133,Low,3,0
+SYN-01988,2025-07-14,Orthopedics,Medicare,Central Campus,75+,0.637,Moderate,7,0
+SYN-01989,2025-08-21,Diabetes,Medicaid,West Campus,18–39,0.403,Moderate,7,0
+SYN-01990,2025-02-15,General Medicine,Private,North Campus,60–74,0.346,Low,2,0
+SYN-01991,2025-10-01,General Medicine,Self-pay,Central Campus,18–39,0.541,Moderate,10,1
+SYN-01992,2025-09-04,Respiratory,Private,Central Campus,40–59,0.693,High,5,0
+SYN-01993,2025-10-11,General Medicine,Medicare,Central Campus,75+,0.245,Low,1,0
+SYN-01994,2025-06-01,Cardiology,Medicare,Central Campus,75+,0.704,High,7,0
+SYN-01995,2025-06-03,General Medicine,Self-pay,Central Campus,18–39,0.387,Moderate,5,1
+SYN-01996,2025-05-31,General Medicine,Private,North Campus,75+,0.156,Low,7,0
+SYN-01997,2025-12-13,Cardiology,Private,West Campus,60–74,0.933,High,8,0
+SYN-01998,2025-11-11,General Medicine,Private,Central Campus,40–59,0.15,Low,4,0
+SYN-01999,2025-04-26,Neurology,Private,North Campus,60–74,0.446,Moderate,5,0
+SYN-02000,2025-05-26,Cardiology,Private,Central Campus,60–74,0.46,Moderate,3,0
+SYN-02001,2025-09-22,Diabetes,Private,Central Campus,60–74,0.489,Moderate,6,0
+SYN-02002,2025-11-10,General Medicine,Medicare,Central Campus,40–59,0.231,Low,6,0
+SYN-02003,2025-02-17,General Medicine,Medicare,North Campus,40–59,0.482,Moderate,5,0
+SYN-02004,2025-10-14,General Medicine,Medicare,North Campus,40–59,0.096,Low,3,0
+SYN-02005,2025-07-31,Diabetes,Private,Central Campus,75+,0.323,Low,5,0
+SYN-02006,2025-05-27,Respiratory,Self-pay,North Campus,40–59,0.411,Moderate,4,0
+SYN-02007,2025-11-13,Cardiology,Medicare,West Campus,75+,0.559,Moderate,6,0
+SYN-02008,2025-01-04,General Medicine,Medicare,Central Campus,40–59,0.332,Low,6,1
+SYN-02009,2025-05-24,Cardiology,Private,West Campus,75+,0.536,Moderate,2,1
+SYN-02010,2025-02-09,General Medicine,Medicaid,West Campus,40–59,0.143,Low,7,0
+SYN-02011,2025-05-02,General Medicine,Medicare,North Campus,40–59,0.135,Low,2,0
+SYN-02012,2025-12-15,General Medicine,Medicaid,North Campus,40–59,0.308,Low,2,0
+SYN-02013,2025-07-23,Cardiology,Private,North Campus,18–39,0.604,Moderate,7,0
+SYN-02014,2025-04-15,General Medicine,Private,North Campus,60–74,0.101,Low,5,0
+SYN-02015,2025-07-29,Respiratory,Self-pay,North Campus,18–39,0.335,Low,4,1
+SYN-02016,2025-02-09,Diabetes,Private,Central Campus,75+,0.467,Moderate,4,0
+SYN-02017,2025-02-26,Orthopedics,Medicaid,West Campus,40–59,0.708,High,4,0
+SYN-02018,2025-11-30,Neurology,Private,North Campus,40–59,0.619,Moderate,8,0
+SYN-02019,2025-07-25,Diabetes,Private,Central Campus,40–59,0.294,Low,6,1
+SYN-02020,2025-04-24,Orthopedics,Medicaid,North Campus,75+,0.643,Moderate,5,0
+SYN-02021,2025-02-17,Neurology,Private,North Campus,40–59,0.169,Low,4,0
+SYN-02022,2025-10-17,Orthopedics,Private,North Campus,40–59,0.508,Moderate,7,0
+SYN-02023,2025-11-06,General Medicine,Medicaid,North Campus,40–59,0.26,Low,9,0
+SYN-02024,2025-12-30,Cardiology,Medicaid,Central Campus,60–74,0.368,Moderate,4,0
+SYN-02025,2025-05-28,Diabetes,Private,Central Campus,18–39,0.358,Moderate,6,0
+SYN-02026,2025-02-20,Diabetes,Private,West Campus,40–59,0.146,Low,8,0
+SYN-02027,2025-07-17,Cardiology,Private,North Campus,75+,0.542,Moderate,4,0
+SYN-02028,2025-04-12,Respiratory,Self-pay,West Campus,60–74,0.121,Low,5,0
+SYN-02029,2025-01-26,Cardiology,Medicaid,Central Campus,60–74,0.703,High,5,0
+SYN-02030,2025-04-14,Cardiology,Medicare,Central Campus,75+,0.583,Moderate,2,0
+SYN-02031,2025-05-19,Respiratory,Medicaid,North Campus,60–74,0.193,Low,4,1
+SYN-02032,2025-01-17,Orthopedics,Medicare,Central Campus,40–59,0.198,Low,3,0
+SYN-02033,2025-08-25,Diabetes,Private,West Campus,40–59,0.486,Moderate,5,0
+SYN-02034,2025-05-14,Orthopedics,Medicaid,North Campus,18–39,0.121,Low,4,0
+SYN-02035,2025-12-09,Neurology,Medicare,Central Campus,75+,0.98,High,5,0
+SYN-02036,2025-05-28,Respiratory,Medicare,North Campus,60–74,0.127,Low,4,0
+SYN-02037,2025-12-08,Cardiology,Medicaid,West Campus,18–39,0.481,Moderate,11,0
+SYN-02038,2025-06-17,General Medicine,Private,Central Campus,40–59,0.214,Low,4,1
+SYN-02039,2025-05-19,Cardiology,Medicare,North Campus,75+,0.98,High,12,0
+SYN-02040,2025-08-04,Respiratory,Private,North Campus,18–39,0.332,Low,6,0
+SYN-02041,2025-07-12,Respiratory,Medicare,Central Campus,40–59,0.374,Moderate,8,0
+SYN-02042,2025-07-18,Cardiology,Medicaid,North Campus,40–59,0.239,Low,3,0
+SYN-02043,2025-12-25,Neurology,Medicaid,North Campus,60–74,0.274,Low,4,1
+SYN-02044,2025-05-09,Respiratory,Self-pay,West Campus,18–39,0.384,Moderate,3,0
+SYN-02045,2025-08-02,Respiratory,Private,Central Campus,75+,0.59,Moderate,7,0
+SYN-02046,2025-01-12,Orthopedics,Private,North Campus,40–59,0.068,Low,6,0
+SYN-02047,2025-10-10,General Medicine,Medicare,Central Campus,75+,0.683,High,7,0
+SYN-02048,2025-12-01,Diabetes,Private,West Campus,75+,0.676,High,6,0
+SYN-02049,2025-08-26,Diabetes,Medicare,Central Campus,18–39,0.457,Moderate,2,0
+SYN-02050,2025-04-17,Neurology,Private,West Campus,18–39,0.349,Low,6,1
+SYN-02051,2025-03-09,Orthopedics,Medicaid,West Campus,60–74,0.602,Moderate,4,0
+SYN-02052,2025-04-23,Respiratory,Private,Central Campus,75+,0.904,High,6,0
+SYN-02053,2025-08-25,Respiratory,Private,Central Campus,75+,0.335,Low,5,0
+SYN-02054,2025-04-23,Diabetes,Private,North Campus,60–74,0.2,Low,4,0
+SYN-02055,2025-09-07,Orthopedics,Medicare,West Campus,60–74,0.248,Low,4,1
+SYN-02056,2025-12-08,General Medicine,Medicaid,North Campus,60–74,0.632,Moderate,8,0
+SYN-02057,2025-10-24,Cardiology,Private,North Campus,18–39,0.465,Moderate,7,0
+SYN-02058,2025-07-06,Cardiology,Private,North Campus,40–59,0.589,Moderate,4,0
+SYN-02059,2025-04-01,General Medicine,Private,Central Campus,75+,0.766,High,6,0
+SYN-02060,2025-03-07,Respiratory,Medicaid,North Campus,60–74,0.309,Low,5,0
+SYN-02061,2025-04-20,Diabetes,Medicare,North Campus,60–74,0.385,Moderate,1,0
+SYN-02062,2025-08-21,Diabetes,Medicaid,North Campus,40–59,0.37,Moderate,2,1
+SYN-02063,2025-12-31,Diabetes,Medicare,Central Campus,40–59,0.146,Low,3,0
+SYN-02064,2025-05-13,Orthopedics,Medicare,Central Campus,60–74,0.025,Low,1,0
+SYN-02065,2025-01-21,Respiratory,Medicare,Central Campus,18–39,0.832,High,4,1
+SYN-02066,2025-06-09,Orthopedics,Private,North Campus,40–59,0.655,High,9,0
+SYN-02067,2025-01-31,Cardiology,Private,Central Campus,60–74,0.457,Moderate,4,0
+SYN-02068,2025-01-13,Cardiology,Medicaid,Central Campus,60–74,0.453,Moderate,8,0
+SYN-02069,2025-10-11,General Medicine,Private,North Campus,40–59,0.353,Moderate,6,1
+SYN-02070,2025-12-13,Cardiology,Medicare,Central Campus,40–59,0.692,High,5,0
+SYN-02071,2025-08-10,Respiratory,Medicare,West Campus,60–74,0.297,Low,3,0
+SYN-02072,2025-08-01,Cardiology,Medicare,North Campus,18–39,0.366,Moderate,4,1
+SYN-02073,2025-12-02,Diabetes,Private,North Campus,60–74,0.583,Moderate,5,1
+SYN-02074,2025-12-31,Orthopedics,Medicare,North Campus,60–74,0.154,Low,4,0
+SYN-02075,2025-06-03,Diabetes,Self-pay,West Campus,60–74,0.26,Low,6,0
+SYN-02076,2025-10-14,Cardiology,Medicare,North Campus,18–39,0.806,High,5,0
+SYN-02077,2025-10-19,Diabetes,Private,North Campus,18–39,0.447,Moderate,2,0
+SYN-02078,2025-05-01,Cardiology,Medicaid,Central Campus,40–59,0.452,Moderate,6,0
+SYN-02079,2025-09-27,Neurology,Medicaid,North Campus,18–39,0.56,Moderate,6,0
+SYN-02080,2025-03-10,General Medicine,Medicare,North Campus,60–74,0.247,Low,6,0
+SYN-02081,2025-08-05,Cardiology,Medicare,West Campus,18–39,0.311,Low,4,0
+SYN-02082,2025-12-04,Cardiology,Medicare,West Campus,75+,0.756,High,5,0
+SYN-02083,2025-11-26,Respiratory,Private,North Campus,60–74,0.26,Low,1,0
+SYN-02084,2025-04-23,Orthopedics,Private,North Campus,60–74,0.185,Low,4,0
+SYN-02085,2025-10-24,Cardiology,Private,Central Campus,18–39,0.428,Moderate,3,0
+SYN-02086,2025-12-28,General Medicine,Private,Central Campus,40–59,0.428,Moderate,6,0
+SYN-02087,2025-03-01,Cardiology,Medicare,West Campus,40–59,0.688,High,5,0
+SYN-02088,2025-02-16,Diabetes,Private,North Campus,40–59,0.11,Low,2,0
+SYN-02089,2025-12-04,Respiratory,Medicaid,North Campus,60–74,0.754,High,5,0
+SYN-02090,2025-11-13,Cardiology,Private,Central Campus,40–59,0.506,Moderate,10,0
+SYN-02091,2025-03-29,Diabetes,Medicare,North Campus,60–74,0.551,Moderate,5,0
+SYN-02092,2025-04-18,Orthopedics,Medicare,Central Campus,60–74,0.303,Low,4,0
+SYN-02093,2025-03-07,Respiratory,Private,North Campus,60–74,0.456,Moderate,7,0
+SYN-02094,2025-06-20,Diabetes,Private,North Campus,60–74,0.512,Moderate,11,0
+SYN-02095,2025-05-22,Neurology,Private,Central Campus,18–39,0.289,Low,1,0
+SYN-02096,2025-03-10,Cardiology,Medicare,Central Campus,18–39,0.514,Moderate,3,0
+SYN-02097,2025-10-03,Cardiology,Private,North Campus,40–59,0.434,Moderate,5,0
+SYN-02098,2025-06-15,Diabetes,Private,Central Campus,18–39,0.773,High,7,0
+SYN-02099,2025-03-12,Neurology,Medicaid,Central Campus,75+,0.529,Moderate,8,0
+SYN-02100,2025-07-15,Respiratory,Medicare,West Campus,60–74,0.271,Low,7,0
+SYN-02101,2025-07-31,Respiratory,Private,West Campus,18–39,0.685,High,5,0
+SYN-02102,2025-10-10,Diabetes,Medicare,North Campus,60–74,0.707,High,8,1
+SYN-02103,2025-06-07,Diabetes,Medicare,North Campus,40–59,0.135,Low,4,0
+SYN-02104,2025-05-07,Respiratory,Medicare,North Campus,60–74,0.461,Moderate,8,0
+SYN-02105,2025-12-01,Diabetes,Private,West Campus,18–39,0.164,Low,3,1
+SYN-02106,2025-07-14,Neurology,Medicare,Central Campus,40–59,0.277,Low,1,0
+SYN-02107,2025-09-16,General Medicine,Medicare,Central Campus,60–74,0.353,Moderate,5,0
+SYN-02108,2025-06-12,Cardiology,Medicare,North Campus,75+,0.824,High,8,0
+SYN-02109,2025-06-13,General Medicine,Medicare,Central Campus,18–39,0.294,Low,6,0
+SYN-02110,2025-08-20,Respiratory,Medicare,Central Campus,75+,0.621,Moderate,4,0
+SYN-02111,2025-03-13,Respiratory,Private,North Campus,40–59,0.323,Low,6,0
+SYN-02112,2025-08-01,General Medicine,Medicare,North Campus,60–74,0.333,Low,4,0
+SYN-02113,2025-10-30,Respiratory,Medicare,Central Campus,60–74,0.516,Moderate,5,0
+SYN-02114,2025-08-11,Orthopedics,Private,Central Campus,75+,0.606,Moderate,3,0
+SYN-02115,2025-04-25,Cardiology,Medicaid,North Campus,60–74,0.163,Low,8,1
+SYN-02116,2025-09-15,Cardiology,Private,North Campus,40–59,0.868,High,6,1
+SYN-02117,2025-01-30,Cardiology,Medicare,North Campus,60–74,0.371,Moderate,4,1
+SYN-02118,2025-01-29,Orthopedics,Medicare,Central Campus,40–59,0.151,Low,8,1
+SYN-02119,2025-08-24,Diabetes,Private,North Campus,75+,0.282,Low,7,0
+SYN-02120,2025-11-29,Orthopedics,Private,West Campus,18–39,0.32,Low,5,0
+SYN-02121,2025-02-09,Cardiology,Private,Central Campus,60–74,0.23,Low,2,0
+SYN-02122,2025-12-17,Cardiology,Self-pay,Central Campus,60–74,0.752,High,6,0
+SYN-02123,2025-06-08,General Medicine,Medicare,West Campus,40–59,0.587,Moderate,8,1
+SYN-02124,2025-07-09,General Medicine,Self-pay,North Campus,40–59,0.239,Low,1,0
+SYN-02125,2025-07-28,Respiratory,Medicare,Central Campus,60–74,0.23,Low,4,0
+SYN-02126,2025-03-24,Cardiology,Private,West Campus,75+,0.921,High,12,1
+SYN-02127,2025-02-21,Orthopedics,Medicaid,North Campus,60–74,0.733,High,7,1
+SYN-02128,2025-04-29,Cardiology,Medicare,North Campus,60–74,0.756,High,12,0
+SYN-02129,2025-11-04,Cardiology,Medicare,Central Campus,75+,0.731,High,7,0
+SYN-02130,2025-01-05,Cardiology,Medicaid,Central Campus,60–74,0.54,Moderate,4,0
+SYN-02131,2025-06-04,Diabetes,Self-pay,Central Campus,18–39,0.506,Moderate,5,0
+SYN-02132,2025-09-10,Orthopedics,Medicare,West Campus,40–59,0.17,Low,6,0
+SYN-02133,2025-03-11,Orthopedics,Medicare,Central Campus,75+,0.25,Low,3,0
+SYN-02134,2025-01-16,Respiratory,Private,North Campus,40–59,0.432,Moderate,6,1
+SYN-02135,2025-01-30,Orthopedics,Self-pay,North Campus,18–39,0.422,Moderate,6,0
+SYN-02136,2025-03-11,Neurology,Medicaid,Central Campus,18–39,0.465,Moderate,4,0
+SYN-02137,2025-05-23,Diabetes,Medicare,North Campus,75+,0.759,High,3,1
+SYN-02138,2025-05-23,Orthopedics,Private,West Campus,60–74,0.534,Moderate,7,0
+SYN-02139,2025-11-07,Diabetes,Private,North Campus,40–59,0.812,High,11,0
+SYN-02140,2025-07-06,Diabetes,Medicare,Central Campus,40–59,0.645,Moderate,5,1
+SYN-02141,2025-01-12,General Medicine,Medicaid,North Campus,75+,0.345,Low,6,0
+SYN-02142,2025-07-25,General Medicine,Private,North Campus,18–39,0.679,High,6,1
+SYN-02143,2025-12-13,Diabetes,Private,North Campus,18–39,0.23,Low,5,0
+SYN-02144,2025-07-14,Respiratory,Medicaid,Central Campus,75+,0.721,High,10,1
+SYN-02145,2025-08-03,Orthopedics,Medicare,West Campus,40–59,0.402,Moderate,3,0
+SYN-02146,2025-01-29,Diabetes,Medicare,Central Campus,40–59,0.406,Moderate,4,0
+SYN-02147,2025-04-27,Orthopedics,Medicare,Central Campus,60–74,0.901,High,8,0
+SYN-02148,2025-06-29,Neurology,Private,West Campus,18–39,0.471,Moderate,5,0
+SYN-02149,2025-09-19,Neurology,Private,Central Campus,60–74,0.51,Moderate,6,1
+SYN-02150,2025-03-17,Orthopedics,Medicaid,Central Campus,75+,0.386,Moderate,6,0
+SYN-02151,2025-01-31,Respiratory,Medicare,North Campus,75+,0.677,High,7,0
+SYN-02152,2025-12-22,Neurology,Private,North Campus,60–74,0.461,Moderate,4,0
+SYN-02153,2025-01-24,Diabetes,Medicare,Central Campus,40–59,0.336,Low,9,0
+SYN-02154,2025-08-11,Cardiology,Private,North Campus,75+,0.252,Low,6,0
+SYN-02155,2025-10-10,Neurology,Private,North Campus,75+,0.588,Moderate,5,1
+SYN-02156,2025-04-16,Orthopedics,Private,Central Campus,75+,0.572,Moderate,4,0
+SYN-02157,2025-11-25,Diabetes,Medicare,Central Campus,18–39,0.388,Moderate,7,0
+SYN-02158,2025-12-08,Respiratory,Private,Central Campus,18–39,0.534,Moderate,4,0
+SYN-02159,2025-06-14,Cardiology,Private,North Campus,60–74,0.342,Low,4,0
+SYN-02160,2025-02-25,Neurology,Private,North Campus,75+,0.491,Moderate,8,0
+SYN-02161,2025-10-12,General Medicine,Private,North Campus,18–39,0.137,Low,4,0
+SYN-02162,2025-04-10,General Medicine,Private,Central Campus,60–74,0.208,Low,1,0
+SYN-02163,2025-04-28,Neurology,Medicare,North Campus,75+,0.954,High,8,1
+SYN-02164,2025-09-05,Diabetes,Medicaid,Central Campus,75+,0.512,Moderate,6,0
+SYN-02165,2025-10-17,Respiratory,Medicare,Central Campus,40–59,0.493,Moderate,4,0
+SYN-02166,2025-10-08,Cardiology,Private,West Campus,18–39,0.486,Moderate,8,0
+SYN-02167,2025-03-27,Neurology,Medicare,Central Campus,40–59,0.507,Moderate,5,0
+SYN-02168,2025-04-24,Neurology,Medicaid,Central Campus,40–59,0.547,Moderate,5,0
+SYN-02169,2025-01-29,General Medicine,Private,North Campus,60–74,0.738,High,2,0
+SYN-02170,2025-08-18,Cardiology,Self-pay,North Campus,75+,0.494,Moderate,5,0
+SYN-02171,2025-08-28,Respiratory,Private,North Campus,60–74,0.758,High,3,1
+SYN-02172,2025-10-26,General Medicine,Medicare,North Campus,18–39,0.43,Moderate,4,0
+SYN-02173,2025-07-26,Cardiology,Medicaid,Central Campus,40–59,0.293,Low,7,0
+SYN-02174,2025-10-17,General Medicine,Medicare,West Campus,60–74,0.504,Moderate,5,0
+SYN-02175,2025-03-05,Neurology,Medicare,West Campus,40–59,0.086,Low,5,1
+SYN-02176,2025-04-10,General Medicine,Private,North Campus,18–39,0.445,Moderate,3,1
+SYN-02177,2025-12-25,Diabetes,Self-pay,Central Campus,18–39,0.586,Moderate,8,0
+SYN-02178,2025-06-08,Neurology,Private,North Campus,40–59,0.104,Low,1,0
+SYN-02179,2025-09-25,General Medicine,Medicare,West Campus,40–59,0.566,Moderate,6,1
+SYN-02180,2025-08-04,Diabetes,Private,West Campus,75+,0.689,High,1,1
+SYN-02181,2025-07-09,Cardiology,Private,Central Campus,40–59,0.231,Low,4,0
+SYN-02182,2025-11-25,General Medicine,Medicare,North Campus,60–74,0.303,Low,5,0
+SYN-02183,2025-02-22,General Medicine,Medicare,Central Campus,60–74,0.373,Moderate,2,0
+SYN-02184,2025-11-27,Diabetes,Medicare,Central Campus,60–74,0.322,Low,11,0
+SYN-02185,2025-07-10,General Medicine,Self-pay,North Campus,75+,0.639,Moderate,7,1
+SYN-02186,2025-03-19,Neurology,Medicaid,West Campus,60–74,0.273,Low,7,0
+SYN-02187,2025-10-25,Cardiology,Medicare,Central Campus,18–39,0.767,High,6,0
+SYN-02188,2025-07-28,Cardiology,Medicare,Central Campus,60–74,0.573,Moderate,5,1
+SYN-02189,2025-06-17,Neurology,Private,North Campus,60–74,0.415,Moderate,4,1
+SYN-02190,2025-08-05,Respiratory,Medicaid,Central Campus,40–59,0.531,Moderate,6,0
+SYN-02191,2025-12-19,Respiratory,Medicare,Central Campus,60–74,0.553,Moderate,6,0
+SYN-02192,2025-09-23,Cardiology,Private,Central Campus,18–39,0.355,Moderate,2,0
+SYN-02193,2025-04-01,Neurology,Private,North Campus,60–74,0.349,Low,8,0
+SYN-02194,2025-04-21,Orthopedics,Medicare,Central Campus,75+,0.753,High,7,0
+SYN-02195,2025-06-13,Respiratory,Medicaid,Central Campus,60–74,0.558,Moderate,6,1
+SYN-02196,2025-03-29,Cardiology,Private,Central Campus,40–59,0.656,High,7,0
+SYN-02197,2025-12-10,Diabetes,Medicaid,West Campus,60–74,0.344,Low,4,0
+SYN-02198,2025-12-13,General Medicine,Medicare,Central Campus,40–59,0.17,Low,3,0
+SYN-02199,2025-08-19,Cardiology,Medicare,West Campus,60–74,0.455,Moderate,4,0
+SYN-02200,2025-05-24,Orthopedics,Medicaid,Central Campus,75+,0.32,Low,7,0
+SYN-02201,2025-08-31,Respiratory,Medicare,West Campus,60–74,0.5,Moderate,4,0
+SYN-02202,2025-11-29,General Medicine,Medicare,West Campus,75+,0.365,Moderate,3,1
+SYN-02203,2025-11-25,General Medicine,Private,West Campus,40–59,0.827,High,1,0
+SYN-02204,2025-12-28,Respiratory,Self-pay,West Campus,75+,0.658,High,5,0
+SYN-02205,2025-04-30,Cardiology,Self-pay,North Campus,40–59,0.152,Low,5,0
+SYN-02206,2025-01-20,Orthopedics,Medicaid,North Campus,75+,0.669,High,9,0
+SYN-02207,2025-09-28,Diabetes,Medicare,North Campus,18–39,0.222,Low,4,0
+SYN-02208,2025-08-05,General Medicine,Private,Central Campus,60–74,0.286,Low,2,0
+SYN-02209,2025-03-10,Neurology,Private,West Campus,18–39,0.246,Low,6,0
+SYN-02210,2025-06-21,Neurology,Medicaid,North Campus,60–74,0.553,Moderate,7,1
+SYN-02211,2025-02-28,Cardiology,Self-pay,Central Campus,40–59,0.517,Moderate,7,0
+SYN-02212,2025-02-04,Cardiology,Medicaid,North Campus,75+,0.98,High,5,1
+SYN-02213,2025-07-04,General Medicine,Self-pay,Central Campus,75+,0.462,Moderate,4,1
+SYN-02214,2025-02-07,Orthopedics,Medicaid,Central Campus,60–74,0.587,Moderate,7,0
+SYN-02215,2025-04-16,Cardiology,Self-pay,West Campus,75+,0.483,Moderate,8,1
+SYN-02216,2025-12-11,General Medicine,Medicare,North Campus,60–74,0.27,Low,4,1
+SYN-02217,2025-09-12,General Medicine,Medicaid,North Campus,75+,0.366,Moderate,6,0
+SYN-02218,2025-12-25,Orthopedics,Private,West Campus,40–59,0.271,Low,5,0
+SYN-02219,2025-02-03,Respiratory,Medicare,North Campus,60–74,0.508,Moderate,4,0
+SYN-02220,2025-12-29,Orthopedics,Medicaid,Central Campus,75+,0.407,Moderate,2,0
+SYN-02221,2025-09-06,Neurology,Private,Central Campus,60–74,0.278,Low,5,0
+SYN-02222,2025-04-18,Orthopedics,Medicaid,Central Campus,75+,0.663,High,5,1
+SYN-02223,2025-08-17,Neurology,Private,North Campus,60–74,0.495,Moderate,5,0
+SYN-02224,2025-02-24,Neurology,Medicare,Central Campus,75+,0.727,High,6,0
+SYN-02225,2025-04-24,General Medicine,Private,West Campus,75+,0.615,Moderate,6,0
+SYN-02226,2025-01-26,Cardiology,Private,North Campus,60–74,0.428,Moderate,4,1
+SYN-02227,2025-09-17,Cardiology,Medicaid,North Campus,60–74,0.323,Low,3,0
+SYN-02228,2025-10-17,Cardiology,Private,Central Campus,60–74,0.591,Moderate,6,0
+SYN-02229,2025-03-18,Neurology,Private,Central Campus,18–39,0.214,Low,5,1
+SYN-02230,2025-11-24,General Medicine,Medicaid,North Campus,60–74,0.42,Moderate,3,0
+SYN-02231,2025-07-18,General Medicine,Private,North Campus,75+,0.735,High,9,0
+SYN-02232,2025-03-04,Cardiology,Medicaid,Central Campus,60–74,0.392,Moderate,3,1
+SYN-02233,2025-11-22,General Medicine,Private,Central Campus,60–74,0.331,Low,3,1
+SYN-02234,2025-02-22,Orthopedics,Medicare,Central Campus,18–39,0.319,Low,6,0
+SYN-02235,2025-12-14,Orthopedics,Medicaid,West Campus,40–59,0.403,Moderate,5,0
+SYN-02236,2025-12-05,Diabetes,Medicare,Central Campus,40–59,0.556,Moderate,4,0
+SYN-02237,2025-06-13,Neurology,Medicaid,Central Campus,18–39,0.601,Moderate,7,1
+SYN-02238,2025-12-15,Cardiology,Medicare,West Campus,18–39,0.286,Low,8,0
+SYN-02239,2025-09-28,Cardiology,Private,West Campus,18–39,0.615,Moderate,7,0
+SYN-02240,2025-01-31,Respiratory,Medicare,North Campus,75+,0.456,Moderate,6,0
+SYN-02241,2025-07-14,Neurology,Private,North Campus,18–39,0.265,Low,1,1
+SYN-02242,2025-04-30,Diabetes,Medicare,North Campus,60–74,0.258,Low,7,0
+SYN-02243,2025-01-27,Cardiology,Medicare,North Campus,75+,0.713,High,8,0
+SYN-02244,2025-03-03,Cardiology,Medicare,West Campus,75+,0.551,Moderate,4,0
+SYN-02245,2025-12-10,Diabetes,Private,West Campus,40–59,0.427,Moderate,6,1
+SYN-02246,2025-12-15,Respiratory,Private,North Campus,60–74,0.754,High,5,0
+SYN-02247,2025-05-18,Diabetes,Private,Central Campus,18–39,0.508,Moderate,3,0
+SYN-02248,2025-10-18,General Medicine,Private,North Campus,60–74,0.169,Low,3,0
+SYN-02249,2025-11-21,Respiratory,Medicaid,West Campus,60–74,0.764,High,6,1
+SYN-02250,2025-11-24,General Medicine,Private,North Campus,75+,0.647,Moderate,7,0
+SYN-02251,2025-10-20,Cardiology,Medicare,North Campus,60–74,0.381,Moderate,1,0
+SYN-02252,2025-09-20,Respiratory,Self-pay,Central Campus,18–39,0.337,Low,1,0
+SYN-02253,2025-12-08,Cardiology,Self-pay,Central Campus,75+,0.539,Moderate,6,0
+SYN-02254,2025-09-26,Neurology,Medicare,Central Campus,40–59,0.25,Low,2,0
+SYN-02255,2025-01-11,Neurology,Medicaid,North Campus,60–74,0.071,Low,2,0
+SYN-02256,2025-08-24,Cardiology,Medicare,Central Campus,60–74,0.348,Low,7,1
+SYN-02257,2025-06-04,Diabetes,Medicare,North Campus,60–74,0.194,Low,2,0
+SYN-02258,2025-12-07,Diabetes,Medicaid,North Campus,40–59,0.567,Moderate,6,0
+SYN-02259,2025-10-25,Cardiology,Medicare,Central Campus,40–59,0.375,Moderate,9,0
+SYN-02260,2025-05-27,Diabetes,Medicare,North Campus,75+,0.232,Low,5,0
+SYN-02261,2025-02-01,General Medicine,Medicare,Central Campus,60–74,0.704,High,7,0
+SYN-02262,2025-08-16,Respiratory,Private,West Campus,18–39,0.399,Moderate,5,0
+SYN-02263,2025-12-15,General Medicine,Medicare,North Campus,60–74,0.481,Moderate,6,0
+SYN-02264,2025-11-02,Neurology,Medicaid,Central Campus,18–39,0.309,Low,1,0
+SYN-02265,2025-02-02,Cardiology,Private,North Campus,75+,0.42,Moderate,1,0
+SYN-02266,2025-02-19,Cardiology,Medicare,West Campus,40–59,0.331,Low,7,0
+SYN-02267,2025-03-10,Diabetes,Private,North Campus,60–74,0.631,Moderate,7,1
+SYN-02268,2025-12-21,Cardiology,Private,Central Campus,40–59,0.679,High,3,0
+SYN-02269,2025-11-02,Orthopedics,Medicare,North Campus,75+,0.258,Low,3,0
+SYN-02270,2025-07-20,Cardiology,Private,Central Campus,18–39,0.33,Low,5,0
+SYN-02271,2025-07-21,Respiratory,Medicaid,Central Campus,75+,0.493,Moderate,10,0
+SYN-02272,2025-11-21,Orthopedics,Private,North Campus,60–74,0.492,Moderate,8,1
+SYN-02273,2025-01-29,Orthopedics,Private,North Campus,40–59,0.624,Moderate,5,0
+SYN-02274,2025-11-01,Neurology,Medicaid,Central Campus,75+,0.316,Low,3,0
+SYN-02275,2025-09-27,Respiratory,Private,Central Campus,75+,0.515,Moderate,7,0
+SYN-02276,2025-08-06,Cardiology,Medicaid,West Campus,75+,0.546,Moderate,5,0
+SYN-02277,2025-01-27,Cardiology,Private,West Campus,40–59,0.675,High,7,0
+SYN-02278,2025-01-21,Orthopedics,Medicaid,North Campus,40–59,0.433,Moderate,5,0
+SYN-02279,2025-02-13,Cardiology,Private,Central Campus,40–59,0.457,Moderate,5,0
+SYN-02280,2025-06-09,Diabetes,Medicaid,North Campus,18–39,0.462,Moderate,5,0
+SYN-02281,2025-01-27,Cardiology,Medicare,West Campus,75+,0.666,High,7,0
+SYN-02282,2025-06-24,Respiratory,Medicare,North Campus,75+,0.406,Moderate,3,0
+SYN-02283,2025-10-12,General Medicine,Medicaid,North Campus,40–59,0.424,Moderate,4,0
+SYN-02284,2025-05-14,Respiratory,Self-pay,North Campus,40–59,0.48,Moderate,3,0
+SYN-02285,2025-06-02,Cardiology,Self-pay,North Campus,18–39,0.568,Moderate,4,0
+SYN-02286,2025-08-18,General Medicine,Private,West Campus,60–74,0.854,High,5,0
+SYN-02287,2025-01-18,Respiratory,Private,North Campus,60–74,0.705,High,8,0
+SYN-02288,2025-06-17,General Medicine,Medicare,North Campus,60–74,0.861,High,8,1
+SYN-02289,2025-07-26,Respiratory,Private,Central Campus,18–39,0.492,Moderate,7,0
+SYN-02290,2025-07-13,Orthopedics,Self-pay,Central Campus,18–39,0.397,Moderate,1,1
+SYN-02291,2025-07-23,Diabetes,Self-pay,North Campus,40–59,0.075,Low,1,0
+SYN-02292,2025-01-25,General Medicine,Self-pay,North Campus,60–74,0.322,Low,2,0
+SYN-02293,2025-06-18,Orthopedics,Medicare,North Campus,40–59,0.496,Moderate,6,1
+SYN-02294,2025-10-27,Neurology,Private,West Campus,18–39,0.387,Moderate,10,0
+SYN-02295,2025-06-13,General Medicine,Medicare,West Campus,18–39,0.503,Moderate,5,0
+SYN-02296,2025-12-02,Cardiology,Medicaid,North Campus,75+,0.722,High,8,0
+SYN-02297,2025-04-17,Diabetes,Private,Central Campus,60–74,0.377,Moderate,2,0
+SYN-02298,2025-02-21,General Medicine,Medicare,North Campus,40–59,0.354,Moderate,6,0
+SYN-02299,2025-12-13,Respiratory,Medicaid,Central Campus,40–59,0.698,High,10,0
+SYN-02300,2025-01-25,Diabetes,Private,Central Campus,40–59,0.211,Low,6,0
+SYN-02301,2025-08-08,Cardiology,Medicaid,West Campus,18–39,0.462,Moderate,5,1
+SYN-02302,2025-07-16,Respiratory,Medicare,Central Campus,40–59,0.648,Moderate,6,0
+SYN-02303,2025-11-01,Orthopedics,Private,Central Campus,40–59,0.086,Low,7,0
+SYN-02304,2025-02-22,Orthopedics,Private,North Campus,18–39,0.053,Low,1,0
+SYN-02305,2025-01-18,Cardiology,Private,Central Campus,40–59,0.294,Low,1,0
+SYN-02306,2025-12-26,Diabetes,Medicare,Central Campus,60–74,0.394,Moderate,2,0
+SYN-02307,2025-03-29,Orthopedics,Medicaid,Central Campus,40–59,0.643,Moderate,5,0
+SYN-02308,2025-01-02,Orthopedics,Medicare,North Campus,60–74,0.436,Moderate,6,0
+SYN-02309,2025-02-27,Diabetes,Medicaid,North Campus,40–59,0.566,Moderate,3,1
+SYN-02310,2025-04-19,General Medicine,Medicare,West Campus,60–74,0.462,Moderate,5,0
+SYN-02311,2025-02-04,Diabetes,Medicare,Central Campus,18–39,0.542,Moderate,7,0
+SYN-02312,2025-04-22,Respiratory,Medicare,Central Campus,75+,0.668,High,7,0
+SYN-02313,2025-05-12,Respiratory,Medicaid,Central Campus,18–39,0.565,Moderate,6,0
+SYN-02314,2025-01-21,Neurology,Medicare,North Campus,40–59,0.576,Moderate,2,1
+SYN-02315,2025-07-04,General Medicine,Private,West Campus,40–59,0.233,Low,7,0
+SYN-02316,2025-07-21,Orthopedics,Private,North Campus,60–74,0.879,High,7,1
+SYN-02317,2025-04-27,Diabetes,Medicaid,North Campus,40–59,0.61,Moderate,5,1
+SYN-02318,2025-05-03,Neurology,Self-pay,West Campus,40–59,0.073,Low,1,0
+SYN-02319,2025-09-23,Orthopedics,Medicare,North Campus,40–59,0.089,Low,4,0
+SYN-02320,2025-04-09,Diabetes,Medicare,Central Campus,75+,0.615,Moderate,8,0
+SYN-02321,2025-11-01,Diabetes,Medicare,North Campus,60–74,0.632,Moderate,6,1
+SYN-02322,2025-03-06,Diabetes,Medicaid,West Campus,60–74,0.357,Moderate,7,0
+SYN-02323,2025-10-02,Cardiology,Private,North Campus,75+,0.588,Moderate,8,0
+SYN-02324,2025-04-15,Respiratory,Private,Central Campus,75+,0.563,Moderate,2,0
+SYN-02325,2025-05-28,Diabetes,Medicare,West Campus,60–74,0.054,Low,1,0
+SYN-02326,2025-09-02,Diabetes,Private,North Campus,75+,0.569,Moderate,6,0
+SYN-02327,2025-08-06,Neurology,Self-pay,Central Campus,40–59,0.218,Low,5,0
+SYN-02328,2025-11-11,Neurology,Medicare,Central Campus,60–74,0.091,Low,1,0
+SYN-02329,2025-06-17,Orthopedics,Medicaid,Central Campus,40–59,0.634,Moderate,5,0
+SYN-02330,2025-10-16,Neurology,Medicare,Central Campus,40–59,0.248,Low,4,0
+SYN-02331,2025-09-27,Respiratory,Private,Central Campus,60–74,0.228,Low,2,0
+SYN-02332,2025-07-20,Diabetes,Medicare,North Campus,75+,0.516,Moderate,5,1
+SYN-02333,2025-10-22,Orthopedics,Private,Central Campus,40–59,0.03,Low,1,0
+SYN-02334,2025-09-12,Respiratory,Medicare,West Campus,60–74,0.362,Moderate,6,0
+SYN-02335,2025-10-23,General Medicine,Medicare,Central Campus,60–74,0.496,Moderate,9,0
+SYN-02336,2025-09-15,Diabetes,Medicare,Central Campus,18–39,0.257,Low,4,0
+SYN-02337,2025-11-14,Orthopedics,Private,North Campus,60–74,0.262,Low,7,1
+SYN-02338,2025-10-07,Diabetes,Medicaid,West Campus,18–39,0.303,Low,6,0
+SYN-02339,2025-03-30,General Medicine,Medicare,North Campus,18–39,0.681,High,6,0
+SYN-02340,2025-04-13,Diabetes,Medicare,Central Campus,40–59,0.389,Moderate,4,1
+SYN-02341,2025-09-21,Cardiology,Private,West Campus,18–39,0.529,Moderate,6,1
+SYN-02342,2025-09-24,Respiratory,Private,Central Campus,60–74,0.293,Low,6,0
+SYN-02343,2025-10-25,General Medicine,Medicaid,North Campus,60–74,0.666,High,8,0
+SYN-02344,2025-01-24,Cardiology,Private,North Campus,40–59,0.586,Moderate,4,0
+SYN-02345,2025-08-24,Respiratory,Medicare,North Campus,75+,0.26,Low,2,0
+SYN-02346,2025-10-28,Respiratory,Private,Central Campus,60–74,0.345,Low,8,1
+SYN-02347,2025-01-02,Cardiology,Medicaid,West Campus,40–59,0.193,Low,4,0
+SYN-02348,2025-12-14,Respiratory,Private,West Campus,40–59,0.854,High,7,1
+SYN-02349,2025-02-21,Respiratory,Medicaid,West Campus,40–59,0.457,Moderate,6,0
+SYN-02350,2025-10-16,Orthopedics,Medicare,North Campus,18–39,0.189,Low,5,0
+SYN-02351,2025-09-14,General Medicine,Medicare,North Campus,60–74,0.13,Low,3,0
+SYN-02352,2025-04-25,Cardiology,Private,North Campus,18–39,0.657,High,8,0
+SYN-02353,2025-11-06,General Medicine,Medicaid,Central Campus,18–39,0.09,Low,5,0
+SYN-02354,2025-11-17,Cardiology,Medicare,Central Campus,40–59,0.532,Moderate,5,1
+SYN-02355,2025-05-05,General Medicine,Medicaid,Central Campus,40–59,0.754,High,9,0
+SYN-02356,2025-05-16,Diabetes,Medicare,Central Campus,40–59,0.564,Moderate,11,0
+SYN-02357,2025-11-21,Cardiology,Medicare,North Campus,75+,0.377,Moderate,6,0
+SYN-02358,2025-04-02,Respiratory,Medicare,Central Campus,60–74,0.589,Moderate,10,0
+SYN-02359,2025-05-24,Respiratory,Private,North Campus,40–59,0.504,Moderate,8,0
+SYN-02360,2025-10-27,General Medicine,Medicare,Central Campus,60–74,0.684,High,6,1
+SYN-02361,2025-12-03,Neurology,Medicaid,Central Campus,40–59,0.725,High,6,1
+SYN-02362,2025-04-11,Cardiology,Private,Central Campus,40–59,0.244,Low,2,0
+SYN-02363,2025-05-06,Orthopedics,Medicare,West Campus,18–39,0.271,Low,5,0
+SYN-02364,2025-06-21,Neurology,Medicaid,North Campus,40–59,0.192,Low,3,0
+SYN-02365,2025-09-29,Neurology,Medicaid,North Campus,40–59,0.146,Low,7,0
+SYN-02366,2025-10-30,General Medicine,Private,West Campus,60–74,0.546,Moderate,9,0
+SYN-02367,2025-02-25,Cardiology,Medicare,North Campus,40–59,0.577,Moderate,8,1
+SYN-02368,2025-01-28,Neurology,Private,Central Campus,60–74,0.234,Low,2,0
+SYN-02369,2025-08-03,Neurology,Private,Central Campus,60–74,0.649,Moderate,6,0
+SYN-02370,2025-09-01,Respiratory,Medicare,North Campus,60–74,0.155,Low,3,0
+SYN-02371,2025-02-18,Diabetes,Medicare,West Campus,75+,0.266,Low,4,0
+SYN-02372,2025-12-31,General Medicine,Private,Central Campus,40–59,0.23,Low,1,0
+SYN-02373,2025-11-27,Neurology,Private,Central Campus,40–59,0.496,Moderate,5,0
+SYN-02374,2025-03-22,Cardiology,Medicare,Central Campus,60–74,0.216,Low,5,0
+SYN-02375,2025-01-21,General Medicine,Private,Central Campus,60–74,0.595,Moderate,5,1
+SYN-02376,2025-09-25,Neurology,Private,North Campus,60–74,0.568,Moderate,7,1
+SYN-02377,2025-12-04,Cardiology,Medicare,North Campus,60–74,0.529,Moderate,3,0
+SYN-02378,2025-10-30,General Medicine,Medicare,Central Campus,40–59,0.47,Moderate,5,0
+SYN-02379,2025-11-16,General Medicine,Private,West Campus,75+,0.78,High,10,0
+SYN-02380,2025-04-12,Respiratory,Medicare,West Campus,60–74,0.398,Moderate,3,0
+SYN-02381,2025-07-14,General Medicine,Medicaid,Central Campus,40–59,0.372,Moderate,6,0
+SYN-02382,2025-01-06,Orthopedics,Private,North Campus,40–59,0.66,High,6,0
+SYN-02383,2025-08-07,Neurology,Private,Central Campus,60–74,0.389,Moderate,1,0
+SYN-02384,2025-04-28,Neurology,Private,Central Campus,75+,0.775,High,9,1
+SYN-02385,2025-11-08,Neurology,Medicaid,West Campus,40–59,0.684,High,7,1
+SYN-02386,2025-11-27,General Medicine,Private,Central Campus,40–59,0.654,High,10,0
+SYN-02387,2025-08-28,Respiratory,Medicaid,Central Campus,75+,0.68,High,7,0
+SYN-02388,2025-03-09,Diabetes,Medicare,Central Campus,40–59,0.359,Moderate,3,0
+SYN-02389,2025-05-25,Orthopedics,Medicare,Central Campus,40–59,0.103,Low,1,0
+SYN-02390,2025-12-14,Respiratory,Medicare,North Campus,18–39,0.477,Moderate,8,0
+SYN-02391,2025-06-11,Respiratory,Medicaid,Central Campus,60–74,0.45,Moderate,3,0
+SYN-02392,2025-11-29,General Medicine,Medicare,North Campus,18–39,0.453,Moderate,6,0
+SYN-02393,2025-04-24,General Medicine,Medicare,Central Campus,75+,0.217,Low,4,0
+SYN-02394,2025-02-09,Diabetes,Medicaid,North Campus,18–39,0.565,Moderate,5,0
+SYN-02395,2025-12-23,Orthopedics,Medicare,North Campus,40–59,0.506,Moderate,7,1
+SYN-02396,2025-05-22,Respiratory,Medicaid,West Campus,75+,0.565,Moderate,11,0
+SYN-02397,2025-04-12,Diabetes,Private,North Campus,60–74,0.236,Low,2,0
+SYN-02398,2025-08-27,Orthopedics,Medicare,Central Campus,75+,0.186,Low,4,0
+SYN-02399,2025-07-23,Respiratory,Self-pay,West Campus,60–74,0.624,Moderate,7,1
+SYN-02400,2025-01-04,Orthopedics,Self-pay,North Campus,40–59,0.748,High,6,0
